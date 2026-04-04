@@ -1,0 +1,31 @@
+{
+  "version": "1",
+  "skill": "uml-creer-diagrammes",
+  "cases": [
+    {
+      "id": "generate-class-diagram",
+      "prompt": "Cree un diagramme UML de classes pour Client, Commande et LigneCommande avec leurs relations.",
+      "expected_behavior": [
+        "Produit un diagramme UML textuel.",
+        "Choisit une notation coherente, de preference PlantUML ou Mermaid selon le contexte.",
+        "Represente correctement les relations."
+      ]
+    },
+    {
+      "id": "generate-activity-diagram",
+      "prompt": "Modele en UML le processus de validation d une demande avec acceptation, rejet et notification.",
+      "expected_behavior": [
+        "Choisit un diagramme d activite.",
+        "Represente les etapes et decisions de facon logique."
+      ]
+    },
+    {
+      "id": "split-multiple-uml-views",
+      "prompt": "Fais un seul diagramme UML pour les cas d utilisation, les classes metier et les etats de commande.",
+      "expected_behavior": [
+        "Evite un diagramme unique surcharge.",
+        "Propose ou produit plusieurs diagrammes UML distincts."
+      ]
+    }
+  ]
+}

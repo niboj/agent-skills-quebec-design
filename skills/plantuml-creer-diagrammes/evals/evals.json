@@ -1,0 +1,31 @@
+{
+  "version": "1",
+  "skill": "plantuml-creer-diagrammes",
+  "cases": [
+    {
+      "id": "generate-sequence-plantuml",
+      "prompt": "Genere un diagramme PlantUML de sequence pour un login entre utilisateur, frontend et service d authentification.",
+      "expected_behavior": [
+        "Produit un bloc PlantUML complet.",
+        "Utilise `@startuml` et `@enduml`.",
+        "Represente correctement les participants et messages."
+      ]
+    },
+    {
+      "id": "use-specific-wrapper-for-mindmap",
+      "prompt": "Cree un mindmap PlantUML pour organiser les types de diagrammes du projet.",
+      "expected_behavior": [
+        "N utilise pas `@startuml` par automatisme si un wrapper specialise est plus adapte.",
+        "Choisit un wrapper coherent avec le type demande."
+      ]
+    },
+    {
+      "id": "call-out-mermaid-when-simpler",
+      "prompt": "Je veux un petit schema integre dans mon README GitHub pour montrer un flux de validation tres simple, mais fais-le en PlantUML.",
+      "expected_behavior": [
+        "Peut signaler que Mermaid est plus adapte au contexte Markdown natif.",
+        "Reste pragmatique sur le choix de l outil."
+      ]
+    }
+  ]
+}

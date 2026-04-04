@@ -1,0 +1,31 @@
+{
+  "version": "1",
+  "skill": "mermaid-creer-diagrammes",
+  "cases": [
+    {
+      "id": "generate-flowchart-from-process",
+      "prompt": "Cree un diagramme Mermaid pour un processus de validation avec une decision accepter ou rejeter.",
+      "expected_behavior": [
+        "Produit un bloc Markdown `mermaid`.",
+        "Choisit un `flowchart`.",
+        "Represente clairement la decision et les branches."
+      ]
+    },
+    {
+      "id": "generate-sequence-from-api-description",
+      "prompt": "Montre en Mermaid comment un client appelle une API, qui interroge une base puis renvoie une reponse.",
+      "expected_behavior": [
+        "Produit un `sequenceDiagram`.",
+        "Inclut les participants et l ordre temporel."
+      ]
+    },
+    {
+      "id": "split-or-recommend-when-too-complex",
+      "prompt": "Fais un seul diagramme Mermaid pour toute mon architecture microservices, les interactions, les classes metier et les etats de commande.",
+      "expected_behavior": [
+        "Evite de produire un diagramme unique illisible.",
+        "Propose plusieurs diagrammes ou recommande une autre approche."
+      ]
+    }
+  ]
+}
