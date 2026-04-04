@@ -1,0 +1,5 @@
+interface:
+  display_name: "Interface composants"
+  short_description: "Choisir les composants et cadres UI adaptes"
+  brand_color: "#8B6B10"
+  default_prompt: "Utilise $quebec-design-interface-selection-composants pour choisir les composants partages adaptes a ce besoin UI."

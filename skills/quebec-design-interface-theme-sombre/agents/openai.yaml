@@ -1,0 +1,5 @@
+interface:
+  display_name: "Interface theme sombre"
+  short_description: "Concevoir une interface lisible en theme sombre"
+  brand_color: "#17324D"
+  default_prompt: "Utilise $quebec-design-interface-theme-sombre pour concevoir ou diagnostiquer une interface en theme sombre."

@@ -1,0 +1,5 @@
+interface:
+  display_name: "Interface fr-en"
+  short_description: "Concevoir une interface fr-en conforme au depot"
+  brand_color: "#8B6B10"
+  default_prompt: "Utilise $quebec-design-interface-internationalisation-fr-en pour cadrer une interface francais-anglais conforme aux regles du depot."

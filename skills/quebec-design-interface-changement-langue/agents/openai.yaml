@@ -1,0 +1,5 @@
+interface:
+  display_name: "Interface changement langue"
+  short_description: "Choisir et verifier un controle de langue visible"
+  brand_color: "#8B6B10"
+  default_prompt: "Utilise $quebec-design-interface-changement-langue pour cadrer ou auditer un changement de langue visible et conforme au depot."

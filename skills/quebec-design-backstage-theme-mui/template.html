@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Apercu theme MUI Backstage Quebec</title>
+    <style>
+      :root {
+        --color-primary: #0b5ea8;
+        --color-primary-contrast: #ffffff;
+        --color-surface: #ffffff;
+        --color-border: #c8d3df;
+        --color-text: #1b1f23;
+        --color-text-secondary: #465160;
+        --focus-ring: #0b5ea8;
+        --radius-md: 8px;
+        --spacing-2: 8px;
+        --spacing-3: 12px;
+        --spacing-4: 16px;
+        --spacing-6: 24px;
+        --shadow-card: 0 2px 10px rgba(10, 31, 68, 0.08);
+        color-scheme: light;
+      }
+
+      body {
+        margin: 0;
+        padding: var(--spacing-6);
+        background: #f6f8fb;
+        color: var(--color-text);
+        font-family: "Noto Sans", "Segoe UI", sans-serif;
+      }
+
+      .preview {
+        max-width: 960px;
+        margin: 0 auto;
+        display: grid;
+        gap: var(--spacing-6);
+      }
+
+      .card {
+        background: var(--color-surface);
+        border: 1px solid var(--color-border);
+        border-radius: var(--radius-md);
+        box-shadow: var(--shadow-card);
+        padding: var(--spacing-6);
+      }
+
+      .actions {
+        display: flex;
+        gap: var(--spacing-3);
+        flex-wrap: wrap;
+      }
+
+      .button {
+        border: 0;
+        border-radius: var(--radius-md);
+        padding: var(--spacing-3) var(--spacing-4);
+        font: inherit;
+        font-weight: 700;
+        cursor: pointer;
+      }
+
+      .button-primary {
+        background: var(--color-primary);
+        color: var(--color-primary-contrast);
+      }
+
+      .button-secondary {
+        background: transparent;
+        color: var(--color-primary);
+        border: 1px solid var(--color-primary);
+      }
+
+      .button:focus-visible,
+      .field:focus-visible {
+        outline: 3px solid var(--focus-ring);
+        outline-offset: 2px;
+      }
+
+      .field {
+        width: 100%;
+        border: 1px solid var(--color-border);
+        border-radius: var(--radius-md);
+        padding: var(--spacing-3) var(--spacing-4);
+        font: inherit;
+      }
+
+      .swatches {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+        gap: var(--spacing-4);
+      }
+
+      .swatch {
+        border-radius: var(--radius-md);
+        padding: var(--spacing-4);
+        min-height: 96px;
+      }
+    </style>
+  </head>
+  <body>
+    <main class="preview">
+      <section class="card" aria-labelledby="preview-title">
+        <h1 id="preview-title">Apercu du kit de theme MUI pour Backstage</h1>
+        <p>
+          Ce gabarit HTML sert a visualiser rapidement des jetons de base avant de les projeter dans
+          `createUnifiedTheme`.
+        </p>
+        <div class="actions">
+          <button class="button button-primary">Action principale</button>
+          <button class="button button-secondary">Action secondaire</button>
+        </div>
+      </section>
+
+      <section class="card" aria-labelledby="field-title">
+        <h2 id="field-title">Champ de texte</h2>
+        <label for="sample-input">Nom du service</label>
+        <input id="sample-input" class="field" value="Portail interne" />
+      </section>
+
+      <section class="card" aria-labelledby="colors-title">
+        <h2 id="colors-title">Jetons de couleur</h2>
+        <div class="swatches">
+          <div class="swatch" style="background:#0b5ea8;color:#fff">Primaire</div>
+          <div class="swatch" style="background:#dfe9f5;color:#1b1f23">Surface secondaire</div>
+          <div class="swatch" style="background:#ffffff;color:#1b1f23;border:1px solid #c8d3df">Carte</div>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>

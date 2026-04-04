@@ -1,0 +1,5 @@
+interface:
+  display_name: "Plateforme usage"
+  short_description: "Installer et lancer le depot correctement"
+  brand_color: "#17324D"
+  default_prompt: "Utilise $quebec-design-plateforme-installation-utilisation pour installer, lancer ou verifier ce depot."
