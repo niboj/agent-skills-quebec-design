@@ -1,6 +1,6 @@
 ---
 name: quebec-design-interface-changement-langue
-description: Cadrer, integrer ou auditer un changement de langue visible dans ce depot, avec francais par defaut, matrice de placement claire et distinction entre lien PIV, menu contextualise et preference secondaire.
+description: Utiliser ce skill quand il faut cadrer, integrer ou auditer un changement de langue visible dans ce depot, avec francais par defaut, matrice de placement claire et distinction entre lien PIV, menu contextualise et preference secondaire.
 ---
 
 # Changement de langue

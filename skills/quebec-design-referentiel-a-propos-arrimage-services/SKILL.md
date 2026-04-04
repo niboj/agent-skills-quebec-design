@@ -1,6 +1,6 @@
 ---
 name: quebec-design-referentiel-a-propos-arrimage-services
-description: Documenter ou adapter le sujet Arrimage des services à Québec.ca du referentiel Quebec.ca avec gabarit, controles et exemple de transposition dans le depot.
+description: Utiliser ce skill quand il faut documenter ou adapter le sujet Arrimage des services à Québec.ca du referentiel Quebec.ca avec gabarit, controles et exemple de transposition dans le depot.
 ---
 
 # Arrimage des services à Québec.ca
@@ -14,7 +14,7 @@ Si la demande vise le shell complet, le look and feel ou la page d'accueil de `q
 ## Quand l utiliser
 
 - creation d une page de documentation sur Arrimage des services à Québec.ca ;
-- adaptation d une regle Quebec.ca dans `quebec-sd` ;
+- adaptation d une regle Quebec.ca dans `quebec-design` ;
 - revue d un contenu existant pour le rapprocher du referentiel cible.
 
 ## Entrees attendues

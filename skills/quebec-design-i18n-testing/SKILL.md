@@ -1,6 +1,6 @@
 ---
 name: quebec-design-i18n-testing
-description: Outiller les tests unitaires et d'integration des composants traduits avec i18next et react-i18next, en couvrant mocks, composants purs et verification multi-langue.
+description: Utiliser ce skill quand il faut outiller les tests unitaires et d'integration des composants traduits avec i18next et react-i18next, en couvrant mocks, composants purs et verification multi-langue.
 ---
 
 # i18n Testing

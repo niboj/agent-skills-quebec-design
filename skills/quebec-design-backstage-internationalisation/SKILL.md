@@ -1,6 +1,6 @@
 ---
 name: quebec-design-backstage-internationalisation
-description: Encadrer la langue, les traductions et les wrappers i18n Backstage pour le contexte Quebec. Utiliser ce skill quand une demande porte sur Internationalisation Backstage Quebec dans l ecosysteme quebec-sd et Backstage.
+description: Encadrer la langue, les traductions et les wrappers i18n Backstage pour le contexte Quebec. Utiliser ce skill quand une demande porte sur Internationalisation Backstage Quebec dans l ecosysteme quebec-design et Backstage.
 ---
 
 # Internationalisation Backstage Quebec
@@ -14,7 +14,7 @@ Encadrer la langue, les traductions et les wrappers i18n Backstage pour le conte
 - niveau d action : patron d usage ;
 - mode principal : safe for plugins et reserved for owned pages selon le cas ;
 - resultat attendu : gabarits, exemples, garde-fous et criteres de validation ;
-- contexte : collection de skills quebec-sd pour Web, React TypeScript et Backstage.
+- contexte : collection de skills quebec-design pour Web, React TypeScript et Backstage.
 
 ## Quand l utiliser
 

@@ -1,6 +1,6 @@
 ---
 name: quebec-design-navigation-menu-parametres
-description: Concevoir un menu de parametres pour preferences utilisateur, notamment le theme, en l'alignant sur les fondations du depot, l'accessibilite et l'internationalisation.
+description: Utiliser ce skill quand il faut concevoir un menu de parametres pour preferences utilisateur, notamment le theme, en l'alignant sur les fondations du depot, l'accessibilite et l'internationalisation.
 ---
 
 # Menu de parametres

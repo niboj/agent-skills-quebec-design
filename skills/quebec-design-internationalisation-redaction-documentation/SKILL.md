@@ -1,6 +1,6 @@
 ---
 name: quebec-design-internationalisation-redaction-documentation
-description: Generer ou mettre a jour la documentation d'internationalisation du depot, en francais, avec un style institutionnel et en couvrant architecture, conventions, impacts developpeurs, impacts traducteurs et impacts produit.
+description: Utiliser ce skill quand il faut generer ou mettre a jour la documentation d'internationalisation du depot, en francais, avec un style institutionnel et en couvrant architecture, conventions, impacts developpeurs, impacts traducteurs et impacts produit.
 ---
 
 # i18n Doc Writer

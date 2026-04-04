@@ -1,6 +1,6 @@
 ---
 name: quebec-design-backstage-button
-description: Encadrer un wrapper de bouton Quebec pour Backstage avec variantes autorisees. Utiliser ce skill quand une demande porte sur Bouton Backstage Quebec dans l ecosysteme quebec-sd et Backstage.
+description: Encadrer un wrapper de bouton Quebec pour Backstage avec variantes autorisees. Utiliser ce skill quand une demande porte sur Bouton Backstage Quebec dans l ecosysteme quebec-design et Backstage.
 ---
 
 # Bouton Backstage Quebec
@@ -14,7 +14,7 @@ Encadrer un wrapper de bouton Quebec pour Backstage avec variantes autorisees.
 - niveau d action : wrapper ;
 - mode principal : safe for plugins ;
 - resultat attendu : gabarits, exemples, garde-fous et criteres de validation ;
-- contexte : collection de skills quebec-sd pour Web, React TypeScript et Backstage.
+- contexte : collection de skills quebec-design pour Web, React TypeScript et Backstage.
 
 ## Quand l utiliser
 

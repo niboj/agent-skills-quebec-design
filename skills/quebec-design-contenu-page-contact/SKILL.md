@@ -1,6 +1,6 @@
 ---
 name: quebec-design-contenu-page-contact
-description: Concevoir une page Nous contacter claire, institutionnelle et orientee vers le bon canal de soutien selon le type d'application.
+description: Utiliser ce skill quand il faut concevoir une page Nous contacter claire, institutionnelle et orientee vers le bon canal de soutien selon le type d'application.
 ---
 
 # Concepteur de page contact

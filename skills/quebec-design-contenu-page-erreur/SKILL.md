@@ -1,6 +1,6 @@
 ---
 name: quebec-design-contenu-page-erreur
-description: Generer des pages d'erreur 403, 404 et 500 avec messages clairs, actions de retour et alignement institutionnel francais par defaut.
+description: Utiliser ce skill quand il faut generer des pages d'erreur 403, 404 et 500 avec messages clairs, actions de retour et alignement institutionnel francais par defaut.
 ---
 
 # Generateur de page d'erreur

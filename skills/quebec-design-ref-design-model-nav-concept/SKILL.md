@@ -1,6 +1,6 @@
 ---
 name: quebec-design-ref-design-model-nav-concept
-description: Documenter ou adapter le sujet Conceptualisation du menu principal du referentiel Quebec.ca avec gabarit, controles et exemple de transposition dans le depot.
+description: Utiliser ce skill quand il faut documenter ou adapter le sujet Conceptualisation du menu principal du referentiel Quebec.ca avec gabarit, controles et exemple de transposition dans le depot.
 ---
 
 # Conceptualisation du menu principal
@@ -12,7 +12,7 @@ Produire ou reviser une fiche sur Conceptualisation du menu principal alignee su
 ## Quand l utiliser
 
 - creation d une page de documentation sur Conceptualisation du menu principal ;
-- adaptation d une regle Quebec.ca dans `quebec-sd` ;
+- adaptation d une regle Quebec.ca dans `quebec-design` ;
 - revue d un contenu existant pour le rapprocher du referentiel cible.
 
 ## Entrees attendues
@@ -99,7 +99,7 @@ Utiliser ce skill pour cadrer une regle, un composant, un modele ou un regroupem
 
 - exemple minimal ;
 - exemple avance avec cas limites ;
-- adaptation au contexte `quebec-sd`.
+- adaptation au contexte `quebec-design`.
 
 ## États
 

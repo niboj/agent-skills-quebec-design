@@ -1,6 +1,6 @@
 ---
 name: quebec-design-mise-en-page-selection-cadre-applicatif
-description: Recommander le cadre applicatif de reference a partir du type d'application, de la densite de navigation et des besoins de session, puis rappeler les obligations du header, de la navigation et du footer.
+description: Utiliser ce skill quand il faut recommander le cadre applicatif de reference a partir du type d'application, de la densite de navigation et des besoins de session, puis rappeler les obligations du header, de la navigation et du footer.
 ---
 
 # Selecteur de cadre applicatif

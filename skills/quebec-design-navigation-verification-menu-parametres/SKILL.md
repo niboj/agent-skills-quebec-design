@@ -1,6 +1,6 @@
 ---
 name: quebec-design-navigation-verification-menu-parametres
-description: Verifier qu'un menu de parametres respecte les regles du depot pour la gestion des preferences utilisateur, notamment le theme, l'accessibilite et la persistance.
+description: Utiliser ce skill quand il faut verifier qu'un menu de parametres respecte les regles du depot pour la gestion des preferences utilisateur, notamment le theme, l'accessibilite et la persistance.
 ---
 
 # Verification de menu de parametres

@@ -1,6 +1,6 @@
 ---
 name: quebec-design-ref-apropos-fondements-archi-info
-description: Documenter ou adapter le sujet Architecture de l’information du referentiel Quebec.ca avec gabarit, controles et exemple de transposition dans le depot.
+description: Utiliser ce skill quand il faut documenter ou adapter le sujet Architecture de l’information du referentiel Quebec.ca avec gabarit, controles et exemple de transposition dans le depot.
 ---
 
 # Architecture de l’information
@@ -12,7 +12,7 @@ Produire ou reviser une fiche sur Architecture de l’information alignee sur le
 ## Quand l utiliser
 
 - creation d une page de documentation sur Architecture de l’information ;
-- adaptation d une regle Quebec.ca dans `quebec-sd` ;
+- adaptation d une regle Quebec.ca dans `quebec-design` ;
 - revue d un contenu existant pour le rapprocher du referentiel cible.
 
 ## Entrees attendues

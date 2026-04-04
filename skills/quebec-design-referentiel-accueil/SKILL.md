@@ -1,6 +1,6 @@
 ---
 name: quebec-design-referentiel-accueil
-description: Documenter ou adapter le sujet Référentiel Québec.ca du referentiel Quebec.ca avec gabarit, controles et exemple de transposition dans le depot.
+description: Utiliser ce skill quand il faut documenter ou adapter le sujet Référentiel Québec.ca du referentiel Quebec.ca avec gabarit, controles et exemple de transposition dans le depot.
 ---
 
 # Référentiel Québec.ca
@@ -14,7 +14,7 @@ Si la demande vise la page d'accueil reelle, le shell de page ou la fidelite vis
 ## Quand l utiliser
 
 - creation d une page de documentation sur Référentiel Québec.ca ;
-- adaptation d une regle Quebec.ca dans `quebec-sd` ;
+- adaptation d une regle Quebec.ca dans `quebec-design` ;
 - revue d un contenu existant pour le rapprocher du referentiel cible.
 
 ## Entrees attendues

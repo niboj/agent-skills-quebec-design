@@ -1,6 +1,6 @@
 ---
 name: quebec-design-internationalisation-audit
-description: Auditer un composant, une page ou un module pour detecter les lacunes d'internationalisation, evaluer les risques et proposer des correctifs alignes sur la fondation i18n du depot. Utiliser ce skill pour toute revue i18n, verification de cles, detection de libelles en dur, validation des fallbacks, pseudo-localisation ou preparation RTL.
+description: Utiliser ce skill quand il faut auditer un composant, une page ou un module pour detecter les lacunes d'internationalisation, evaluer les risques et proposer des correctifs alignes sur la fondation i18n du depot. Utiliser ce skill pour toute revue i18n, verification de cles, detection de libelles en dur, validation des fallbacks, pseudo-localisation ou preparation RTL.
 ---
 
 # i18n Audit

@@ -1,6 +1,6 @@
 ---
 name: quebec-design-internationalisation-gouvernance-cles-traduction
-description: Proposer, verifier et gouverner les cles de traduction selon les conventions du depot, en evitant les duplications, les cles instables et les noms non conformes.
+description: Utiliser ce skill quand il faut proposer, verifier et gouverner les cles de traduction selon les conventions du depot, en evitant les duplications, les cles instables et les noms non conformes.
 ---
 
 # i18n Translation Key Governance

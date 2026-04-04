@@ -1,6 +1,6 @@
 ---
 name: quebec-design-interface-internationalisation-fr-en
-description: Concevoir, integrer ou reviser une interface francais-anglais dans ce depot, avec le francais comme langue canonique, en reutilisant @quebec-sd/i18n et les regles linguistiques du projet.
+description: Utiliser ce skill quand il faut concevoir, integrer ou reviser une interface francais-anglais dans ce depot, avec le francais comme langue canonique, en reutilisant @quebec-sd/i18n et les regles linguistiques du projet.
 ---
 
 # Internationalisation fr-en

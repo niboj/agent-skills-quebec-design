@@ -1,6 +1,6 @@
 ---
 name: quebec-design-backstage-tokens
-description: Definir les tokens semantiques et les variables CSS Quebec reutilisables dans Backstage. Utiliser ce skill quand une demande porte sur Tokens Backstage Quebec dans l ecosysteme quebec-sd et Backstage.
+description: Definir les tokens semantiques et les variables CSS Quebec reutilisables dans Backstage. Utiliser ce skill quand une demande porte sur Tokens Backstage Quebec dans l ecosysteme quebec-design et Backstage.
 ---
 
 # Tokens Backstage Quebec
@@ -14,7 +14,7 @@ Definir les tokens semantiques et les variables CSS Quebec reutilisables dans Ba
 - niveau d action : tokens ;
 - mode principal : safe for plugins ;
 - resultat attendu : gabarits, exemples, garde-fous et criteres de validation ;
-- contexte : collection de skills quebec-sd pour Web, React TypeScript et Backstage.
+- contexte : collection de skills quebec-design pour Web, React TypeScript et Backstage.
 
 ## Quand l utiliser
 

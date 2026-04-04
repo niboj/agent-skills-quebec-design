@@ -1,6 +1,6 @@
 ---
 name: quebec-design-referentiel-ressources-navigateurs-supportes
-description: Documenter ou adapter le sujet Navigateurs supportés du referentiel Quebec.ca avec gabarit, controles et exemple de transposition dans le depot.
+description: Utiliser ce skill quand il faut documenter ou adapter le sujet Navigateurs supportés du referentiel Quebec.ca avec gabarit, controles et exemple de transposition dans le depot.
 ---
 
 # Navigateurs supportés

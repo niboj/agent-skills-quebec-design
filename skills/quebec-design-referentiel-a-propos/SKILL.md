@@ -1,6 +1,6 @@
 ---
 name: quebec-design-referentiel-a-propos
-description: Documenter ou adapter le sujet À propos du referentiel Quebec.ca avec gabarit, controles et exemple de transposition dans le depot.
+description: Utiliser ce skill quand il faut documenter ou adapter le sujet À propos du referentiel Quebec.ca avec gabarit, controles et exemple de transposition dans le depot.
 ---
 
 # À propos
@@ -12,7 +12,7 @@ Produire ou reviser une fiche sur À propos alignee sur le referentiel du System
 ## Quand l utiliser
 
 - creation d une page de documentation sur À propos ;
-- adaptation d une regle Quebec.ca dans `quebec-sd` ;
+- adaptation d une regle Quebec.ca dans `quebec-design` ;
 - revue d un contenu existant pour le rapprocher du referentiel cible.
 
 ## Entrees attendues

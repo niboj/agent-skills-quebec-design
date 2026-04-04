@@ -1,6 +1,6 @@
 ---
 name: quebec-design-navigation-verification-profil-utilisateur
-description: Evaluer la qualite UX, structurelle et linguistique d'une page de profil utilisateur ou de preferences dans un contexte authentifie.
+description: Utiliser ce skill quand il faut evaluer la qualite UX, structurelle et linguistique d'une page de profil utilisateur ou de preferences dans un contexte authentifie.
 ---
 
 # Verificateur UX profil utilisateur

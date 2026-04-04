@@ -1,13 +1,13 @@
 ---
 name: quebec-design-i18n-foundation
-description: Mettre en place une fondation i18next standard dans le depot ou dans une application du systeme de design, avec langues supportees, fichier d'initialisation et structure initiale des ressources.
+description: Utiliser ce skill quand il faut mettre en place une fondation i18next standard dans le depot ou dans une application du systeme de design, avec langues supportees, fichier d'initialisation et structure initiale des ressources.
 ---
 
 # i18next Foundation
 
 ## Objectif
 
-Creer une base i18next claire, documentee et compatible avec les regles linguistiques de `quebec-sd`.
+Creer une base i18next claire, documentee et compatible avec les regles linguistiques de `quebec-design`.
 
 ## Quand l'utiliser
 

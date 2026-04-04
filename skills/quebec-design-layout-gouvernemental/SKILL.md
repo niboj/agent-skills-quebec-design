@@ -1,6 +1,6 @@
 ---
 name: quebec-design-layout-gouvernemental
-description: Definir un layout Quebec complet reserve aux routes internes et pages maitrisees. Utiliser ce skill quand une demande porte sur Layout gouvernemental Quebec dans l ecosysteme quebec-sd et Backstage.
+description: Definir un layout Quebec complet reserve aux routes internes et pages maitrisees. Utiliser ce skill quand une demande porte sur Layout gouvernemental Quebec dans l ecosysteme quebec-design et Backstage.
 ---
 
 # Layout gouvernemental Quebec
@@ -14,7 +14,7 @@ Definir un layout Quebec complet reserve aux routes internes et pages maitrisees
 - niveau d action : layout ;
 - mode principal : reserved for owned pages ;
 - resultat attendu : gabarits, exemples, garde-fous et criteres de validation ;
-- contexte : collection de skills quebec-sd pour Web, React TypeScript et Backstage.
+- contexte : collection de skills quebec-design pour Web, React TypeScript et Backstage.
 
 ## Quand l utiliser
 

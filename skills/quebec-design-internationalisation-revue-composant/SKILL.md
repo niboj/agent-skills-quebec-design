@@ -1,6 +1,6 @@
 ---
 name: quebec-design-internationalisation-revue-composant
-description: Produire une fiche d'evaluation i18n complete pour un composant du systeme de design, couvrant messages, formats, textes longs, pseudo-localisation, accessibilite linguistique et preparation RTL.
+description: Utiliser ce skill quand il faut produire une fiche d'evaluation i18n complete pour un composant du systeme de design, couvrant messages, formats, textes longs, pseudo-localisation, accessibilite linguistique et preparation RTL.
 ---
 
 # i18n Component Review

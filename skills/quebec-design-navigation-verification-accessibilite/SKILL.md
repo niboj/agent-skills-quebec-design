@@ -1,6 +1,6 @@
 ---
 name: quebec-design-navigation-verification-accessibilite
-description: Evaluer une navigation principale, secondaire, laterale ou un fil d'Ariane sous l'angle accessibilite, orientation et etat actif.
+description: Utiliser ce skill quand il faut evaluer une navigation principale, secondaire, laterale ou un fil d'Ariane sous l'angle accessibilite, orientation et etat actif.
 ---
 
 # Verificateur d'accessibilite de la navigation

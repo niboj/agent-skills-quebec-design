@@ -1,6 +1,6 @@
 ---
 name: quebec-design-referentiel-design-modeles-retroaction-utilisateurs
-description: Documenter ou adapter le sujet Rétroaction des utilisateurs du referentiel Quebec.ca avec gabarit, controles et exemple de transposition dans le depot.
+description: Utiliser ce skill quand il faut documenter ou adapter le sujet Rétroaction des utilisateurs du referentiel Quebec.ca avec gabarit, controles et exemple de transposition dans le depot.
 ---
 
 # Rétroaction des utilisateurs

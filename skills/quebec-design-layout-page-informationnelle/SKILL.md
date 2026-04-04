@@ -1,6 +1,6 @@
 ---
 name: quebec-design-layout-page-informationnelle
-description: Structurer une page informationnelle Quebec pour contenu interne dans Backstage ou hors Backstage. Utiliser ce skill quand une demande porte sur Layout page informationnelle Quebec dans l ecosysteme quebec-sd et Backstage.
+description: Structurer une page informationnelle Quebec pour contenu interne dans Backstage ou hors Backstage. Utiliser ce skill quand une demande porte sur Layout page informationnelle Quebec dans l ecosysteme quebec-design et Backstage.
 ---
 
 # Layout page informationnelle Quebec
@@ -14,7 +14,7 @@ Structurer une page informationnelle Quebec pour contenu interne dans Backstage 
 - niveau d action : layout ;
 - mode principal : reserved for owned pages ;
 - resultat attendu : gabarits, exemples, garde-fous et criteres de validation ;
-- contexte : collection de skills quebec-sd pour Web, React TypeScript et Backstage.
+- contexte : collection de skills quebec-design pour Web, React TypeScript et Backstage.
 
 ## Quand l utiliser
 

@@ -1,6 +1,6 @@
 ---
 name: quebec-design-i18n-language-detection-and-switcher
-description: Normaliser la detection de langue, la persistance du choix utilisateur et le composant de changement de langue pour une implementation i18next dans le contexte Quebec du depot.
+description: Utiliser ce skill quand il faut normaliser la detection de langue, la persistance du choix utilisateur et le composant de changement de langue pour une implementation i18next dans le contexte Quebec du depot.
 ---
 
 # Language Detection and Switcher

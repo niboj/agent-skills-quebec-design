@@ -1,6 +1,6 @@
 ---
 name: quebec-design-mise-en-page-structure-cadre
-description: Generer un layout de cadre applicatif compose de slots reutilisables, landmarks accessibles et zones structurelles conformes aux regles du depot.
+description: Utiliser ce skill quand il faut generer un layout de cadre applicatif compose de slots reutilisables, landmarks accessibles et zones structurelles conformes aux regles du depot.
 ---
 
 # Generateur de structure de cadre

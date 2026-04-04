@@ -1,6 +1,6 @@
 ---
 name: quebec-design-backstage-root-wrapper
-description: Encadrer un wrapper racine leger qui injecte theme, classes globales et contraintes communes. Utiliser ce skill quand une demande porte sur Root Wrapper Backstage Quebec dans l ecosysteme quebec-sd et Backstage.
+description: Encadrer un wrapper racine leger qui injecte theme, classes globales et contraintes communes. Utiliser ce skill quand une demande porte sur Root Wrapper Backstage Quebec dans l ecosysteme quebec-design et Backstage.
 ---
 
 # Root Wrapper Backstage Quebec
@@ -14,7 +14,7 @@ Encadrer un wrapper racine leger qui injecte theme, classes globales et contrain
 - niveau d action : wrapper racine ;
 - mode principal : safe for plugins ;
 - resultat attendu : gabarits, exemples, garde-fous et criteres de validation ;
-- contexte : collection de skills quebec-sd pour Web, React TypeScript et Backstage.
+- contexte : collection de skills quebec-design pour Web, React TypeScript et Backstage.
 
 ## Quand l utiliser
 

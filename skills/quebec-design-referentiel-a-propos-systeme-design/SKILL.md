@@ -1,6 +1,6 @@
 ---
 name: quebec-design-referentiel-a-propos-systeme-design
-description: Documenter ou adapter le sujet À propos du Système de design gouvernemental du referentiel Quebec.ca avec gabarit, controles et exemple de transposition dans le depot.
+description: Utiliser ce skill quand il faut documenter ou adapter le sujet À propos du Système de design gouvernemental du referentiel Quebec.ca avec gabarit, controles et exemple de transposition dans le depot.
 ---
 
 # À propos du Système de design gouvernemental
@@ -12,7 +12,7 @@ Produire ou reviser une fiche sur À propos du Système de design gouvernemental
 ## Quand l utiliser
 
 - creation d une page de documentation sur À propos du Système de design gouvernemental ;
-- adaptation d une regle Quebec.ca dans `quebec-sd` ;
+- adaptation d une regle Quebec.ca dans `quebec-design` ;
 - revue d un contenu existant pour le rapprocher du referentiel cible.
 
 ## Entrees attendues

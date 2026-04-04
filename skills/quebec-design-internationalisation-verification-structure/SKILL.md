@@ -1,6 +1,6 @@
 ---
 name: quebec-design-internationalisation-verification-structure
-description: Verifier qu'un cadre, une navigation ou un gabarit de page respecte les regles structurelles d'internationalisation du depot, avec francais par defaut et conservation du contexte.
+description: Utiliser ce skill quand il faut verifier qu'un cadre, une navigation ou un gabarit de page respecte les regles structurelles d'internationalisation du depot, avec francais par defaut et conservation du contexte.
 ---
 
 # Verificateur de structure i18n

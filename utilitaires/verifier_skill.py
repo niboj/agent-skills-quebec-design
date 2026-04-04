@@ -7,6 +7,21 @@ from pathlib import Path
 
 NAME_RE = re.compile(r"^[a-z0-9]+(-[a-z0-9]+)*$")
 MAX_NAME_LENGTH = 64
+TRIGGER_PHRASES = (
+    "utiliser ce skill quand",
+    "utiliser ce skill pour",
+    "utiliser pour",
+    "utiliser lors",
+    "use this skill when",
+)
+PACKAGE_PREFIX_RE = re.compile(r"@quebec-sd/")
+BUT_HEADINGS = ("## But", "## Objectif")
+WHEN_HEADINGS = ("## Quand utiliser", "## Quand l utiliser", "## Quand l'utiliser", "## Quand l’utiliser")
+PROCEDURE_HEADINGS = ("## Procedure", "## Workflow", "## Etapes", "## Étapes")
+
+
+def strip_allowed_brands(text: str) -> str:
+    return PACKAGE_PREFIX_RE.sub("@PACKAGE/", text)
 
 
 def parse_frontmatter(text: str):
@@ -47,9 +62,11 @@ def check_skill_dir(skill_dir: Path):
     if name and skill_dir.name != name:
         issues.append(f"Le nom du dossier ne correspond pas au nom de skill : {skill_dir.name} != {name}")
 
+    normalized_description = description.lower()
+
     if not description:
         issues.append("Champ de frontmatter manquant : description")
-    elif "utiliser ce skill quand" not in description.lower() and "use this skill when" not in description.lower():
+    elif not any(phrase in normalized_description for phrase in TRIGGER_PHRASES):
         issues.append("La description doit indiquer explicitement quand utiliser le skill")
     elif len(description) > 1024:
         issues.append("La description depasse 1024 caracteres")
@@ -60,11 +77,15 @@ def check_skill_dir(skill_dir: Path):
     if len(body.splitlines()) > 500:
         issues.append("Le corps de SKILL.md depasse 500 lignes")
 
-    if "## But" not in body:
+    normalized_text = strip_allowed_brands(description + "\n" + body)
+    if "quebec-sd" in normalized_text:
+        issues.append("Restes de branding detectes : remplacer quebec-sd par quebec-design hors noms de packages")
+
+    if not any(heading in body for heading in BUT_HEADINGS):
         issues.append("Titre recommande manquant : ## But")
-    if "## Quand utiliser" not in body:
+    if not any(heading in body for heading in WHEN_HEADINGS):
         issues.append("Titre recommande manquant : ## Quand utiliser")
-    if "## Procedure" not in body:
+    if not any(heading in body for heading in PROCEDURE_HEADINGS):
         issues.append("Titre recommande manquant : ## Procedure")
 
     refs_dir = skill_dir / "references"

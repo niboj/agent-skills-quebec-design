@@ -1,6 +1,6 @@
 ---
 name: quebec-design-backstage-alert
-description: Normaliser les alertes contextuelles et systeme avec style Quebec et severites claires. Utiliser ce skill quand une demande porte sur Alerte Backstage Quebec dans l ecosysteme quebec-sd et Backstage.
+description: Normaliser les alertes contextuelles et systeme avec style Quebec et severites claires. Utiliser ce skill quand une demande porte sur Alerte Backstage Quebec dans l ecosysteme quebec-design et Backstage.
 ---
 
 # Alerte Backstage Quebec
@@ -14,7 +14,7 @@ Normaliser les alertes contextuelles et systeme avec style Quebec et severites c
 - niveau d action : wrapper ;
 - mode principal : safe for plugins ;
 - resultat attendu : gabarits, exemples, garde-fous et criteres de validation ;
-- contexte : collection de skills quebec-sd pour Web, React TypeScript et Backstage.
+- contexte : collection de skills quebec-design pour Web, React TypeScript et Backstage.
 
 ## Quand l utiliser
 

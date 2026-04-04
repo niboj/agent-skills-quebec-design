@@ -1,6 +1,6 @@
 ---
 name: quebec-design-mise-en-page-selection-gabarit-page
-description: Choisir le gabarit de page approprie selon le besoin fonctionnel, le type d'application et le cadre retenu, puis rappeler les regles structurelles associees.
+description: Utiliser ce skill quand il faut choisir le gabarit de page approprie selon le besoin fonctionnel, le type d'application et le cadre retenu, puis rappeler les regles structurelles associees.
 ---
 
 # Selecteur de gabarit de page

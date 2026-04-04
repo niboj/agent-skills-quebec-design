@@ -1,6 +1,6 @@
 ---
 name: quebec-design-mise-en-page-verification-tableau-de-bord
-description: Evaluer un tableau de bord pour verifier la priorisation de l'information, la densite, la gouvernance des blocs et l'alignement avec le cadre retenu.
+description: Utiliser ce skill quand il faut evaluer un tableau de bord pour verifier la priorisation de l'information, la densite, la gouvernance des blocs et l'alignement avec le cadre retenu.
 ---
 
 # Verificateur de gouvernance tableau de bord

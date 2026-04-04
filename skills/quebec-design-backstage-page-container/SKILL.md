@@ -1,6 +1,6 @@
 ---
 name: quebec-design-backstage-page-container
-description: Fournir un conteneur de page compatible pour plugins tiers et pages internes. Utiliser ce skill quand une demande porte sur Page Container Backstage Quebec dans l ecosysteme quebec-sd et Backstage.
+description: Fournir un conteneur de page compatible pour plugins tiers et pages internes. Utiliser ce skill quand une demande porte sur Page Container Backstage Quebec dans l ecosysteme quebec-design et Backstage.
 ---
 
 # Page Container Backstage Quebec
@@ -14,7 +14,7 @@ Fournir un conteneur de page compatible pour plugins tiers et pages internes.
 - niveau d action : conteneur ;
 - mode principal : safe for plugins ;
 - resultat attendu : gabarits, exemples, garde-fous et criteres de validation ;
-- contexte : collection de skills quebec-sd pour Web, React TypeScript et Backstage.
+- contexte : collection de skills quebec-design pour Web, React TypeScript et Backstage.
 
 ## Quand l utiliser
 

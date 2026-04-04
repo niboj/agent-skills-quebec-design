@@ -1,6 +1,6 @@
 ---
 name: quebec-design-internationalisation-preparation-rtl
-description: Evaluer le niveau de preparation RTL des composants, layouts et icones du depot, sans activer immediatement une langue RTL en production.
+description: Utiliser ce skill quand il faut evaluer le niveau de preparation RTL des composants, layouts et icones du depot, sans activer immediatement une langue RTL en production.
 ---
 
 # i18n RTL Readiness

@@ -1,6 +1,6 @@
 ---
 name: quebec-design-backstage-select
-description: Encadrer les listes de selection Quebec dans Backstage sans casser les contrats de plugin. Utiliser ce skill quand une demande porte sur Select Backstage Quebec dans l ecosysteme quebec-sd et Backstage.
+description: Encadrer les listes de selection Quebec dans Backstage sans casser les contrats de plugin. Utiliser ce skill quand une demande porte sur Select Backstage Quebec dans l ecosysteme quebec-design et Backstage.
 ---
 
 # Select Backstage Quebec
@@ -14,7 +14,7 @@ Encadrer les listes de selection Quebec dans Backstage sans casser les contrats 
 - niveau d action : wrapper ;
 - mode principal : safe for plugins ;
 - resultat attendu : gabarits, exemples, garde-fous et criteres de validation ;
-- contexte : collection de skills quebec-sd pour Web, React TypeScript et Backstage.
+- contexte : collection de skills quebec-design pour Web, React TypeScript et Backstage.
 
 ## Quand l utiliser
 

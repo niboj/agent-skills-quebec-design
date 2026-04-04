@@ -1,6 +1,6 @@
 ---
 name: quebec-design-mise-en-page-shell-quebec-ca
-description: Cadrer, concevoir ou verifier une page voulant reprendre le shell de quebec.ca en distinguant clairement composants SDG, compositions locales et zones editoriales structurelles.
+description: Utiliser ce skill quand il faut cadrer, concevoir ou verifier une page voulant reprendre le shell de quebec.ca en distinguant clairement composants SDG, compositions locales et zones editoriales structurelles.
 ---
 
 # Shell quebec.ca
@@ -63,7 +63,7 @@ Qualifier les zones structurelles d'une page inspiree de `quebec.ca` avant de ch
 - considerer la parite visuelle minimale du footer de type `quebec.ca` comme `bandeau institutionnel + footer inferieur` ;
 - inspecter `https://www.quebec.ca/` quand la demande porte sur la fidelite visuelle d'un layout complet ;
 - utiliser `design.quebec.ca` pour comprendre les composants, modeles et fondations ;
-- garder la distinction entre shell `quebec.ca` et SDG reutilisable dans `quebec-sd`.
+- garder la distinction entre shell `quebec.ca` et SDG reutilisable dans `quebec-design`.
 
 ## Exemple d'assemblage
 

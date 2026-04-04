@@ -1,6 +1,6 @@
 ---
 name: quebec-design-referentiel-design-modeles-visualisation-donnees
-description: Documenter ou adapter le sujet Visualisation de données du referentiel Quebec.ca avec gabarit, controles et exemple de transposition dans le depot.
+description: Utiliser ce skill quand il faut documenter ou adapter le sujet Visualisation de données du referentiel Quebec.ca avec gabarit, controles et exemple de transposition dans le depot.
 ---
 
 # Visualisation de données

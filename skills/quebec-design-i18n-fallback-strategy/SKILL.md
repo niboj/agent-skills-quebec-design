@@ -1,6 +1,6 @@
 ---
 name: quebec-design-i18n-fallback-strategy
-description: Definir une strategie de fallback linguistique i18next coherente avec les langues, variantes regionales et regles UX du depot.
+description: Utiliser ce skill quand il faut definir une strategie de fallback linguistique i18next coherente avec les langues, variantes regionales et regles UX du depot.
 ---
 
 # Fallback Strategy

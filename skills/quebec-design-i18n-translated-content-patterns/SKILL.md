@@ -1,6 +1,6 @@
 ---
 name: quebec-design-i18n-translated-content-patterns
-description: Encadrer la traduction du contenu simple et riche avec i18next et react-i18next, en distinguant `t()` et `Trans` et en couvrant libelles, aides, erreurs et messages d'interface.
+description: Utiliser ce skill quand il faut encadrer la traduction du contenu simple et riche avec i18next et react-i18next, en distinguant `t()` et `Trans` et en couvrant libelles, aides, erreurs et messages d'interface.
 ---
 
 # Translated Content Patterns

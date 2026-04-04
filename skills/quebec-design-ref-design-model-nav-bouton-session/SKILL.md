@@ -1,6 +1,6 @@
 ---
 name: quebec-design-ref-design-model-nav-bouton-session
-description: Documenter ou adapter le sujet Bouton de session du referentiel Quebec.ca avec gabarit, controles et exemple de transposition dans le depot.
+description: Utiliser ce skill quand il faut documenter ou adapter le sujet Bouton de session du referentiel Quebec.ca avec gabarit, controles et exemple de transposition dans le depot.
 ---
 
 # Bouton de session
@@ -12,7 +12,7 @@ Produire ou reviser une fiche sur Bouton de session alignee sur le referentiel d
 ## Quand l utiliser
 
 - creation d une page de documentation sur Bouton de session ;
-- adaptation d une regle Quebec.ca dans `quebec-sd` ;
+- adaptation d une regle Quebec.ca dans `quebec-design` ;
 - revue d un contenu existant pour le rapprocher du referentiel cible.
 
 ## Entrees attendues
@@ -99,7 +99,7 @@ Utiliser ce skill pour cadrer une regle, un composant, un modele ou un regroupem
 
 - exemple minimal ;
 - exemple avance avec cas limites ;
-- adaptation au contexte `quebec-sd`.
+- adaptation au contexte `quebec-design`.
 
 ## États
 

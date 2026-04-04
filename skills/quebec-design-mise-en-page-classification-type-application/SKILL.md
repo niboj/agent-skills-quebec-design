@@ -1,6 +1,6 @@
 ---
 name: quebec-design-mise-en-page-classification-type-application
-description: Classifier une application Web gouvernementale parmi les types officiels du depot et recommander le le cadre, la navigation et les obligations structurelles associees.
+description: Utiliser ce skill quand il faut classifier une application Web gouvernementale parmi les types officiels du depot et recommander le le cadre, la navigation et les obligations structurelles associees.
 ---
 
 # Classificateur de type d'application

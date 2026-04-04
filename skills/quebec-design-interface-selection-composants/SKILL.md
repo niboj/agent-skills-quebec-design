@@ -1,6 +1,6 @@
 ---
 name: quebec-design-interface-selection-composants
-description: Choisir, integrer et diagnostiquer les composants du depot a partir d'un besoin UI, en reutilisant les composants partages, les tokens et les cadres applicatifs existants.
+description: Utiliser ce skill quand il faut choisir, integrer et diagnostiquer les composants du depot a partir d'un besoin UI, en reutilisant les composants partages, les tokens et les cadres applicatifs existants.
 ---
 
 # Selection de composants

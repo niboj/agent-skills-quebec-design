@@ -1,6 +1,6 @@
 ---
 name: quebec-design-i18n-namespaces-and-files
-description: Definir une strategie de namespaces, de fichiers et de decoupage des ressources i18next pour les applications, pages, modules et bibliotheques UI du depot.
+description: Utiliser ce skill quand il faut definir une strategie de namespaces, de fichiers et de decoupage des ressources i18next pour les applications, pages, modules et bibliotheques UI du depot.
 ---
 
 # Namespaces and Files

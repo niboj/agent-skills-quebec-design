@@ -1,6 +1,6 @@
 ---
 name: quebec-design-i18n-json-schema-and-key-conventions
-description: Imposer une structure JSON, des conventions de cles et une profondeur de schema coherentes pour les catalogues i18next du depot.
+description: Utiliser ce skill quand il faut imposer une structure JSON, des conventions de cles et une profondeur de schema coherentes pour les catalogues i18next du depot.
 ---
 
 # JSON Schema and Key Conventions

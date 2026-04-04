@@ -1,6 +1,6 @@
 ---
 name: quebec-design-internationalisation-pseudolocalisation
-description: Activer, utiliser et analyser la pseudo-localisation dans ce depot pour verifier l'allongement des textes, detecter les chaines oubliees et tester la robustesse des interfaces.
+description: Utiliser ce skill quand il faut activer, utiliser et analyser la pseudo-localisation dans ce depot pour verifier l'allongement des textes, detecter les chaines oubliees et tester la robustesse des interfaces.
 ---
 
 # i18n Pseudolocalization

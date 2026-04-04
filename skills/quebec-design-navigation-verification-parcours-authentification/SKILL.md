@@ -1,6 +1,6 @@
 ---
 name: quebec-design-navigation-verification-parcours-authentification
-description: Evaluer un flux d'authentification, d'inscription, de recuperation d'acces ou de deconnexion sous l'angle structurel, UX, i18n et accessibilite.
+description: Utiliser ce skill quand il faut evaluer un flux d'authentification, d'inscription, de recuperation d'acces ou de deconnexion sous l'angle structurel, UX, i18n et accessibilite.
 ---
 
 # Verificateur de parcours d'authentification

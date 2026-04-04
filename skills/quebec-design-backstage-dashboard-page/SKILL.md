@@ -1,6 +1,6 @@
 ---
 name: quebec-design-backstage-dashboard-page
-description: Definir un patron de tableau de bord interne aligne sur Quebec et Backstage. Utiliser ce skill quand une demande porte sur Dashboard Page Backstage Quebec dans l ecosysteme quebec-sd et Backstage.
+description: Definir un patron de tableau de bord interne aligne sur Quebec et Backstage. Utiliser ce skill quand une demande porte sur Dashboard Page Backstage Quebec dans l ecosysteme quebec-design et Backstage.
 ---
 
 # Dashboard Page Backstage Quebec
@@ -14,7 +14,7 @@ Definir un patron de tableau de bord interne aligne sur Quebec et Backstage.
 - niveau d action : patron d usage ;
 - mode principal : reserved for owned pages ;
 - resultat attendu : gabarits, exemples, garde-fous et criteres de validation ;
-- contexte : collection de skills quebec-sd pour Web, React TypeScript et Backstage.
+- contexte : collection de skills quebec-design pour Web, React TypeScript et Backstage.
 
 ## Quand l utiliser
 

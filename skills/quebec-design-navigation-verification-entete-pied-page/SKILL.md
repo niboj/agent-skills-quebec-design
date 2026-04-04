@@ -1,6 +1,6 @@
 ---
 name: quebec-design-navigation-verification-entete-pied-page
-description: Verifier que le header et le footer d'une application respectent les obligations du type d'application, du cadre et des regles de langue et d'accessibilite.
+description: Utiliser ce skill quand il faut verifier que le header et le footer d'une application respectent les obligations du type d'application, du cadre et des regles de langue et d'accessibilite.
 ---
 
 # Verificateur de conformite entete pied de page

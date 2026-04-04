@@ -1,6 +1,6 @@
 ---
 name: quebec-design-backstage-tabs
-description: Adapter les onglets Backstage avec navigation clavier et etats visibles. Utiliser ce skill quand une demande porte sur Onglets Backstage Quebec dans l ecosysteme quebec-sd et Backstage.
+description: Adapter les onglets Backstage avec navigation clavier et etats visibles. Utiliser ce skill quand une demande porte sur Onglets Backstage Quebec dans l ecosysteme quebec-design et Backstage.
 ---
 
 # Onglets Backstage Quebec
@@ -14,7 +14,7 @@ Adapter les onglets Backstage avec navigation clavier et etats visibles.
 - niveau d action : wrapper ;
 - mode principal : safe for plugins avec garde-fous ;
 - resultat attendu : gabarits, exemples, garde-fous et criteres de validation ;
-- contexte : collection de skills quebec-sd pour Web, React TypeScript et Backstage.
+- contexte : collection de skills quebec-design pour Web, React TypeScript et Backstage.
 
 ## Quand l utiliser
 

@@ -1,6 +1,6 @@
 ---
 name: quebec-design-i18n-plurals-context-formatting
-description: Normaliser les pluriels, les contextes et le formatage i18next pour les nombres, dates, monnaies et variantes de message du depot.
+description: Utiliser ce skill quand il faut normaliser les pluriels, les contextes et le formatage i18next pour les nombres, dates, monnaies et variantes de message du depot.
 ---
 
 # Plurals Context Formatting

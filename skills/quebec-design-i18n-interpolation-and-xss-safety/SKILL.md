@@ -1,6 +1,6 @@
 ---
 name: quebec-design-i18n-interpolation-and-xss-safety
-description: Encadrer l'interpolation de variables dans i18next et react-i18next, avec regles de securite, prevention XSS et patrons de messages dynamiques maitrises.
+description: Utiliser ce skill quand il faut encadrer l'interpolation de variables dans i18next et react-i18next, avec regles de securite, prevention XSS et patrons de messages dynamiques maitrises.
 ---
 
 # Interpolation and XSS Safety

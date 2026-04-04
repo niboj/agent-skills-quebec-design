@@ -1,6 +1,6 @@
 ---
 name: quebec-design-layout-page-connexion
-description: Structurer une page de connexion Quebec reservee aux parcours maitrises. Utiliser ce skill quand une demande porte sur Layout page connexion Quebec dans l ecosysteme quebec-sd et Backstage.
+description: Structurer une page de connexion Quebec reservee aux parcours maitrises. Utiliser ce skill quand une demande porte sur Layout page connexion Quebec dans l ecosysteme quebec-design et Backstage.
 ---
 
 # Layout page connexion Quebec
@@ -14,7 +14,7 @@ Structurer une page de connexion Quebec reservee aux parcours maitrises.
 - niveau d action : layout ;
 - mode principal : reserved for owned pages ;
 - resultat attendu : gabarits, exemples, garde-fous et criteres de validation ;
-- contexte : collection de skills quebec-sd pour Web, React TypeScript et Backstage.
+- contexte : collection de skills quebec-design pour Web, React TypeScript et Backstage.
 
 ## Quand l utiliser
 

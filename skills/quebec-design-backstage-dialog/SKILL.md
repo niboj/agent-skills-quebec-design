@@ -1,6 +1,6 @@
 ---
 name: quebec-design-backstage-dialog
-description: Encadrer les dialogues modaux Backstage avec focus, etiquettes et actions conformes. Utiliser ce skill quand une demande porte sur Dialogue Backstage Quebec dans l ecosysteme quebec-sd et Backstage.
+description: Encadrer les dialogues modaux Backstage avec focus, etiquettes et actions conformes. Utiliser ce skill quand une demande porte sur Dialogue Backstage Quebec dans l ecosysteme quebec-design et Backstage.
 ---
 
 # Dialogue Backstage Quebec
@@ -14,7 +14,7 @@ Encadrer les dialogues modaux Backstage avec focus, etiquettes et actions confor
 - niveau d action : wrapper ;
 - mode principal : safe for plugins avec garde-fous ;
 - resultat attendu : gabarits, exemples, garde-fous et criteres de validation ;
-- contexte : collection de skills quebec-sd pour Web, React TypeScript et Backstage.
+- contexte : collection de skills quebec-design pour Web, React TypeScript et Backstage.
 
 ## Quand l utiliser
 

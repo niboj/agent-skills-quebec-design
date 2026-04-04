@@ -1,6 +1,6 @@
 ---
 name: quebec-design-backstage-theme
-description: Definir le theme global Quebec pour Backstage sans remplacer le shell applicatif. Utiliser ce skill quand une demande porte sur Theme Backstage Quebec dans l ecosysteme quebec-sd et Backstage.
+description: Definir le theme global Quebec pour Backstage sans remplacer le shell applicatif. Utiliser ce skill quand une demande porte sur Theme Backstage Quebec dans l ecosysteme quebec-design et Backstage.
 ---
 
 # Theme Backstage Quebec
@@ -14,7 +14,7 @@ Definir le theme global Quebec pour Backstage sans remplacer le shell applicatif
 - niveau d action : theme ;
 - mode principal : safe for plugins ;
 - resultat attendu : gabarits, exemples, garde-fous et criteres de validation ;
-- contexte : collection de skills quebec-sd pour Web, React TypeScript et Backstage.
+- contexte : collection de skills quebec-design pour Web, React TypeScript et Backstage.
 
 ## Quand l utiliser
 

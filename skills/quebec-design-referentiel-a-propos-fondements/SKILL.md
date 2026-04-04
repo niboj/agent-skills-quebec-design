@@ -1,6 +1,6 @@
 ---
 name: quebec-design-referentiel-a-propos-fondements
-description: Documenter ou adapter le sujet Fondements du referentiel Quebec.ca avec gabarit, controles et exemple de transposition dans le depot.
+description: Utiliser ce skill quand il faut documenter ou adapter le sujet Fondements du referentiel Quebec.ca avec gabarit, controles et exemple de transposition dans le depot.
 ---
 
 # Fondements
@@ -12,7 +12,7 @@ Produire ou reviser une fiche sur Fondements alignee sur le referentiel du Syste
 ## Quand l utiliser
 
 - creation d une page de documentation sur Fondements ;
-- adaptation d une regle Quebec.ca dans `quebec-sd` ;
+- adaptation d une regle Quebec.ca dans `quebec-design` ;
 - revue d un contenu existant pour le rapprocher du referentiel cible.
 
 ## Entrees attendues

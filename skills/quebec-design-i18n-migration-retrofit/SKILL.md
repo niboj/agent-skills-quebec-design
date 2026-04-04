@@ -1,6 +1,6 @@
 ---
 name: quebec-design-i18n-migration-retrofit
-description: Planifier une migration progressive vers i18next et react-i18next dans un site existant, avec reperage des chaines en dur, sequence d'introduction et retrofit par page ou module.
+description: Utiliser ce skill quand il faut planifier une migration progressive vers i18next et react-i18next dans un site existant, avec reperage des chaines en dur, sequence d'introduction et retrofit par page ou module.
 ---
 
 # i18n Migration Retrofit

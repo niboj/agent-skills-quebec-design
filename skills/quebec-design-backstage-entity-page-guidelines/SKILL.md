@@ -1,6 +1,6 @@
 ---
 name: quebec-design-backstage-entity-page-guidelines
-description: Encadrer les adaptations Quebec des entity pages Backstage sans casser les extensions. Utiliser ce skill quand une demande porte sur Entity Page Guidelines Backstage Quebec dans l ecosysteme quebec-sd et Backstage.
+description: Encadrer les adaptations Quebec des entity pages Backstage sans casser les extensions. Utiliser ce skill quand une demande porte sur Entity Page Guidelines Backstage Quebec dans l ecosysteme quebec-design et Backstage.
 ---
 
 # Entity Page Guidelines Backstage Quebec
@@ -14,7 +14,7 @@ Encadrer les adaptations Quebec des entity pages Backstage sans casser les exten
 - niveau d action : patron d usage ;
 - mode principal : safe for plugins avec garde-fous ;
 - resultat attendu : gabarits, exemples, garde-fous et criteres de validation ;
-- contexte : collection de skills quebec-sd pour Web, React TypeScript et Backstage.
+- contexte : collection de skills quebec-design pour Web, React TypeScript et Backstage.
 
 ## Quand l utiliser
 

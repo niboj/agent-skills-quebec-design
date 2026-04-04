@@ -1,6 +1,6 @@
 ---
 name: quebec-design-backstage-link
-description: Encadrer un wrapper de lien Quebec pour Backstage avec styles, etats et usages surs. Utiliser ce skill quand une demande porte sur Lien Backstage Quebec dans l ecosysteme quebec-sd et Backstage.
+description: Encadrer un wrapper de lien Quebec pour Backstage avec styles, etats et usages surs. Utiliser ce skill quand une demande porte sur Lien Backstage Quebec dans l ecosysteme quebec-design et Backstage.
 ---
 
 # Lien Backstage Quebec
@@ -14,7 +14,7 @@ Encadrer un wrapper de lien Quebec pour Backstage avec styles, etats et usages s
 - niveau d action : wrapper ;
 - mode principal : safe for plugins ;
 - resultat attendu : gabarits, exemples, garde-fous et criteres de validation ;
-- contexte : collection de skills quebec-sd pour Web, React TypeScript et Backstage.
+- contexte : collection de skills quebec-design pour Web, React TypeScript et Backstage.
 
 ## Quand l utiliser
 

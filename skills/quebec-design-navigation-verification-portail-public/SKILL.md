@@ -1,6 +1,6 @@
 ---
 name: quebec-design-navigation-verification-portail-public
-description: Evaluer la conformite d'un portail public non authentifie face aux regles de cadre, de navigation, d'internationalisation et d'accessibilite du depot.
+description: Utiliser ce skill quand il faut evaluer la conformite d'un portail public non authentifie face aux regles de cadre, de navigation, d'internationalisation et d'accessibilite du depot.
 ---
 
 # Verificateur de conformite portail public

@@ -1,6 +1,6 @@
 ---
 name: quebec-design-i18n-react-integration
-description: Integrer i18next et react-i18next dans des composants React du systeme de design, avec `useTranslation`, conventions `t()` et branchement de changement de langue.
+description: Utiliser ce skill quand il faut integrer i18next et react-i18next dans des composants React du systeme de design, avec `useTranslation`, conventions `t()` et branchement de changement de langue.
 ---
 
 # i18n React Integration

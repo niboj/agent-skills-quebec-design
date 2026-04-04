@@ -1,6 +1,6 @@
 ---
 name: quebec-design-referentiel-contenu-types-contenus-libelles-boutons
-description: Documenter ou adapter le sujet Libellés des boutons du referentiel Quebec.ca avec gabarit, controles et exemple de transposition dans le depot.
+description: Utiliser ce skill quand il faut documenter ou adapter le sujet Libellés des boutons du referentiel Quebec.ca avec gabarit, controles et exemple de transposition dans le depot.
 ---
 
 # Libellés des boutons
@@ -12,7 +12,7 @@ Produire ou reviser une fiche sur Libellés des boutons alignee sur le referenti
 ## Quand l utiliser
 
 - creation d une page de documentation sur Libellés des boutons ;
-- adaptation d une regle Quebec.ca dans `quebec-sd` ;
+- adaptation d une regle Quebec.ca dans `quebec-design` ;
 - revue d un contenu existant pour le rapprocher du referentiel cible.
 
 ## Entrees attendues
@@ -99,7 +99,7 @@ Utiliser ce skill pour cadrer une regle editoriale, un type de contenu ou un reg
 
 - exemple minimal ;
 - exemple avance avec cas limites ;
-- adaptation au contexte `quebec-sd`.
+- adaptation au contexte `quebec-design`.
 - adaptation au contexte Backstage pour boutons de plugin compatibles et actions de pages maitrisees.
 
 ## États

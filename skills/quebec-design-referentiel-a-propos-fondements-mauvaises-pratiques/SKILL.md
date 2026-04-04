@@ -1,6 +1,6 @@
 ---
 name: quebec-design-referentiel-a-propos-fondements-mauvaises-pratiques
-description: Documenter ou adapter le sujet Mauvaises pratiques en conception du referentiel Quebec.ca avec gabarit, controles et exemple de transposition dans le depot.
+description: Utiliser ce skill quand il faut documenter ou adapter le sujet Mauvaises pratiques en conception du referentiel Quebec.ca avec gabarit, controles et exemple de transposition dans le depot.
 ---
 
 # Mauvaises pratiques en conception
@@ -12,7 +12,7 @@ Produire ou reviser une fiche sur Mauvaises pratiques en conception alignee sur 
 ## Quand l utiliser
 
 - creation d une page de documentation sur Mauvaises pratiques en conception ;
-- adaptation d une regle Quebec.ca dans `quebec-sd` ;
+- adaptation d une regle Quebec.ca dans `quebec-design` ;
 - revue d un contenu existant pour le rapprocher du referentiel cible.
 
 ## Entrees attendues

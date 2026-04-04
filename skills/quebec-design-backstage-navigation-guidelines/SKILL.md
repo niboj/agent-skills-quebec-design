@@ -1,6 +1,6 @@
 ---
 name: quebec-design-backstage-navigation-guidelines
-description: Definir les regles de navigation Backstage Quebec sans remplacer le shell global. Utiliser ce skill quand une demande porte sur Navigation Guidelines Backstage Quebec dans l ecosysteme quebec-sd et Backstage.
+description: Definir les regles de navigation Backstage Quebec sans remplacer le shell global. Utiliser ce skill quand une demande porte sur Navigation Guidelines Backstage Quebec dans l ecosysteme quebec-design et Backstage.
 ---
 
 # Navigation Guidelines Backstage Quebec
@@ -14,7 +14,7 @@ Definir les regles de navigation Backstage Quebec sans remplacer le shell global
 - niveau d action : patron d usage ;
 - mode principal : safe for plugins avec garde-fous ;
 - resultat attendu : gabarits, exemples, garde-fous et criteres de validation ;
-- contexte : collection de skills quebec-sd pour Web, React TypeScript et Backstage.
+- contexte : collection de skills quebec-design pour Web, React TypeScript et Backstage.
 
 ## Quand l utiliser
 

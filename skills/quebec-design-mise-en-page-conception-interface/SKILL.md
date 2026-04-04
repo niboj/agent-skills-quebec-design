@@ -1,6 +1,6 @@
 ---
 name: quebec-design-mise-en-page-conception-interface
-description: Concevoir, revoir et harmoniser une interface complete a partir des cadres applicatifs, des gabarits de pages, des exigences UI, de l'accessibilite et des regles linguistiques du depot.
+description: Utiliser ce skill quand il faut concevoir, revoir et harmoniser une interface complete a partir des cadres applicatifs, des gabarits de pages, des exigences UI, de l'accessibilite et des regles linguistiques du depot.
 ---
 
 # Conception d'interface

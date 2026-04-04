@@ -1,6 +1,6 @@
 ---
 name: quebec-design-referentiel-design-modeles-connexion
-description: Documenter ou adapter le sujet Page de connexion du referentiel Quebec.ca avec gabarit, controles et exemple de transposition dans le depot.
+description: Utiliser ce skill quand il faut documenter ou adapter le sujet Page de connexion du referentiel Quebec.ca avec gabarit, controles et exemple de transposition dans le depot.
 ---
 
 # Page de connexion

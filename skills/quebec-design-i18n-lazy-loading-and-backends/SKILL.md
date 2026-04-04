@@ -1,6 +1,6 @@
 ---
 name: quebec-design-i18n-lazy-loading-and-backends
-description: Configurer le chargement progressif des ressources i18next, les backends et les strategies de bundling partiel pour des applications de grande taille.
+description: Utiliser ce skill quand il faut configurer le chargement progressif des ressources i18next, les backends et les strategies de bundling partiel pour des applications de grande taille.
 ---
 
 # Lazy Loading and Backends

@@ -1,6 +1,6 @@
 ---
 name: quebec-design-ref-contenu-ori-adresses-url
-description: Documenter ou adapter le sujet Adresses de page (URL) du referentiel Quebec.ca avec gabarit, controles et exemple de transposition dans le depot.
+description: Utiliser ce skill quand il faut documenter ou adapter le sujet Adresses de page (URL) du referentiel Quebec.ca avec gabarit, controles et exemple de transposition dans le depot.
 ---
 
 # Adresses de page (URL)
@@ -12,7 +12,7 @@ Produire ou reviser une fiche sur Adresses de page (URL) alignee sur le referent
 ## Quand l utiliser
 
 - creation d une page de documentation sur Adresses de page (URL) ;
-- adaptation d une regle Quebec.ca dans `quebec-sd` ;
+- adaptation d une regle Quebec.ca dans `quebec-design` ;
 - revue d un contenu existant pour le rapprocher du referentiel cible.
 
 ## Entrees attendues
@@ -98,7 +98,7 @@ Utiliser ce skill pour cadrer une regle editoriale, un type de contenu ou un reg
 
 - exemple minimal ;
 - exemple avance avec cas limites ;
-- adaptation au contexte `quebec-sd`.
+- adaptation au contexte `quebec-design`.
 
 ## États
 

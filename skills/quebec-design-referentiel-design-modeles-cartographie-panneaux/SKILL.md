@@ -1,6 +1,6 @@
 ---
 name: quebec-design-referentiel-design-modeles-cartographie-panneaux
-description: Documenter ou adapter le sujet Panneaux du referentiel Quebec.ca avec gabarit, controles et exemple de transposition dans le depot.
+description: Utiliser ce skill quand il faut documenter ou adapter le sujet Panneaux du referentiel Quebec.ca avec gabarit, controles et exemple de transposition dans le depot.
 ---
 
 # Panneaux

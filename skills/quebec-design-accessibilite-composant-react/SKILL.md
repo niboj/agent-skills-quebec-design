@@ -7,7 +7,7 @@ description: Utiliser lors de la creation ou de la refonte d’un composant Reac
 
 ## Objectif
 
-Créer un composant React accessible par défaut pour le monorepo `quebec-sd`.
+Créer un composant React accessible par défaut pour le monorepo `quebec-design`.
 
 ## Workflow
 

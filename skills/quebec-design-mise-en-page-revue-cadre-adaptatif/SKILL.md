@@ -1,6 +1,6 @@
 ---
 name: quebec-design-mise-en-page-revue-cadre-adaptatif
-description: Examiner un cadre ou une page sur petit ecran pour identifier les ruptures de layout, de priorisation et d'accessibilite.
+description: Utiliser ce skill quand il faut examiner un cadre ou une page sur petit ecran pour identifier les ruptures de layout, de priorisation et d'accessibilite.
 ---
 
 # Reviseur de cadre adaptatif

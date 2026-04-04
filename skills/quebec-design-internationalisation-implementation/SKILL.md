@@ -1,6 +1,6 @@
 ---
 name: quebec-design-internationalisation-implementation
-description: Guider l'implementation technique d'un composant ou d'un module compatible i18n dans ce depot, en reutilisant @quebec-sd/i18n, les catalogues de messages, les formats regionaux et les conventions linguistiques du systeme de design.
+description: Utiliser ce skill quand il faut guider l'implementation technique d'un composant ou d'un module compatible i18n dans ce depot, en reutilisant @quebec-sd/i18n, les catalogues de messages, les formats regionaux et les conventions linguistiques du systeme de design.
 ---
 
 # i18n Implementation

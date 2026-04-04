@@ -1,6 +1,6 @@
 ---
 name: quebec-design-ref-design-model-carto-carte-reference
-description: Documenter ou adapter le sujet Carte de référence du referentiel Quebec.ca avec gabarit, controles et exemple de transposition dans le depot.
+description: Utiliser ce skill quand il faut documenter ou adapter le sujet Carte de référence du referentiel Quebec.ca avec gabarit, controles et exemple de transposition dans le depot.
 ---
 
 # Carte de référence
@@ -12,7 +12,7 @@ Produire ou reviser une fiche sur Carte de référence alignee sur le referentie
 ## Quand l utiliser
 
 - creation d une page de documentation sur Carte de référence ;
-- adaptation d une regle Quebec.ca dans `quebec-sd` ;
+- adaptation d une regle Quebec.ca dans `quebec-design` ;
 - revue d un contenu existant pour le rapprocher du referentiel cible.
 
 ## Entrees attendues
@@ -98,7 +98,7 @@ Utiliser ce skill pour cadrer une regle, un composant, un modele ou un regroupem
 
 - exemple minimal ;
 - exemple avance avec cas limites ;
-- adaptation au contexte `quebec-sd`.
+- adaptation au contexte `quebec-design`.
 
 ## États
 

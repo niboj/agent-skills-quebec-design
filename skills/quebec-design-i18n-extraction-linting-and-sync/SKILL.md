@@ -1,6 +1,6 @@
 ---
 name: quebec-design-i18n-extraction-linting-and-sync
-description: Industrialiser l'extraction, le linting, la synchronisation des locales et la generation de types autour d'i18next, notamment avec i18next-cli et la CI du depot.
+description: Utiliser ce skill quand il faut industrialiser l'extraction, le linting, la synchronisation des locales et la generation de types autour d'i18next, notamment avec i18next-cli et la CI du depot.
 ---
 
 # Extraction Linting and Sync

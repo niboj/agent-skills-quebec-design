@@ -1,6 +1,6 @@
 ---
 name: quebec-design-navigation-page-authentification
-description: Concevoir des pages d'authentification, d'inscription, de recuperation d'acces et de deconnexion conformes au cadre structurel, a l'accessibilite et a l'internationalisation du depot.
+description: Utiliser ce skill quand il faut concevoir des pages d'authentification, d'inscription, de recuperation d'acces et de deconnexion conformes au cadre structurel, a l'accessibilite et a l'internationalisation du depot.
 ---
 
 # Concepteur de page d'authentification

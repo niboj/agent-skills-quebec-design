@@ -1,13 +1,13 @@
 ---
 name: quebec-design-plateforme-installation-utilisation
-description: Utiliser pour installer, lancer, verifier et utiliser correctement la quebec-sd, notamment pour le demarrage local, Docker, les commandes de validation, la structure du monorepo et les regles d’usage du socle partage.
+description: Utiliser pour installer, lancer, verifier et utiliser correctement la quebec-design, notamment pour le demarrage local, Docker, les commandes de validation, la structure du monorepo et les regles d’usage du socle partage.
 ---
 
 # Installer et Utiliser Plateforme-Web
 
 ## Objectif
 
-Aider a installer `quebec-sd`, a lancer le demonstrateur, a utiliser le monorepo correctement et a appliquer les commandes de verification adaptees.
+Aider a installer `quebec-design`, a lancer le demonstrateur, a utiliser le monorepo correctement et a appliquer les commandes de verification adaptees.
 
 ## Workflow
 
@@ -18,7 +18,7 @@ Aider a installer `quebec-sd`, a lancer le demonstrateur, a utiliser le monorepo
 
 2. Installer le workspace.
 ```bash
-cd quebec-sd
+cd quebec-design
 pnpm install
 ```
 

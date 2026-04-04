@@ -1,6 +1,6 @@
 ---
 name: quebec-design-i18n-typescript-safety
-description: Securiser i18next et react-i18next en TypeScript avec `CustomTypeOptions`, typage des ressources, namespace par defaut et experience de developpement stricte.
+description: Utiliser ce skill quand il faut securiser i18next et react-i18next en TypeScript avec `CustomTypeOptions`, typage des ressources, namespace par defaut et experience de developpement stricte.
 ---
 
 # TypeScript Safety

@@ -1,6 +1,6 @@
 ---
 name: quebec-design-ref-apropos-fondements-taches-objectifs
-description: Documenter ou adapter le sujet Tâches utilisateur et objectifs à accomplir du referentiel Quebec.ca avec gabarit, controles et exemple de transposition dans le depot.
+description: Utiliser ce skill quand il faut documenter ou adapter le sujet Tâches utilisateur et objectifs à accomplir du referentiel Quebec.ca avec gabarit, controles et exemple de transposition dans le depot.
 ---
 
 # Tâches utilisateur et objectifs à accomplir
@@ -12,7 +12,7 @@ Produire ou reviser une fiche sur Tâches utilisateur et objectifs à accomplir 
 ## Quand l utiliser
 
 - creation d une page de documentation sur Tâches utilisateur et objectifs à accomplir ;
-- adaptation d une regle Quebec.ca dans `quebec-sd` ;
+- adaptation d une regle Quebec.ca dans `quebec-design` ;
 - revue d un contenu existant pour le rapprocher du referentiel cible.
 
 ## Entrees attendues

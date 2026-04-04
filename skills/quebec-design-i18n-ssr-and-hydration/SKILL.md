@@ -1,6 +1,6 @@
 ---
 name: quebec-design-i18n-ssr-and-hydration
-description: Encadrer l'utilisation d'i18next et react-i18next en SSR, avec etat initial, hydratation stable et prevention du clignotement de langue au rendu initial.
+description: Utiliser ce skill quand il faut encadrer l'utilisation d'i18next et react-i18next en SSR, avec etat initial, hydratation stable et prevention du clignotement de langue au rendu initial.
 ---
 
 # SSR and Hydration

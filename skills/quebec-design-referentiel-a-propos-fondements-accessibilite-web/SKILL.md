@@ -1,6 +1,6 @@
 ---
 name: quebec-design-referentiel-a-propos-fondements-accessibilite-web
-description: Documenter ou adapter le sujet Standard et bonnes pratiques en accessibilité Web du referentiel Quebec.ca avec gabarit, controles et exemple de transposition dans le depot.
+description: Utiliser ce skill quand il faut documenter ou adapter le sujet Standard et bonnes pratiques en accessibilité Web du referentiel Quebec.ca avec gabarit, controles et exemple de transposition dans le depot.
 ---
 
 # Standard et bonnes pratiques en accessibilité Web
@@ -12,7 +12,7 @@ Produire ou reviser une fiche sur Standard et bonnes pratiques en accessibilité
 ## Quand l utiliser
 
 - creation d une page de documentation sur Standard et bonnes pratiques en accessibilité Web ;
-- adaptation d une regle Quebec.ca dans `quebec-sd` ;
+- adaptation d une regle Quebec.ca dans `quebec-design` ;
 - revue d un contenu existant pour le rapprocher du referentiel cible.
 
 ## Entrees attendues

@@ -1,6 +1,6 @@
 ---
 name: quebec-design-internationalisation-revue-accessibilite
-description: Evaluer les impacts d'accessibilite lies a la langue, au changement de langue et aux contenus multilingues, en combinant les exigences i18n et WCAG du depot.
+description: Utiliser ce skill quand il faut evaluer les impacts d'accessibilite lies a la langue, au changement de langue et aux contenus multilingues, en combinant les exigences i18n et WCAG du depot.
 ---
 
 # i18n Accessibility Review

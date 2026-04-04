@@ -1,6 +1,6 @@
 ---
 name: quebec-design-ref-contenu-ori-langue-trad
-description: Documenter ou adapter le sujet Langue et traduction du referentiel Quebec.ca avec gabarit, controles et exemple de transposition dans le depot.
+description: Utiliser ce skill quand il faut documenter ou adapter le sujet Langue et traduction du referentiel Quebec.ca avec gabarit, controles et exemple de transposition dans le depot.
 ---
 
 # Langue et traduction
@@ -12,7 +12,7 @@ Produire ou reviser une fiche sur Langue et traduction alignee sur le referentie
 ## Quand l utiliser
 
 - creation d une page de documentation sur Langue et traduction ;
-- adaptation d une regle Quebec.ca dans `quebec-sd` ;
+- adaptation d une regle Quebec.ca dans `quebec-design` ;
 - revue d un contenu existant pour le rapprocher du referentiel cible.
 
 ## Entrees attendues
@@ -98,7 +98,7 @@ Utiliser ce skill pour cadrer une regle editoriale, un type de contenu ou un reg
 
 - exemple minimal ;
 - exemple avance avec cas limites ;
-- adaptation au contexte `quebec-sd`.
+- adaptation au contexte `quebec-design`.
 
 ## États
 

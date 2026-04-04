@@ -1,6 +1,6 @@
 ---
 name: quebec-design-navigation-verification-recherche
-description: Evaluer la clarte d'une page de recherche ou de resultats, notamment la gestion des filtres, de la pagination, des etats vides et de la navigation clavier.
+description: Utiliser ce skill quand il faut evaluer la clarte d'une page de recherche ou de resultats, notamment la gestion des filtres, de la pagination, des etats vides et de la navigation clavier.
 ---
 
 # Verificateur UX recherche

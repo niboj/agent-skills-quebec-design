@@ -1,6 +1,6 @@
 ---
 name: quebec-design-backstage-owned-page
-description: Documenter le mode B pour pages internes et plugins maitrises. Utiliser ce skill quand une demande porte sur Owned Page Backstage Quebec dans l ecosysteme quebec-sd et Backstage.
+description: Documenter le mode B pour pages internes et plugins maitrises. Utiliser ce skill quand une demande porte sur Owned Page Backstage Quebec dans l ecosysteme quebec-design et Backstage.
 ---
 
 # Owned Page Backstage Quebec
@@ -14,7 +14,7 @@ Documenter le mode B pour pages internes et plugins maitrises.
 - niveau d action : patron d usage ;
 - mode principal : reserved for owned pages ;
 - resultat attendu : gabarits, exemples, garde-fous et criteres de validation ;
-- contexte : collection de skills quebec-sd pour Web, React TypeScript et Backstage.
+- contexte : collection de skills quebec-design pour Web, React TypeScript et Backstage.
 
 ## Quand l utiliser
 

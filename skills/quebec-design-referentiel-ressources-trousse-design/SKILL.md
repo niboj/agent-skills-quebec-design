@@ -1,6 +1,6 @@
 ---
 name: quebec-design-referentiel-ressources-trousse-design
-description: Documenter ou adapter le sujet Trousse de design du referentiel Quebec.ca avec gabarit, controles et exemple de transposition dans le depot.
+description: Utiliser ce skill quand il faut documenter ou adapter le sujet Trousse de design du referentiel Quebec.ca avec gabarit, controles et exemple de transposition dans le depot.
 ---
 
 # Trousse de design

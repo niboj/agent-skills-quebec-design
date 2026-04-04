@@ -1,6 +1,6 @@
 ---
 name: quebec-design-referentiel-ressources
-description: Documenter ou adapter le sujet Ressources du referentiel Quebec.ca avec gabarit, controles et exemple de transposition dans le depot.
+description: Utiliser ce skill quand il faut documenter ou adapter le sujet Ressources du referentiel Quebec.ca avec gabarit, controles et exemple de transposition dans le depot.
 ---
 
 # Ressources

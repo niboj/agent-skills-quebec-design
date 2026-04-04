@@ -1,6 +1,6 @@
 ---
 name: quebec-design-mise-en-page-page-tableau-de-bord
-description: Concevoir un tableau de bord de portail authentifie, d'espace libre-service ou d'administration avec priorisation claire de l'information et des actions.
+description: Utiliser ce skill quand il faut concevoir un tableau de bord de portail authentifie, d'espace libre-service ou d'administration avec priorisation claire de l'information et des actions.
 ---
 
 # Concepteur de page tableau de bord

@@ -1,6 +1,6 @@
 ---
 name: quebec-design-layout-page-erreur
-description: Structurer une page d erreur Quebec avec message clair et actions de reprise. Utiliser ce skill quand une demande porte sur Layout page erreur Quebec dans l ecosysteme quebec-sd et Backstage.
+description: Structurer une page d erreur Quebec avec message clair et actions de reprise. Utiliser ce skill quand une demande porte sur Layout page erreur Quebec dans l ecosysteme quebec-design et Backstage.
 ---
 
 # Layout page erreur Quebec
@@ -14,7 +14,7 @@ Structurer une page d erreur Quebec avec message clair et actions de reprise.
 - niveau d action : layout ;
 - mode principal : reserved for owned pages ;
 - resultat attendu : gabarits, exemples, garde-fous et criteres de validation ;
-- contexte : collection de skills quebec-sd pour Web, React TypeScript et Backstage.
+- contexte : collection de skills quebec-design pour Web, React TypeScript et Backstage.
 
 ## Quand l utiliser
 

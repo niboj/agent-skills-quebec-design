@@ -1,6 +1,6 @@
 ---
 name: quebec-design-backstage-search-field
-description: Fournir un champ de recherche Quebec compatible avec les usages courants de Backstage. Utiliser ce skill quand une demande porte sur Champ de recherche Backstage Quebec dans l ecosysteme quebec-sd et Backstage.
+description: Fournir un champ de recherche Quebec compatible avec les usages courants de Backstage. Utiliser ce skill quand une demande porte sur Champ de recherche Backstage Quebec dans l ecosysteme quebec-design et Backstage.
 ---
 
 # Champ de recherche Backstage Quebec
@@ -14,7 +14,7 @@ Fournir un champ de recherche Quebec compatible avec les usages courants de Back
 - niveau d action : wrapper ;
 - mode principal : safe for plugins ;
 - resultat attendu : gabarits, exemples, garde-fous et criteres de validation ;
-- contexte : collection de skills quebec-sd pour Web, React TypeScript et Backstage.
+- contexte : collection de skills quebec-design pour Web, React TypeScript et Backstage.
 
 ## Quand l utiliser
 

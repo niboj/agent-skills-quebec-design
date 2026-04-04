@@ -1,6 +1,6 @@
 ---
 name: quebec-design-referentiel-a-propos-dernieres-mise-a-jour
-description: Documenter ou adapter le sujet Dernières mises à jour du referentiel Quebec.ca avec gabarit, controles et exemple de transposition dans le depot.
+description: Utiliser ce skill quand il faut documenter ou adapter le sujet Dernières mises à jour du referentiel Quebec.ca avec gabarit, controles et exemple de transposition dans le depot.
 ---
 
 # Dernières mises à jour
@@ -12,7 +12,7 @@ Produire ou reviser une fiche sur Dernières mises à jour alignee sur le refere
 ## Quand l utiliser
 
 - creation d une page de documentation sur Dernières mises à jour ;
-- adaptation d une regle Quebec.ca dans `quebec-sd` ;
+- adaptation d une regle Quebec.ca dans `quebec-design` ;
 - revue d un contenu existant pour le rapprocher du referentiel cible.
 
 ## Entrees attendues

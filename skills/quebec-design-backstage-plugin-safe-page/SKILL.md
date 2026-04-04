@@ -1,6 +1,6 @@
 ---
 name: quebec-design-backstage-plugin-safe-page
-description: Documenter le mode A pour pages de plugins tiers ou peu maitrisees. Utiliser ce skill quand une demande porte sur Plugin Safe Page Backstage Quebec dans l ecosysteme quebec-sd et Backstage.
+description: Documenter le mode A pour pages de plugins tiers ou peu maitrisees. Utiliser ce skill quand une demande porte sur Plugin Safe Page Backstage Quebec dans l ecosysteme quebec-design et Backstage.
 ---
 
 # Plugin Safe Page Backstage Quebec
@@ -14,7 +14,7 @@ Documenter le mode A pour pages de plugins tiers ou peu maitrisees.
 - niveau d action : patron d usage ;
 - mode principal : safe for plugins ;
 - resultat attendu : gabarits, exemples, garde-fous et criteres de validation ;
-- contexte : collection de skills quebec-sd pour Web, React TypeScript et Backstage.
+- contexte : collection de skills quebec-design pour Web, React TypeScript et Backstage.
 
 ## Quand l utiliser
 

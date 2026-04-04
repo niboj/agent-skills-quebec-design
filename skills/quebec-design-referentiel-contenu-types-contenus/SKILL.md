@@ -1,6 +1,6 @@
 ---
 name: quebec-design-referentiel-contenu-types-contenus
-description: Documenter ou adapter le sujet Types de contenus du referentiel Quebec.ca avec gabarit, controles et exemple de transposition dans le depot.
+description: Utiliser ce skill quand il faut documenter ou adapter le sujet Types de contenus du referentiel Quebec.ca avec gabarit, controles et exemple de transposition dans le depot.
 ---
 
 # Types de contenus
@@ -12,7 +12,7 @@ Produire ou reviser une fiche sur Types de contenus alignee sur le referentiel d
 ## Quand l utiliser
 
 - creation d une page de documentation sur Types de contenus ;
-- adaptation d une regle Quebec.ca dans `quebec-sd` ;
+- adaptation d une regle Quebec.ca dans `quebec-design` ;
 - revue d un contenu existant pour le rapprocher du referentiel cible.
 
 ## Entrees attendues
@@ -98,7 +98,7 @@ Utiliser ce skill pour cadrer une regle editoriale, un type de contenu ou un reg
 
 - page d'index ou de regroupement ;
 - page feuille du meme sujet ;
-- adaptation au contexte `quebec-sd`.
+- adaptation au contexte `quebec-design`.
 
 ## États
 

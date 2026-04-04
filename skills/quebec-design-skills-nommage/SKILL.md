@@ -1,6 +1,6 @@
 ---
 name: quebec-design-skills-nommage
-description: Definir, verifier et corriger le nommage des skills du depot `quebec-design`, incluant le choix entre prefixe `quebec-design-` et famille generique, l alignement dossier/frontmatter, la limite operationnelle de 64 caracteres et la mise a jour des references documentaires et scripts.
+description: Utiliser ce skill quand il faut definir, verifier et corriger le nommage des skills du depot `quebec-design`, incluant le choix entre prefixe `quebec-design-` et famille generique, l alignement dossier/frontmatter, la limite operationnelle de 64 caracteres et la mise a jour des references documentaires et scripts.
 ---
 
 # Nommage des skills

@@ -1,6 +1,6 @@
 ---
 name: quebec-design-backstage-form-field
-description: Adapter les champs de formulaire Backstage avec labels, aides et erreurs conformes. Utiliser ce skill quand une demande porte sur Champ de formulaire Backstage Quebec dans l ecosysteme quebec-sd et Backstage.
+description: Adapter les champs de formulaire Backstage avec labels, aides et erreurs conformes. Utiliser ce skill quand une demande porte sur Champ de formulaire Backstage Quebec dans l ecosysteme quebec-design et Backstage.
 ---
 
 # Champ de formulaire Backstage Quebec
@@ -14,7 +14,7 @@ Adapter les champs de formulaire Backstage avec labels, aides et erreurs conform
 - niveau d action : wrapper ;
 - mode principal : safe for plugins ;
 - resultat attendu : gabarits, exemples, garde-fous et criteres de validation ;
-- contexte : collection de skills quebec-sd pour Web, React TypeScript et Backstage.
+- contexte : collection de skills quebec-design pour Web, React TypeScript et Backstage.
 
 ## Quand l utiliser
 

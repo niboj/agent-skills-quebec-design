@@ -1,6 +1,6 @@
 ---
 name: quebec-design-ref-design-model-carto-types-cartes
-description: Documenter ou adapter le sujet Types de cartes du referentiel Quebec.ca avec gabarit, controles et exemple de transposition dans le depot.
+description: Utiliser ce skill quand il faut documenter ou adapter le sujet Types de cartes du referentiel Quebec.ca avec gabarit, controles et exemple de transposition dans le depot.
 ---
 
 # Types de cartes
@@ -12,7 +12,7 @@ Produire ou reviser une fiche sur Types de cartes alignee sur le referentiel du 
 ## Quand l utiliser
 
 - creation d une page de documentation sur Types de cartes ;
-- adaptation d une regle Quebec.ca dans `quebec-sd` ;
+- adaptation d une regle Quebec.ca dans `quebec-design` ;
 - revue d un contenu existant pour le rapprocher du referentiel cible.
 
 ## Entrees attendues
@@ -98,7 +98,7 @@ Utiliser ce skill pour cadrer une regle, un composant, un modele ou un regroupem
 
 - page d'index ou de regroupement ;
 - page feuille du meme sujet ;
-- adaptation au contexte `quebec-sd`.
+- adaptation au contexte `quebec-design`.
 
 ## États
 

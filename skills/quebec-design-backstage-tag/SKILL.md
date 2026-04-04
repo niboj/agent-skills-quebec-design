@@ -1,6 +1,6 @@
 ---
 name: quebec-design-backstage-tag
-description: Normaliser etiquettes et marqueurs visuels Quebec dans l interface Backstage. Utiliser ce skill quand une demande porte sur Tag Backstage Quebec dans l ecosysteme quebec-sd et Backstage.
+description: Normaliser etiquettes et marqueurs visuels Quebec dans l interface Backstage. Utiliser ce skill quand une demande porte sur Tag Backstage Quebec dans l ecosysteme quebec-design et Backstage.
 ---
 
 # Tag Backstage Quebec
@@ -14,7 +14,7 @@ Normaliser etiquettes et marqueurs visuels Quebec dans l interface Backstage.
 - niveau d action : wrapper ;
 - mode principal : safe for plugins ;
 - resultat attendu : gabarits, exemples, garde-fous et criteres de validation ;
-- contexte : collection de skills quebec-sd pour Web, React TypeScript et Backstage.
+- contexte : collection de skills quebec-design pour Web, React TypeScript et Backstage.
 
 ## Quand l utiliser
 

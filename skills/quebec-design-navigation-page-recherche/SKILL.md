@@ -1,6 +1,6 @@
 ---
 name: quebec-design-navigation-page-recherche
-description: Concevoir des pages de recherche et de resultats avec structure, filtres, pagination et etats vides conformes au depot.
+description: Utiliser ce skill quand il faut concevoir des pages de recherche et de resultats avec structure, filtres, pagination et etats vides conformes au depot.
 ---
 
 # Concepteur de page recherche
