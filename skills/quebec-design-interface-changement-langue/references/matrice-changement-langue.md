@@ -32,7 +32,7 @@
 - lien de langue discret dont le contraste ou la visibilite est insuffisant ;
 - faux changement de langue qui ne traduit qu'une partie de la page.
 
-## Notes pour `quebec-sd`
+## Notes pour `quebec-design`
 
 - `GouvLanguageSelector` existe dans le depot, mais ne doit pas etre considere comme l'equivalent automatique du pattern public officiel a 2 langues ;
 - pour une page publique a 2 langues, preferer une liste de liens visible ;

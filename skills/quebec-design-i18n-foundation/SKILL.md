@@ -14,7 +14,7 @@ Creer une base i18next claire, documentee et compatible avec les regles linguist
 - initialisation d'une application i18next ;
 - ajout d'un fichier `i18n.ts` ;
 - definition des langues actives, du namespace par defaut et des plugins de base ;
-- cadrage d'une interoperation entre i18next et `@quebec-sd/i18n`.
+- cadrage d'une interoperation entre i18next et `@quebec-design/i18n`.
 
 ## Entrees attendues
 
@@ -51,7 +51,7 @@ Creer une base i18next claire, documentee et compatible avec les regles linguist
 
 4. Verifier la gouvernance.
 - francais canonique ;
-- pas de solution parallele non documentee a `@quebec-sd/i18n` ;
+- pas de solution parallele non documentee a `@quebec-design/i18n` ;
 - configuration prete a etre testee.
 
 ## Regles de decision

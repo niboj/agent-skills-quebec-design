@@ -1,6 +1,6 @@
 ---
 name: quebec-design-interface-internationalisation-fr-en
-description: Utiliser ce skill quand il faut concevoir, integrer ou reviser une interface francais-anglais dans ce depot, avec le francais comme langue canonique, en reutilisant @quebec-sd/i18n et les regles linguistiques du projet.
+description: Utiliser ce skill quand il faut concevoir, integrer ou reviser une interface francais-anglais dans ce depot, avec le francais comme langue canonique, en reutilisant @quebec-design/i18n et les regles linguistiques du projet.
 ---
 
 # Internationalisation fr-en
@@ -26,7 +26,7 @@ Concevoir ou revoir une interface francais-anglais alignee sur les regles du dep
 ## Sorties attendues
 
 - strategie fr-en recommandee ;
-- points d'integration `@quebec-sd/i18n` a utiliser ;
+- points d'integration `@quebec-design/i18n` a utiliser ;
 - ecarts de langue, de structure ou d'accessibilite ;
 - tests et documentation a mettre a jour.
 
@@ -48,8 +48,8 @@ Concevoir ou revoir une interface francais-anglais alignee sur les regles du dep
 - `packages/i18n-core/`
 
 3. Integrer correctement la fondation.
-- utiliser `@quebec-sd/i18n` pour les types et utilitaires server-safe ;
-- utiliser `@quebec-sd/i18n/react` pour les hooks et providers React ;
+- utiliser `@quebec-design/i18n` pour les types et utilitaires server-safe ;
+- utiliser `@quebec-design/i18n/react` pour les hooks et providers React ;
 - stocker les libelles visibles dans les messages, pas dans le composant ;
 - afficher les noms de langues dans leur propre langue, avec `Francais` en premier puis `English` si disponible ;
 - pour un site fr-en complet, garder un lien simple `Francais` ou `English` dans le bandeau PIV ou le header documente ;

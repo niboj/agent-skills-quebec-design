@@ -4,7 +4,7 @@
 
 - Nom: `quebec-design-plateforme-installation-utilisation`
 - Titre: Installer et Utiliser Plateforme-Web
-- Description: Utiliser pour installer, lancer, verifier et utiliser correctement la quebec-sd, notamment pour le demarrage local, Docker, les commandes de validation, la structure du monorepo et les regles d’usage du socle partage.
+- Description: Utiliser pour installer, lancer, verifier et utiliser correctement la quebec-design, notamment pour le demarrage local, Docker, les commandes de validation, la structure du monorepo et les regles d’usage du socle partage.
 
 ## Demande exemple
 

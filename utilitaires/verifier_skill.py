@@ -14,7 +14,8 @@ TRIGGER_PHRASES = (
     "utiliser lors",
     "use this skill when",
 )
-PACKAGE_PREFIX_RE = re.compile(r"@quebec-sd/")
+PACKAGE_PREFIX_RE = re.compile(r"@quebec-design/")
+LEGACY_PREFIX = "quebec" + "-sd"
 BUT_HEADINGS = ("## But", "## Objectif")
 WHEN_HEADINGS = ("## Quand utiliser", "## Quand l utiliser", "## Quand l'utiliser", "## Quand l’utiliser")
 PROCEDURE_HEADINGS = ("## Procedure", "## Workflow", "## Etapes", "## Étapes")
@@ -78,8 +79,8 @@ def check_skill_dir(skill_dir: Path):
         issues.append("Le corps de SKILL.md depasse 500 lignes")
 
     normalized_text = strip_allowed_brands(description + "\n" + body)
-    if "quebec-sd" in normalized_text:
-        issues.append("Restes de branding detectes : remplacer quebec-sd par quebec-design hors noms de packages")
+    if LEGACY_PREFIX in normalized_text:
+        issues.append("Restes de branding detectes : remplacer l ancien prefixe par quebec-design hors noms de packages")
 
     if not any(heading in body for heading in BUT_HEADINGS):
         issues.append("Titre recommande manquant : ## But")

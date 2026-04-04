@@ -56,7 +56,7 @@ Structurer un menu de parametres distinct de la navigation principale et du menu
 - utiliser le menu de parametres pour les preferences reversibles, pas pour la navigation ;
 - inclure la preference de theme lorsqu'elle est offerte ;
 - distinguer menu de parametres, menu utilisateur et selecteur de langue principal ;
-- utiliser `GouvThemeSwitcher` et `@quebec-sd/themes` quand un controle de theme est requis.
+- utiliser `GouvThemeSwitcher` et `@quebec-design/themes` quand un controle de theme est requis.
 - presenter le theme sombre comme une preference de confort optionnelle, pas comme un remplacement du theme `high-contrast` ;
 - privilegier un acces via une icone utilitaire ou une page de parametres dediee plutot qu'un detournement du menu principal ;
 - conserver l'option `system` ou equivalente quand le depot suit la preference du systeme.

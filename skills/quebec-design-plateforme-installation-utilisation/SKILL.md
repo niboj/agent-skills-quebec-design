@@ -36,8 +36,8 @@ Si le build Docker echoue avec un timeout reseau vers `registry.npmjs.org`, conf
 - Audit Lighthouse : `pnpm lighthouse`
 
 5. Appliquer les regles d’usage du socle.
-- Reutiliser `@quebec-sd/ui` avant de creer un composant local
-- Reutiliser `@quebec-sd/tokens` avant d’ajouter des valeurs visuelles locales
+- Reutiliser `@quebec-design/ui` avant de creer un composant local
+- Reutiliser `@quebec-design/tokens` avant d’ajouter des valeurs visuelles locales
 - Garder la logique metier dans les applications
 - Mettre a jour la documentation si les usages changent
 

@@ -3,7 +3,7 @@
 ## Installation
 
 ```bash
-cd quebec-sd
+cd quebec-design
 pnpm install
 ```
 

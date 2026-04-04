@@ -61,7 +61,7 @@ Mapper un besoin d'interface vers les bons composants, cadres et tokens du depot
 4. Integrer proprement.
 - utiliser les tokens ;
 - eviter les couleurs ou espacements codes en dur ;
-- aligner les libelles visibles avec `@quebec-sd/i18n`.
+- aligner les libelles visibles avec `@quebec-design/i18n`.
 - prevoir une variante de recherche deployee sous le bandeau lorsque la loupe est activee.
 - pour un menu principal public, privilegier une composition `elements de navigation + Plus + icones utilitaires + bouton de session`.
 - pour un footer de type `quebec.ca`, assembler un bandeau institutionnel puis un footer inferieur conforme au cadre.
@@ -76,9 +76,9 @@ Mapper un besoin d'interface vers les bons composants, cadres et tokens du depot
 
 ## Regles de decision
 
-- priorite a `@quebec-sd/ui` pour les composants de base ;
-- utiliser `@quebec-sd/ui` pour les cadres et les compositions de plus haut niveau ;
-- reutiliser `@quebec-sd/tokens` avant de creer une nouvelle valeur visuelle ;
+- priorite a `@quebec-design/ui` pour les composants de base ;
+- utiliser `@quebec-design/ui` pour les cadres et les compositions de plus haut niveau ;
+- reutiliser `@quebec-design/tokens` avant de creer une nouvelle valeur visuelle ;
 - documenter toute extension importante.
 - verifier que le composant choisi permet au nom du site de s'etendre verticalement sans casser l'alignement du bandeau.
 - verifier que la solution ne reintroduit pas un menu hamburger en mobile si le cadre vise un menu principal public.

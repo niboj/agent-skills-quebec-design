@@ -1,6 +1,6 @@
 ---
 name: quebec-design-interface-theme-sombre
-description: Utiliser ce skill quand il faut concevoir, integrer ou diagnostiquer une interface en theme sombre dans ce depot, en reutilisant @quebec-sd/themes, les tokens semantiques et les regles d'accessibilite du projet.
+description: Utiliser ce skill quand il faut concevoir, integrer ou diagnostiquer une interface en theme sombre dans ce depot, en reutilisant @quebec-design/themes, les tokens semantiques et les regles d'accessibilite du projet.
 ---
 
 # Theme sombre
@@ -49,7 +49,7 @@ Concevoir ou revoir une interface destinee au theme sombre sans dupliquer les co
 - `packages/ui/`
 
 3. Integrer avec les fondations du depot.
-- utiliser `@quebec-sd/themes` et les tokens semantiques ;
+- utiliser `@quebec-design/themes` et les tokens semantiques ;
 - suivre d'abord la preference du systeme, puis une preference utilisateur explicite si elle existe ;
 - ne pas coder de couleurs en dur dans l'application ;
 - ne pas melanger theme clair et theme sombre dans une meme interface active ;
@@ -83,7 +83,7 @@ Concevoir ou revoir une interface destinee au theme sombre sans dupliquer les co
 
 ## Contraintes
 
-- ne pas introduire de palette locale hors `@quebec-sd/themes` ;
+- ne pas introduire de palette locale hors `@quebec-design/themes` ;
 - ne pas casser le theme clair par un ajustement isole ;
 - ne pas presenter le theme sombre comme solution unique d'accessibilite ;
 - respecter WCAG 2.1 AA.

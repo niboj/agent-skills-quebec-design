@@ -61,7 +61,7 @@ Structurer ou refondre une interface complete sans casser l'architecture existan
 - pour une demande de fidelite visuelle globale a `quebec.ca`, comparer aussi avec `https://www.quebec.ca/`, pas seulement avec `design.quebec.ca`.
 
 4. Mapper les composants.
-- reutiliser `@quebec-sd/ui` ;
+- reutiliser `@quebec-design/ui` ;
 - privilegier les composants existants avant toute creation.
 
 5. Verifier la conformite.

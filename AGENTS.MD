@@ -6,100 +6,70 @@ Ces instructions s appliquent a tout le depot.
 
 ## Objectif du depot
 
-- Maintenir une bibliotheque de skills Markdown reutilisables orientees creation et maintenance de skills.
-- Privilegier un contenu clair, stable et portable vers Codex ou d autres runtimes compatibles Agent Skills.
-- Conserver une structure simple par skill, avec un dossier dedie sous `skills/`.
+- Maintenir une bibliotheque de skills Markdown dediees au systeme de design gouvernemental du Quebec.
+- Aider a appliquer, verifier, documenter et auditer la conformite UX, UI, contenu et accessibilite.
+- Conserver des skills exploitables localement dans Codex via `~/.codex/skills`.
 
 ## Regles de travail
 
-- Avant de modifier un skill, lire au minimum le `SKILL.md` du dossier concerne et les references directement liees a la demande.
-- Preserver les conventions deja visibles dans le depot: nommage stable, structure Markdown simple, responsabilite unique par skill.
-- Limiter les changements au perimetre utile. Ne pas refactorer plusieurs skills sans besoin explicite.
-- Ne pas introduire de format proprietaire ou de generation complexe quand un fichier Markdown suffit.
-- Si une regle locale est ajoutee plus bas dans l arborescence, elle prime sur ce fichier pour son sous-dossier.
+- Lire le `SKILL.md` cible avant toute modification.
+- Limiter les changements au perimetre demande.
+- Preserver la responsabilite unique de chaque skill.
+- Ne pas refondre plusieurs familles de skills sans besoin explicite.
+- Preferer une correction mecanique et repetable a des retouches manuelles diffuses quand le probleme est global.
 
-## Serie d agents pour la redaction de skills
+## Regles specifiques au domaine
 
-Utiliser ces roles comme chaine de travail quand la demande porte sur la creation, la refonte ou l evaluation d un skill.
-
-### 1. Agent Analyse Source
-
-- Mission: lire les articles de reference, la documentation source et les artefacts du depot.
-- Declenchement: quand un skill doit etre base sur une norme, une methode, une documentation interne ou une source externe.
-- Livrable: une synthese des concepts stables, des termes obligatoires, des risques d interpretation et des references a reutiliser.
-- Regles: extraire uniquement ce qui influence le contenu du skill; signaler les zones ambigues; citer les sources de travail dans la synthese.
-
-### 2. Agent Cadrage Skill
-
-- Mission: definir le perimetre du skill, son resultat attendu et le moment exact ou il doit etre active.
-- Declenchement: quand le besoin est encore large ou qu un skill existant est trop generique.
-- Livrable: nom du skill, promesse editoriale, cas d usage, non-objectifs et structure cible.
-- Regles: viser une responsabilite unique; eviter les skills fourre-tout; decrire l intention utilisateur plutot que l implementation interne.
-
-### 3. Agent Redaction Description
-
-- Mission: ecrire ou optimiser le champ `description` du `SKILL.md`.
-- Declenchement: quand le skill ne se declenche pas assez bien ou risque de se declencher trop souvent.
-- Livrable: une description concise orientee activation.
-- Regles: utiliser une formulation du type "Utiliser ce skill quand..."; viser quelques phrases; couvrir les formulations utilisateur probables.
-
-### 4. Agent Redaction Procedure
-
-- Mission: rediger le corps du `SKILL.md` avec une sequence d execution robuste.
-- Declenchement: quand la procedure est trop vague, trop longue ou difficile a suivre.
-- Livrable: sections claires pour objectif, entrees, etapes, controles qualite, sortie attendue et cas limites.
-- Regles: faire remonter dans le `SKILL.md` les contraintes importantes des references; expliquer les verifications avant remise; preferer des etapes testables a des consignes floues.
-
-### 5. Agent Scripts et Automatisation
-
-- Mission: decider si un script doit etre ajoute au skill et encadrer son usage.
-- Declenchement: quand la meme logique est repetee, quand une commande devient fragile ou quand une verification mecanique peut etre automatisee.
-- Livrable: decision "sans script" ou "avec script", prerequis, chemin relatif et mode d execution.
-- Regles: n ajouter un script que s il apporte un gain reel de fiabilite ou de repetabilite; documenter les prerequis; utiliser des chemins relatifs depuis la racine du skill.
-
-### 6. Agent Evaluation
-
-- Mission: evaluer le declenchement et la qualite de sortie du skill.
-- Declenchement: quand un skill nouveau ou refondu doit etre verifie.
-- Livrable: jeu de tests, assertions, constats, recommandations de correction.
-- Regles: tester avec et sans skill ou contre une version precedente; separer evaluation du declenchement et evaluation de la sortie; exiger des preuves concretes pour chaque verdict.
-
-## Workflow recommande
-
-1. Analyse Source
-2. Cadrage Skill
-3. Redaction Description
-4. Redaction Procedure
-5. Scripts et Automatisation, seulement si necessaire
-6. Evaluation
-
-## Regles specifiques aux skills de ce depot
-
-- Les `SKILL.md` doivent expliciter quand utiliser le skill, pas seulement ce qu il couvre.
-- Les skills portables doivent etre redigees en anglais sauf besoin local explicite.
-- La description doit favoriser le declenchement sur l intention utilisateur.
-- La procedure doit inclure une validation minimale de completude, coherence et tracabilite.
-- Les references `references/*.md` portent le detail; le `SKILL.md` doit en remonter les contraintes decisives pour eviter une execution trop generique.
-- Ne pas ajouter `scripts/` sans justification explicite. Les scripts doivent etre non interactifs.
-- Les utilitaires et templates de depot vivent hors des skills, dans `utilitaires/`, `gabarits/`, `references/` et `exemples/`.
-
-## Structure attendue d un skill
-
-- Un dossier sous `skills/` avec un nom explicite et stable.
-- Un fichier `SKILL.md` qui decrit le but, le contexte d usage, la procedure et la sortie attendue.
-- Des fichiers de reference dans `references/` seulement si necessaires a l execution du skill.
+- Utiliser `quebec-design-*` comme prefixe des skills du depot.
+- Ne pas reintroduire `quebec-design` dans les noms de skills, descriptions ou references internes de skills.
+- Les references a des packages ou bibliotheques `@quebec-design/*` sont autorisees quand elles decrivent un ecosysteme technique reel.
+- Distinguer clairement les skills d audit, de reference, de mise en oeuvre et de normalisation.
+- Pour les skills de contenu et de referentiel, conserver la terminologie du systeme de design Quebec.ca autant que possible.
 
 ## Regles de redaction
 
-- Rediger dans la langue principale du depot avec un ton stable et explicite.
-- Produire des instructions actionnables et verifiables.
-- Eviter les doublons entre `README.md`, `skills/README.md`, `SKILL.md` et les references.
-- Preferer le Markdown brut, lisible sans rendu particulier.
+- Rediger en francais.
+- Utiliser une description orientee declenchement, idealement avec une formulation de type `Utiliser ce skill quand...`.
+- Produire des instructions observables, actionnables et evaluables.
+- Garder `SKILL.md` concis et procedural.
+- Deplacer le detail lourd dans `references/`, `examples/`, `checklist.md`, `notes-accessibilite.md`, `template.html` ou `template.tsx` quand pertinent.
+
+## Structure attendue d un skill
+
+- un dossier sous `skills/<nom-skill>/`
+- un `SKILL.md`
+- des references ou exemples seulement si elles apportent une vraie valeur d execution ou de verification
+
+Selon la famille de skills, il peut aussi y avoir :
+
+- `checklist.md`
+- `notes-accessibilite.md`
+- `template.html`
+- `template.tsx`
+- `examples/`
+- `references/`
+- `evals/`
 
 ## Validation minimale
 
-- Verifier que les chemins cites existent.
-- Verifier que les liens entre `SKILL.md` et `references/` sont coherents.
-- Relire le diff pour eviter les contradictions entre skills voisins.
-- Verifier que la description d un skill indique clairement quand l utiliser.
-- Verifier que la sortie attendue est observable et evaluable.
+- Le nom du dossier doit correspondre au champ `name`.
+- La description doit indiquer quand utiliser la skill.
+- Les chemins cites dans `SKILL.md` doivent exister si la skill depend d artefacts locaux.
+- Les references a d autres skills doivent pointer vers des skills reelles du depot.
+- Les restes de branding `quebec-design` doivent etre elimines hors references `@quebec-design/*`.
+
+## Outils locaux
+
+- Utiliser `python3 utilitaires/verifier_skill.py <dossier>` pour verifier une skill.
+- Utiliser `python3 utilitaires/verifier_toutes_skills.py` pour verifier l ensemble.
+- Utiliser `python3 utilitaires/installer_skills_codex.py --force` pour installer les skills dans Codex.
+
+## Priorites de maintenance
+
+Quand plusieurs bonifications sont possibles, prioriser :
+
+1. la coherence du nommage ;
+2. la clarte de la description de declenchement ;
+3. l elimination des references obsoletes ;
+4. la qualite des checklists et des exemples ;
+5. l harmonisation structurelle des sections.

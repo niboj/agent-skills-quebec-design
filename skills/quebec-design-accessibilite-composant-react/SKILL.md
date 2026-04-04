@@ -11,7 +11,7 @@ Créer un composant React accessible par défaut pour le monorepo `quebec-design
 
 ## Workflow
 
-1. Chercher d’abord si `@quebec-sd/ui` couvre déjà le besoin.
+1. Chercher d’abord si `@quebec-design/ui` couvre déjà le besoin.
 2. Si une extension est nécessaire, partir du HTML sémantique natif.
 3. Ajouter seulement l’ARIA strictement nécessaire.
 4. Gérer clavier, focus visible, libellés, erreurs et descriptions.

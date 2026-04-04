@@ -4,7 +4,7 @@
 
 - Nom: `quebec-design-interface-theme-clair`
 - Titre: Theme clair
-- Description: Concevoir, integrer ou diagnostiquer une interface en theme clair dans ce depot, en reutilisant @quebec-sd/themes, les tokens semantiques et les regles UI du projet.
+- Description: Concevoir, integrer ou diagnostiquer une interface en theme clair dans ce depot, en reutilisant @quebec-design/themes, les tokens semantiques et les regles UI du projet.
 
 ## Demande exemple
 

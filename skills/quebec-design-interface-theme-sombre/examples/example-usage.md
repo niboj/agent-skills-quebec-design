@@ -4,7 +4,7 @@
 
 - Nom: `quebec-design-interface-theme-sombre`
 - Titre: Theme sombre
-- Description: Concevoir, integrer ou diagnostiquer une interface en theme sombre dans ce depot, en reutilisant @quebec-sd/themes, les tokens semantiques et les regles d'accessibilite du projet.
+- Description: Concevoir, integrer ou diagnostiquer une interface en theme sombre dans ce depot, en reutilisant @quebec-design/themes, les tokens semantiques et les regles d'accessibilite du projet.
 
 ## Demande exemple
 

@@ -4,7 +4,7 @@
 
 - Nom: `quebec-design-interface-internationalisation-fr-en`
 - Titre: Internationalisation fr-en
-- Description: Concevoir, integrer ou reviser une interface francais-anglais dans ce depot, avec le francais comme langue canonique, en reutilisant @quebec-sd/i18n et les regles linguistiques du projet.
+- Description: Concevoir, integrer ou reviser une interface francais-anglais dans ce depot, avec le francais comme langue canonique, en reutilisant @quebec-design/i18n et les regles linguistiques du projet.
 
 ## Demande exemple
 

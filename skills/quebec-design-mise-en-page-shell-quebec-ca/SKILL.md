@@ -53,7 +53,7 @@ Qualifier les zones structurelles d'une page inspiree de `quebec.ca` avant de ch
 - element hors perimetre du depot.
 
 4. Decider la reprise.
-- reutiliser `@quebec-sd/ui` quand la zone correspond a un composant ou a une composition documentee ;
+- reutiliser `@quebec-design/ui` quand la zone correspond a un composant ou a une composition documentee ;
 - completer par une section de page personnalisee quand la zone releve du shell propre a `quebec.ca` ;
 - documenter tout ecart entre la cible visuelle et les composants disponibles.
 

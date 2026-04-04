@@ -34,14 +34,14 @@ Produire une structure de cadre maintenable et reutilisable.
 - landmarks semantiques ;
 - lien d'evitement ;
 - slots sans libelles codes en dur ;
-- compatibilite avec `@quebec-sd/i18n`.
+- compatibilite avec `@quebec-design/i18n`.
 - pour un bandeau PIV, separation explicite entre bandeau institutionnel, recherche et navigation principale ;
 - adaptation verticale du header quand le nom du site depasse une ligne ;
 - repli mobile sans permutation de l'ordre logique des elements interactifs.
 
 ## Contraintes
 
-- composer a partir de `@quebec-sd/ui` ;
+- composer a partir de `@quebec-design/ui` ;
 - documenter toute variation majeure dans `documentation/architecture-applicative/`.
 - ne pas injecter d'elements non autorises dans la zone personnalisable d'un bandeau PIV.
 

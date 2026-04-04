@@ -4,7 +4,7 @@
 
 - Nom: `quebec-design-internationalisation-implementation`
 - Titre: i18n Implementation
-- Description: Guider l'implementation technique d'un composant ou d'un module compatible i18n dans ce depot, en reutilisant @quebec-sd/i18n, les catalogues de messages, les formats regionaux et les conventions linguistiques du systeme de design.
+- Description: Guider l'implementation technique d'un composant ou d'un module compatible i18n dans ce depot, en reutilisant @quebec-design/i18n, les catalogues de messages, les formats regionaux et les conventions linguistiques du systeme de design.
 
 ## Demande exemple
 

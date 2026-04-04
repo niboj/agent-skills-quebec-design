@@ -1,6 +1,6 @@
 ---
 name: quebec-design-interface-theme-clair
-description: Utiliser ce skill quand il faut concevoir, integrer ou diagnostiquer une interface en theme clair dans ce depot, en reutilisant @quebec-sd/themes, les tokens semantiques et les regles UI du projet.
+description: Utiliser ce skill quand il faut concevoir, integrer ou diagnostiquer une interface en theme clair dans ce depot, en reutilisant @quebec-design/themes, les tokens semantiques et les regles UI du projet.
 ---
 
 # Theme clair
