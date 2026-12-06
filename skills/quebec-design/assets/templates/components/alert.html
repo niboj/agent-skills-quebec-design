@@ -1,0 +1,17 @@
+<!--
+  Modèle — composant « Alert » (qc-alert) de la trousse de développement (SDG).
+  Source : https://github.com/Quebecca/qc_trousse_sdg/blob/main/src/sdg/components/Alert/_alert.html
+-->
+<!-- Alerte jaune masquable -->
+<qc-alert type="warning" maskable="true" content="Alerte jaune d’importance élevée"
+          persist-hidden persistence-key="hash-1234"></qc-alert>
+
+<!-- Alerte bleue générale -->
+<qc-alert type="general" maskable="false">
+  <p>Alerte bleue d’importance modérée <a href="#">avec un lien textuel</a></p>
+</qc-alert>
+
+<!-- Attributs : type ("general"|"warning"), content (texte), hide ("true"|"false"),
+     full-width ("true"|"false"), maskable ("true"|"false", défaut "true"),
+     persist-hidden (na), persistence-key (chaîne).
+     Événement JS : qc.alert.hide à la fermeture de l’alerte. -->

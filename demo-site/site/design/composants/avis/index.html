@@ -1,0 +1,744 @@
+
+<!doctype html>
+<html lang="fr" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Site de démonstration — bases, composants, modèles et composants de l&#x27;interface selon le Système de design gouvernemental du Québec.">
+      
+      
+      
+        <link rel="canonical" href="https://demo-site.example.com/design/composants/avis/">
+      
+      
+      
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../../assets/images/favicon.png">
+      <meta name="generator" content="zensical-0.1.1">
+    
+    
+      
+        <title>Avis - Système de design gouvernemental</title>
+      
+    
+    
+      
+        
+      
+      <link rel="stylesheet" href="../../../assets/stylesheets/modern/main.ebb7f775.min.css">
+      
+        
+          
+        
+        <link rel="stylesheet" href="../../../assets/stylesheets/modern/palette.b60ce83d.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Open+Sans:300,300i,400,400i,500,500i,700,700i%7CRoboto+Mono:400,400i,700,700i&amp;display=fallback">
+        <style>:root{--md-text-font:"Open Sans";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../../../stylesheets/design-system.css">
+    
+    <script>__md_scope=new URL("../../..",location),__md_scope.pathname.endsWith("/")||(__md_scope=new URL(__md_scope.pathname+"/",location)),__md_hash=e=>[...e].reduce(((e,t)=>(e<<5)-e+t.charCodeAt(0)),0),__md_get=(e,t=localStorage,_=__md_scope)=>JSON.parse(t.getItem(_.pathname+"."+e)),__md_set=(e,t,_=localStorage,a=__md_scope)=>{try{_.setItem(a.pathname+"."+e,JSON.stringify(t))}catch(e){}},document.documentElement.setAttribute("data-platform",navigator.platform)</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer" aria-hidden="true"></label>
+    <div data-md-component="skip">
+      <a href="#__skip" class="md-skip">
+        Aller au contenu
+      </a>
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="En-tête">
+    <a href="../../.." title="Système de design gouvernemental" class="md-header__button md-logo" aria-label="Système de design gouvernemental" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-book-open" viewBox="0 0 24 24"><path d="M12 5v16M20.001 19A2 2 0 0 0 22 17V5a2 2 0 0 0-1.999-2L16 3.002A5 5 0 0 0 12 5a5 5 0 0 0-4-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 1.999 2H8a5 5 0 0 1 4 2 5 5 0 0 1 4-2z"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-menu" viewBox="0 0 24 24"><path d="M4 5h16M4 12h16M4 19h16"/></svg>
+      <span class="md-visually-hidden">Navigation</span>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Système de design gouvernemental
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Avis
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Mode clair"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Mode clair" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Mode sombre"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Mode sombre" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-moon" viewBox="0 0 24 24"><path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-search" viewBox="0 0 24 24"><path d="m21 21-4.34-4.34"/><circle cx="11" cy="11" r="8"/></svg>
+          <span class="md-visually-hidden">Recherche</span>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog" aria-label="Recherche">
+  <button type="button" class="md-search__button">
+    Recherche
+  </button>
+</div>
+      
+    
+    <div class="md-header__source">
+      
+    </div>
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../../.." title="Système de design gouvernemental" class="md-nav__button md-logo" aria-label="Système de design gouvernemental" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-book-open" viewBox="0 0 24 24"><path d="M12 5v16M20.001 19A2 2 0 0 0 22 17V5a2 2 0 0 0-1.999-2L16 3.002A5 5 0 0 0 12 5a5 5 0 0 0-4-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 1.999 2H8a5 5 0 0 1 4 2 5 5 0 0 1 4-2z"/></svg>
+
+    </a>
+    Système de design gouvernemental
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Accueil
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../a-propos/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  À propos
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../contenu/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Contenu
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Design
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../ressources/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Ressources
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../demo/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Démonstration
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../nous-joindre/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Nous joindre
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  
+                    
+                    
+                    
+                      
+                    
+                    
+                      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+                      <div class="md-sidebar-button__wrapper">
+                        <label class="md-sidebar-button" for="__toc"></label>
+                      </div>
+                    
+                  
+                  <div class="md-sidebar__inner">
+                    
+
+
+<nav class="md-nav md-nav--secondary" aria-label="Table des matières">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table des matières
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#variantes-disponibles" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Variantes disponibles
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#quand-lutiliser" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Quand l'utiliser
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#quand-ne-pas-lutiliser" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Quand ne pas l'utiliser
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#anatomie" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Anatomie
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#contenus" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Contenus
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Contenus">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#titre-de-lavis" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Titre de l'avis
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#contenu-de-lavis" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Contenu de l'avis
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#icone-avis-complementaire" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Icône (avis complémentaire)
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#composition" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Composition
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#comportements" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Comportements
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Comportements">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#interaction" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Interaction
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#mises-a-jour" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Mises à jour
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                <a id="__skip" tabindex="-1"></a>
+                
+                  
+
+
+<h1 id="avis">Avis<a class="headerlink" href="#avis" title="Permanent link">&para;</a></h1>
+<p>Les avis sont des messages contextuels qui peuvent s'afficher sur une page ou sur plusieurs pages d'un même sujet.</p>
+<h2 id="variantes-disponibles">Variantes disponibles<a class="headerlink" href="#variantes-disponibles" title="Permanent link">&para;</a></h2>
+<p>Les avis se déclinent en cinq variantes :</p>
+<ul>
+<li>Avis général (bleu)</li>
+<li>Avis d'avertissement (jaune)</li>
+<li>Avis d'erreur (rouge)</li>
+<li>Avis de succès (vert)</li>
+<li>Avis complémentaire (gris)</li>
+</ul>
+<h2 id="quand-lutiliser">Quand l'utiliser<a class="headerlink" href="#quand-lutiliser" title="Permanent link">&para;</a></h2>
+<p>Les avis sont utilisés pour mettre en évidence des informations importantes qui doivent ressortir du contenu principal. Le message de l'avis est étroitement lié au contenu de la page.</p>
+<p>Un avis doit servir à communiquer des informations importantes et/ou ponctuelles plutôt qu'à mettre en valeur le contenu de la page.</p>
+<p>Les avis doivent être utilisés avec modération et idéalement limités à un seul par page.</p>
+<p>Indications sur les contextes d'utilisation selon les variantes :</p>
+<ul>
+<li><strong>Avis général</strong> : informations complémentaires ou utiles non critiques, mais qui peuvent aider l'utilisateur à accomplir sa tâche. Pertinent pour annoncer une date, un changement mineur ou une mise à jour qui ne bloque pas la navigation.</li>
+<li><strong>Avis d'avertissement</strong> : prévenir d'un risque ou d'un changement qui peut affecter la disponibilité ou l'utilisation d'un service. Utile lorsque l'information doit être prise en compte avant de poursuivre (fermeture prochaine d'un service, interruption planifiée).</li>
+<li><strong>Avis d'erreur</strong> : une action a échoué ou une erreur bloque la progression de l'utilisateur. S'applique aux erreurs système et de saisie, avec un besoin d'action corrective immédiate. Utilisation facultative.</li>
+<li><strong>Avis de succès</strong> : confirmer qu'une action ou un processus s'est déroulé correctement. Utile lorsque la confirmation rassure l'utilisateur ou lui indique la prochaine étape possible.</li>
+<li><strong>Avis complémentaire</strong> : apporter un conseil, une information intéressante ou une ressource complémentaire qui enrichit le contenu, mais qui n'est pas nécessaire pour accomplir la tâche principale.</li>
+</ul>
+<h2 id="quand-ne-pas-lutiliser">Quand ne pas l'utiliser<a class="headerlink" href="#quand-ne-pas-lutiliser" title="Permanent link">&para;</a></h2>
+<p>Il ne doit pas être utilisé comme un élément de mise en page esthétique, mais plutôt comme un moyen de transmettre des informations vitales de manière immédiate.</p>
+<h2 id="anatomie">Anatomie<a class="headerlink" href="#anatomie" title="Permanent link">&para;</a></h2>
+<ul>
+<li>Titre de l'avis</li>
+<li>Contenu de l'avis</li>
+<li>Icône</li>
+<li>Encadré</li>
+</ul>
+<h2 id="contenus">Contenus<a class="headerlink" href="#contenus" title="Permanent link">&para;</a></h2>
+<h3 id="titre-de-lavis">Titre de l'avis<a class="headerlink" href="#titre-de-lavis" title="Permanent link">&para;</a></h3>
+<p>Le titre de l'avis doit être explicite avec, par exemple, l'utilisation d'un groupe de mots-clés, comme « Avis important sur la réglementation ».</p>
+<h3 id="contenu-de-lavis">Contenu de l'avis<a class="headerlink" href="#contenu-de-lavis" title="Permanent link">&para;</a></h3>
+<p>Les avis peuvent contenir :</p>
+<ul>
+<li>du texte courant (aucune autre mise en forme que le gras est possible) ;</li>
+<li>des mots en gras et/ou en italique ;</li>
+<li>un lien textuel souligné.</li>
+</ul>
+<p>Le message doit rester clair et concis. Sa lecture doit être rapide et aisée pour éviter que l'utilisateur ne le contourne.</p>
+<p>Indications selon les variantes :</p>
+<ul>
+<li><strong>Avis général</strong> : texte informatif et factuel (dates, annonces, mises à jour mineures ou politiques nouvelles). Style clair et concis, sans appel à l'action urgent.</li>
+<li><strong>Avis d'avertissement</strong> : message clair décrivant le risque ou le changement attendu. Peut inclure une date ou une durée, et préciser l'impact sur l'utilisateur.</li>
+<li><strong>Avis d'erreur</strong> : description du problème et, si possible, une instruction précise pour y remédier. Peut lister plusieurs erreurs, chacune avec un lien direct vers l'élément à corriger.</li>
+<li><strong>Avis de succès</strong> : message bref et positif confirmant la réussite d'une action. Peut inclure une recommandation pour la suite.</li>
+<li><strong>Avis complémentaire</strong> : conseils, astuces, définitions ou ressources supplémentaires. L'icône associée est choisie pour illustrer le type de contenu (ampoule, fichier, etc.).</li>
+</ul>
+<h3 id="icone-avis-complementaire">Icône (avis complémentaire)<a class="headerlink" href="#icone-avis-complementaire" title="Permanent link">&para;</a></h3>
+<p>À l'inverse des autres types d'avis, l'icône de l'avis complémentaire peut être adaptée selon le contenu qu'il contient. Les icônes permises sont celles de la librairie d'icône.</p>
+<h2 id="composition">Composition<a class="headerlink" href="#composition" title="Permanent link">&para;</a></h2>
+<ul>
+<li><strong>Positionnement et alignement</strong> : les avis se retrouvent généralement en haut de page, en-dessous du menu d'ancres, mais peuvent parfois être positionnés à travers le texte (avis contextuel à un paragraphe) ou dans un formulaire.</li>
+<li><strong>Dimensions</strong> : 100 % de la largeur de la zone de contenu (limite 825 px). La hauteur dépend du contenu.</li>
+</ul>
+<h2 id="comportements">Comportements<a class="headerlink" href="#comportements" title="Permanent link">&para;</a></h2>
+<ul>
+<li><strong>Avis d'erreur (rouge)</strong> : s'affiche immédiatement lorsqu'une erreur est détectée. Peut apparaître en haut de page avec une liste d'erreurs cliquables menant aux champs concernés, ou à proximité directe de l'élément en cause. Disparaît uniquement après correction.</li>
+<li><strong>Avis de succès (vert)</strong> : s'affiche après la réussite d'une action.</li>
+</ul>
+<h3 id="interaction">Interaction<a class="headerlink" href="#interaction" title="Permanent link">&para;</a></h3>
+<ul>
+<li><strong>Souris</strong> : interaction avec les liens présents dans le contenu.</li>
+<li><strong>Clavier</strong> : navigation et activation des liens via tabulation et touche Entrée.</li>
+</ul>
+<h2 id="mises-a-jour">Mises à jour<a class="headerlink" href="#mises-a-jour" title="Permanent link">&para;</a></h2>
+<ul>
+<li>16 septembre 2026 — Remplacement des icônes Linearicons par les icônes Material Symbols</li>
+<li>14 août 2025 — Simplification et standardisation de la structure de la fiche</li>
+<li>11 juillet 2023 — Modification de la section Quand l'utiliser</li>
+<li>13 avril 2022 — Modification de la section Comment l'utiliser</li>
+<li>17 février 2021 — Mise en ligne de la fiche</li>
+</ul>
+<p>Dernière mise à jour : 19 novembre 2026</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      © Gouvernement du Québec, 2026
+    </div>
+  
+  
+    Made with
+    <a href="https://zensical.org/" target="_blank" rel="noopener">
+      Zensical
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog" role="status" aria-atomic="true">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      
+      
+        
+        
+      <script id="__config" type="application/json">{"annotate":null,"base":"../../..","features":["search.highlight"],"redirect":null,"search":"../../../assets/javascripts/workers/search.719e0d91.min.js","tags":null,"translations":{"clipboard.copied":"Copié dans le presse-papier","clipboard.copy":"Copier dans le presse-papier","clipboard.error":"Could not copy to clipboard","search.result.more.one":"1 de plus sur cette page","search.result.more.other":"# de plus sur cette page","search.result.none":"Aucun document trouvé","search.result.one":"1 document trouvé","search.result.other":"# documents trouvés","search.result.placeholder":"Taper pour démarrer la recherche","search.result.term.missing":"Non trouvé","select.version":"Sélectionner la version"},"version":null}</script>
+    
+    
+      <script src="../../../assets/javascripts/bundle.3cb411a8.min.js"></script>
+      
+        <script src="../../../javascripts/header.js"></script>
+      
+        <script src="../../../javascripts/footer.js"></script>
+      
+        <script src="../../../javascripts/sidebar.js"></script>
+      
+        <script src="../../../javascripts/language.js"></script>
+      
+    
+  </body>
+</html>

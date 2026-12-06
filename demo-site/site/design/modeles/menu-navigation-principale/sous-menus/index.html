@@ -1,0 +1,1007 @@
+
+<!doctype html>
+<html lang="fr" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Site de démonstration — bases, composants, modèles et composants de l&#x27;interface selon le Système de design gouvernemental du Québec.">
+      
+      
+      
+        <link rel="canonical" href="https://demo-site.example.com/design/modeles/menu-navigation-principale/sous-menus/">
+      
+      
+      
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../../../assets/images/favicon.png">
+      <meta name="generator" content="zensical-0.1.1">
+    
+    
+      
+        <title>Sous-menus dans le menu de navigation principale - Système de design gouvernemental</title>
+      
+    
+    
+      
+        
+      
+      <link rel="stylesheet" href="../../../../assets/stylesheets/modern/main.ebb7f775.min.css">
+      
+        
+          
+        
+        <link rel="stylesheet" href="../../../../assets/stylesheets/modern/palette.b60ce83d.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Open+Sans:300,300i,400,400i,500,500i,700,700i%7CRoboto+Mono:400,400i,700,700i&amp;display=fallback">
+        <style>:root{--md-text-font:"Open Sans";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../../../../stylesheets/design-system.css">
+    
+    <script>__md_scope=new URL("../../../..",location),__md_scope.pathname.endsWith("/")||(__md_scope=new URL(__md_scope.pathname+"/",location)),__md_hash=e=>[...e].reduce(((e,t)=>(e<<5)-e+t.charCodeAt(0)),0),__md_get=(e,t=localStorage,_=__md_scope)=>JSON.parse(t.getItem(_.pathname+"."+e)),__md_set=(e,t,_=localStorage,a=__md_scope)=>{try{_.setItem(a.pathname+"."+e,JSON.stringify(t))}catch(e){}},document.documentElement.setAttribute("data-platform",navigator.platform)</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer" aria-hidden="true"></label>
+    <div data-md-component="skip">
+      <a href="#__skip" class="md-skip">
+        Aller au contenu
+      </a>
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="En-tête">
+    <a href="../../../.." title="Système de design gouvernemental" class="md-header__button md-logo" aria-label="Système de design gouvernemental" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-book-open" viewBox="0 0 24 24"><path d="M12 5v16M20.001 19A2 2 0 0 0 22 17V5a2 2 0 0 0-1.999-2L16 3.002A5 5 0 0 0 12 5a5 5 0 0 0-4-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 1.999 2H8a5 5 0 0 1 4 2 5 5 0 0 1 4-2z"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-menu" viewBox="0 0 24 24"><path d="M4 5h16M4 12h16M4 19h16"/></svg>
+      <span class="md-visually-hidden">Navigation</span>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Système de design gouvernemental
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Sous-menus dans le menu de navigation principale
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Mode clair"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Mode clair" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Mode sombre"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Mode sombre" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-moon" viewBox="0 0 24 24"><path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-search" viewBox="0 0 24 24"><path d="m21 21-4.34-4.34"/><circle cx="11" cy="11" r="8"/></svg>
+          <span class="md-visually-hidden">Recherche</span>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog" aria-label="Recherche">
+  <button type="button" class="md-search__button">
+    Recherche
+  </button>
+</div>
+      
+    
+    <div class="md-header__source">
+      
+    </div>
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../../../.." title="Système de design gouvernemental" class="md-nav__button md-logo" aria-label="Système de design gouvernemental" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-book-open" viewBox="0 0 24 24"><path d="M12 5v16M20.001 19A2 2 0 0 0 22 17V5a2 2 0 0 0-1.999-2L16 3.002A5 5 0 0 0 12 5a5 5 0 0 0-4-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 1.999 2H8a5 5 0 0 1 4 2 5 5 0 0 1 4-2z"/></svg>
+
+    </a>
+    Système de design gouvernemental
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Accueil
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../a-propos/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  À propos
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../contenu/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Contenu
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Design
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../ressources/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Ressources
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../demo/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Démonstration
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../nous-joindre/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Nous joindre
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  
+                    
+                    
+                    
+                      
+                    
+                    
+                      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+                      <div class="md-sidebar-button__wrapper">
+                        <label class="md-sidebar-button" for="__toc"></label>
+                      </div>
+                    
+                  
+                  <div class="md-sidebar__inner">
+                    
+
+
+<nav class="md-nav md-nav--secondary" aria-label="Table des matières">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table des matières
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#anatomie" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Anatomie
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#menus-deroulants" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Menus déroulants
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#menu-plus" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Menu « Plus »
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#megamenus" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Mégamenus
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#informations-techniques" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Informations techniques
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Informations techniques">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#elements-communs-aux-3-types-de-sous-menus" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Éléments communs aux 3 types de sous-menus
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Éléments communs aux 3 types de sous-menus">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#positionnement" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Positionnement
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#liens-de-sous-menu" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Liens de sous-menu
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#soulignement-lateral-page-ou-section-courante" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Soulignement latéral (page ou section courante)
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#dimensions" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Dimensions
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#espacements" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Espacements
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#etats" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        États
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#menus-deroulants_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Menus déroulants
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Menus déroulants">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#positionnement_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Positionnement
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#dimensions_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Dimensions
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#menu-plus_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Menu « Plus »
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Menu « Plus »">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#positionnement_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Positionnement
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#liens-parents-et-liens-parent-enfants" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Liens parents et liens parent-enfants
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#liens-de-sous-menu-enfant" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Liens de sous-menu enfant
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#dimensions_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Dimensions
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#espacements_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Espacements
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#etats_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        États
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#megamenus_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Mégamenus
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Mégamenus">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#positionnement_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Positionnement
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#titres-de-section" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Titres de section
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#dimensions_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Dimensions
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#etats_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        États
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#mises-a-jour" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Mises à jour
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                <a id="__skip" tabindex="-1"></a>
+                
+                  
+
+
+<h1 id="sous-menus-dans-le-menu-de-navigation-principale">Sous-menus dans le menu de navigation principale<a class="headerlink" href="#sous-menus-dans-le-menu-de-navigation-principale" title="Permanent link">&para;</a></h1>
+<p>Les sous-menus sont utilisés pour regrouper les pages ou sections thématiquement liées, évitant l'encombrement du menu principal.</p>
+<p>Attention, leur utilisation peut être complexe sur mobile. Une page de navigation pourrait remplacer les sous-menus. Il est essentiel de considérer les besoins de l'utilisateur et de tester pour garantir une navigation aisée.</p>
+<p>Les sous-menus se classifient en trois types :</p>
+<ul>
+<li><strong>Menus déroulants</strong> : offrent une liste de liens supplémentaires sous un élément de navigation.</li>
+<li><strong>Menu « Plus »</strong> : affiche les éléments excédentaires sous un élément « Plus ». Voir la documentation sur le principe de « Priorité Plus ».</li>
+<li><strong>Mégamenus</strong> : affichent une grande zone de navigation avec plusieurs options sous un seul élément de navigation.</li>
+</ul>
+<h2 id="anatomie">Anatomie<a class="headerlink" href="#anatomie" title="Permanent link">&para;</a></h2>
+<p>À l'intérieur de ceux-ci se trouvent :</p>
+<ul>
+<li>Liens de sous-menu</li>
+<li>Liens parents</li>
+<li>Liens parent-enfants</li>
+<li>Titres de section</li>
+</ul>
+<h2 id="menus-deroulants">Menus déroulants<a class="headerlink" href="#menus-deroulants" title="Permanent link">&para;</a></h2>
+<p>Les menus déroulants contiennent habituellement entre 5 et 10 liens.</p>
+<ul>
+<li>Chaque lien doit être pertinent et le menu dans son ensemble doit être facile à naviguer.</li>
+<li>Les menus déroulants ne permettent pas la présentation de liens parent-enfants.</li>
+<li>En format mobile, il est crucial de considérer la taille réduite de l'écran pour assurer une navigation fluide.</li>
+</ul>
+<h2 id="menu-plus">Menu « Plus »<a class="headerlink" href="#menu-plus" title="Permanent link">&para;</a></h2>
+<p>Le menu « Plus » contient les éléments excédentaires qui ne peuvent pas être affichés en raison de contraintes d'espace (entre 3 et 4, en suivant les directives sur le nombre d'éléments de navigation).</p>
+<p>Les éléments de navigation ouvrant un sous-menu qui, en raison d'un manque d'espace, se retrouvent dans le menu « Plus », doivent présenter leurs liens « enfants » sous forme d'accordéon.</p>
+<h2 id="megamenus">Mégamenus<a class="headerlink" href="#megamenus" title="Permanent link">&para;</a></h2>
+<p>Les mégamenus sont utiles pour les sites riches en contenu, car ils affichent de nombreuses options simultanément. Il faut toutefois veiller à ne pas submerger l'utilisateur.</p>
+<ul>
+<li>En général, un mégamenu peut contenir de 10 à 40 liens au total, selon la complexité du site et les besoins des utilisateurs.</li>
+<li>Chaque lien doit être pertinent, le menu dans son ensemble doit être facile à naviguer et la taille du menu ne doit pas encombrer la page.</li>
+<li>Le menu peut être divisé en 2 à 4 sections de liens, chaque section regroupant des contenus similaires. Ces regroupements n'apparaissent pas dans le fil d'Ariane, car ils ne sont pas liés à une page spécifique.</li>
+<li>Les mégamenus ne permettent pas la présentation de liens parent-enfants.</li>
+<li>En format mobile, il est crucial de considérer la taille réduite de l'écran pour assurer une navigation fluide.</li>
+</ul>
+<h2 id="informations-techniques">Informations techniques<a class="headerlink" href="#informations-techniques" title="Permanent link">&para;</a></h2>
+<p>Des informations techniques sont fournies pour les éléments communs aux 3 types de sous-menus, pour les menus déroulants, les menus « Plus » et les mégamenus.</p>
+<h3 id="elements-communs-aux-3-types-de-sous-menus">Éléments communs aux 3 types de sous-menus<a class="headerlink" href="#elements-communs-aux-3-types-de-sous-menus" title="Permanent link">&para;</a></h3>
+<h4 id="positionnement">Positionnement<a class="headerlink" href="#positionnement" title="Permanent link">&para;</a></h4>
+<p>Les sous-menus apparaissent sous l'élément de navigation correspondant dès que ce dernier est cliqué. Le sous-menu est généralement aligné à gauche avec son élément de navigation, à moins que l'espace soit insuffisant, il pourra alors être aligné à droite avec l'élément de navigation.</p>
+<h4 id="liens-de-sous-menu">Liens de sous-menu<a class="headerlink" href="#liens-de-sous-menu" title="Permanent link">&para;</a></h4>
+<p>Les liens de sous-menus sont superposés.</p>
+<h4 id="soulignement-lateral-page-ou-section-courante">Soulignement latéral (page ou section courante)<a class="headerlink" href="#soulignement-lateral-page-ou-section-courante" title="Permanent link">&para;</a></h4>
+<p>Lorsqu'un lien de sous-menu est activé, un soulignement apparaît à sa gauche.</p>
+<h4 id="dimensions">Dimensions<a class="headerlink" href="#dimensions" title="Permanent link">&para;</a></h4>
+<p>La hauteur des sous-menus est déterminée par le nombre d'éléments qu'ils contiennent. Il est crucial d'assurer que la plupart des liens soient immédiatement visibles sans avoir besoin de faire défiler la page ou l'intérieur du menu déroulant, améliorant ainsi l'accessibilité et la facilité d'utilisation.</p>
+<p>La largeur et le positionnement du menu doivent être considérés afin qu'il ne dépasse pas à gauche ou à droite des marges de contenu du site.</p>
+<p>Les dimensions des liens de sous-menu occupent toute la largeur de contenu du sous-menu. La hauteur de chacun est influencée par le libellé textuel du lien.</p>
+<ul>
+<li>En format bureau, la taille des caractères des liens sous-menu est de 16 px avec un interlignage de 24 px.</li>
+<li>En format mobile, la taille est de 13 px et l'interlignage passe à 16 px.</li>
+</ul>
+<p>Leur graisse est régulière.</p>
+<h4 id="espacements">Espacements<a class="headerlink" href="#espacements" title="Permanent link">&para;</a></h4>
+<p>Il n'y a pas d'espace entre le bas du menu de navigation principale et le sous-menu.</p>
+<h4 id="etats">États<a class="headerlink" href="#etats" title="Permanent link">&para;</a></h4>
+<p><strong>Par défaut</strong> : les sous-menus sont cachés par défaut.</p>
+<ul>
+<li>La couleur de fond du conteneur de sous-menu est #FFFFFF. L'ombrage sous ce fond est l'Élévation 3.</li>
+<li>La couleur de tous les liens de sous-menu est #095797. Les liens ne sont pas soulignés.</li>
+</ul>
+<p>CSS des conteneurs de sous-menus - par défaut :</p>
+<div class="language-css highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nt">background-color</span><span class="o">:</span><span class="w"> </span><span class="p">#</span><span class="nn">ffffff</span><span class="o">;</span>
+</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a><span class="nt">box-shadow</span><span class="o">:</span><span class="w"> </span><span class="nt">0</span><span class="w"> </span><span class="nt">4px</span><span class="w"> </span><span class="nt">16px</span><span class="w"> </span><span class="nt">rgba</span><span class="o">(</span><span class="nt">34</span><span class="o">,</span><span class="w"> </span><span class="nt">54</span><span class="o">,</span><span class="w"> </span><span class="nt">84</span><span class="o">,</span><span class="w"> </span><span class="nt">0</span><span class="p">.</span><span class="nc">24</span><span class="o">);</span>
+</span></code></pre></div>
+<p>CSS des liens de sous-menu - par défaut :</p>
+<div class="language-css highlight"><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a><span class="nt">color</span><span class="o">:</span><span class="w"> </span><span class="p">#</span><span class="nn">095797</span><span class="o">;</span>
+</span><span id="__span-1-2"><a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a><span class="nt">padding</span><span class="o">:</span><span class="w"> </span><span class="nt">8px</span><span class="w"> </span><span class="nt">20px</span><span class="o">;</span>
+</span><span id="__span-1-3"><a id="__codelineno-1-3" name="__codelineno-1-3" href="#__codelineno-1-3"></a><span class="nt">text-decoration</span><span class="o">:</span><span class="w"> </span><span class="nt">none</span><span class="o">;</span>
+</span><span id="__span-1-4"><a id="__codelineno-1-4" name="__codelineno-1-4" href="#__codelineno-1-4"></a><span class="nt">font-size</span><span class="o">:</span><span class="w"> </span><span class="nt">16px</span><span class="o">;</span><span class="w"> </span><span class="c">/* format bureau */</span>
+</span><span id="__span-1-5"><a id="__codelineno-1-5" name="__codelineno-1-5" href="#__codelineno-1-5"></a><span class="nt">line-height</span><span class="o">:</span><span class="w"> </span><span class="nt">24px</span><span class="o">;</span><span class="w"> </span><span class="c">/* format bureau */</span>
+</span><span id="__span-1-6"><a id="__codelineno-1-6" name="__codelineno-1-6" href="#__codelineno-1-6"></a><span class="nt">font-size</span><span class="o">:</span><span class="w"> </span><span class="nt">13px</span><span class="o">;</span><span class="w"> </span><span class="c">/* format mobile */</span>
+</span><span id="__span-1-7"><a id="__codelineno-1-7" name="__codelineno-1-7" href="#__codelineno-1-7"></a><span class="nt">line-height</span><span class="o">:</span><span class="w"> </span><span class="nt">16px</span><span class="o">;</span><span class="w"> </span><span class="c">/* format mobile */</span>
+</span></code></pre></div>
+<p><strong>Au survol</strong> : lorsqu'un lien de sous-menu, un lien parent ou un lien parent-enfants est survolé, la couleur de fond de cet élément passe à #F6F6F7. Le texte devient souligné. Le soulignement latéral de 4 px apparaît, de la même couleur que le texte des liens.</p>
+<p>CSS des liens de sous-menu - au survol :</p>
+<div class="language-css highlight"><pre><span></span><code><span id="__span-2-1"><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a><span class="nt">background-color</span><span class="o">:</span><span class="w"> </span><span class="p">#</span><span class="nn">f6f6f7</span><span class="o">;</span>
+</span><span id="__span-2-2"><a id="__codelineno-2-2" name="__codelineno-2-2" href="#__codelineno-2-2"></a><span class="nt">text-decoration</span><span class="o">:</span><span class="w"> </span><span class="nt">underline</span><span class="o">;</span>
+</span></code></pre></div>
+<p><strong>Au focus</strong> : au focus, le lien de sous-menu, le lien parent ou le lien parent-enfants a un contour extérieur de 2 px de couleur #4A98D9.</p>
+<p>CSS des liens de sous-menu - au focus :</p>
+<div class="language-css highlight"><pre><span></span><code><span id="__span-3-1"><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a><span class="nt">outline</span><span class="o">:</span><span class="w"> </span><span class="nt">2px</span><span class="w"> </span><span class="nt">solid</span><span class="w"> </span><span class="p">#</span><span class="nn">4a98d9</span><span class="o">;</span>
+</span></code></pre></div>
+<p><strong>Actif</strong> : lorsqu'un lien de sous-menu, un lien parent ou un lien parent-enfants est activé, la graisse du texte de cet élément passe en bold. Le soulignement latéral de 4 px est visible, de la même couleur que le texte des liens.</p>
+<p>CSS des liens de sous-menu - actif :</p>
+<div class="language-css highlight"><pre><span></span><code><span id="__span-4-1"><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a><span class="nt">font-weight</span><span class="o">:</span><span class="w"> </span><span class="nt">bold</span><span class="o">;</span>
+</span><span id="__span-4-2"><a id="__codelineno-4-2" name="__codelineno-4-2" href="#__codelineno-4-2"></a><span class="nt">border-left</span><span class="o">:</span><span class="w"> </span><span class="nt">4px</span><span class="w"> </span><span class="nt">solid</span><span class="w"> </span><span class="p">#</span><span class="nn">095797</span><span class="o">;</span>
+</span></code></pre></div>
+<h3 id="menus-deroulants_1">Menus déroulants<a class="headerlink" href="#menus-deroulants_1" title="Permanent link">&para;</a></h3>
+<h4 id="positionnement_1">Positionnement<a class="headerlink" href="#positionnement_1" title="Permanent link">&para;</a></h4>
+<p>Pour les menus déroulants, il faut aligner le menu déroulant à gauche (ou à droite, au besoin) de son élément de navigation parent.</p>
+<h4 id="dimensions_1">Dimensions<a class="headerlink" href="#dimensions_1" title="Permanent link">&para;</a></h4>
+<p>Pour les menus déroulants, la largeur peut varier en fonction du contexte spécifique du site.</p>
+<h3 id="menu-plus_1">Menu « Plus »<a class="headerlink" href="#menu-plus_1" title="Permanent link">&para;</a></h3>
+<h4 id="positionnement_2">Positionnement<a class="headerlink" href="#positionnement_2" title="Permanent link">&para;</a></h4>
+<p>Pour le menu « Plus », il faut aligner le menu à gauche (ou à droite, au besoin) de son élément de navigation parent.</p>
+<h4 id="liens-parents-et-liens-parent-enfants">Liens parents et liens parent-enfants<a class="headerlink" href="#liens-parents-et-liens-parent-enfants" title="Permanent link">&para;</a></h4>
+<p>Les liens parents et les liens parent-enfants sont superposés, tout comme les liens de sous-menus.</p>
+<p>Le chevron est positionné à droite du lien parent-enfants. L'alignement vertical peut être centré et en haut, selon ce qui convient le mieux.</p>
+<h4 id="liens-de-sous-menu-enfant">Liens de sous-menu enfant<a class="headerlink" href="#liens-de-sous-menu-enfant" title="Permanent link">&para;</a></h4>
+<p>Un tiret est ajouté à gauche des liens enfants déployés par un lien parent-enfants. L'alignement vertical est toujours en haut.</p>
+<h4 id="dimensions_2">Dimensions<a class="headerlink" href="#dimensions_2" title="Permanent link">&para;</a></h4>
+<p>Pour le menu « Plus », la largeur peut varier en fonction du contexte spécifique du site.</p>
+<p>En format bureau, la taille des caractères des liens parents et des liens parent-enfants est plus grande que celle des liens de sous-menu.</p>
+<h4 id="espacements_1">Espacements<a class="headerlink" href="#espacements_1" title="Permanent link">&para;</a></h4>
+<p>Chaque lien, qu'il soit parent ou parent-enfants, est positionné directement sous le suivant, sans aucun espace (0 px) entre eux. Le dégagement intérieur de chacun de ces liens suffit à assurer une bonne séparation visuelle en haut et en bas du libellé textuel.</p>
+<h4 id="etats_1">États<a class="headerlink" href="#etats_1" title="Permanent link">&para;</a></h4>
+<p>En format bureau, la taille des caractères et la graisse des liens parents et des liens parent-enfants est plus grande que celle des liens de sous-menu déroulant.</p>
+<p>CSS des liens parent et parent-enfants - par défaut :</p>
+<div class="language-css highlight"><pre><span></span><code><span id="__span-5-1"><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a><span class="nt">font-weight</span><span class="o">:</span><span class="w"> </span><span class="nt">semibold</span><span class="o">;</span>
+</span><span id="__span-5-2"><a id="__codelineno-5-2" name="__codelineno-5-2" href="#__codelineno-5-2"></a><span class="nt">font-size</span><span class="o">:</span><span class="w"> </span><span class="nt">18px</span><span class="o">;</span><span class="w"> </span><span class="c">/* format bureau */</span>
+</span><span id="__span-5-3"><a id="__codelineno-5-3" name="__codelineno-5-3" href="#__codelineno-5-3"></a><span class="nt">line-height</span><span class="o">:</span><span class="w"> </span><span class="nt">28px</span><span class="o">;</span><span class="w"> </span><span class="c">/* format bureau */</span>
+</span><span id="__span-5-4"><a id="__codelineno-5-4" name="__codelineno-5-4" href="#__codelineno-5-4"></a><span class="nt">font-size</span><span class="o">:</span><span class="w"> </span><span class="nt">13px</span><span class="o">;</span><span class="w"> </span><span class="c">/* format mobile */</span>
+</span><span id="__span-5-5"><a id="__codelineno-5-5" name="__codelineno-5-5" href="#__codelineno-5-5"></a><span class="nt">line-height</span><span class="o">:</span><span class="w"> </span><span class="nt">16px</span><span class="o">;</span><span class="w"> </span><span class="c">/* format mobile */</span>
+</span></code></pre></div>
+<h3 id="megamenus_1">Mégamenus<a class="headerlink" href="#megamenus_1" title="Permanent link">&para;</a></h3>
+<h4 id="positionnement_3">Positionnement<a class="headerlink" href="#positionnement_3" title="Permanent link">&para;</a></h4>
+<p>En format bureau, chaque section de liens est disposée côte à côte. En format mobile, elles sont superposées.</p>
+<h4 id="titres-de-section">Titres de section<a class="headerlink" href="#titres-de-section" title="Permanent link">&para;</a></h4>
+<p>Les titres de section sont au-dessus de leur groupe de liens.</p>
+<h4 id="dimensions_3">Dimensions<a class="headerlink" href="#dimensions_3" title="Permanent link">&para;</a></h4>
+<p>Les mégamenus peuvent avoir une largeur allant jusqu'à la largeur totale de la zone de contenu dans le menu de navigation principale.</p>
+<p>Chaque section de liens dans le mégamenu est séparée de la suivante par un filet séparateur de 1 px de couleur gris pâle.</p>
+<p>Les dimensions des titres de section occupent toute la largeur de contenu du sous-menu. La hauteur de chacun est influencée par le libellé textuel du lien.</p>
+<ul>
+<li>En format bureau, la taille des caractères des titres de section est de 19 px avec un interlignage de 24 px.</li>
+<li>En format mobile, la taille est de 16 px et l'interlignage passe à 20 px.</li>
+</ul>
+<p>Leur graisse est moyenne (medium). La police de caractères est Roboto.</p>
+<h4 id="etats_2">États<a class="headerlink" href="#etats_2" title="Permanent link">&para;</a></h4>
+<p><strong>Par défaut</strong> : chaque section de liens dans le mégamenu est séparée de la suivante par un filet séparateur de 1 px de couleur gris pâle (#F1F1F2).</p>
+<p>CSS des sections - par défaut :</p>
+<div class="language-css highlight"><pre><span></span><code><span id="__span-6-1"><a id="__codelineno-6-1" name="__codelineno-6-1" href="#__codelineno-6-1"></a><span class="nt">border-left</span><span class="o">:</span><span class="w"> </span><span class="nt">1px</span><span class="w"> </span><span class="nt">solid</span><span class="w"> </span><span class="p">#</span><span class="nn">f1f1f2</span><span class="o">;</span><span class="w"> </span><span class="c">/* sauf la première section */</span>
+</span></code></pre></div>
+<p>CSS des titres de section - par défaut :</p>
+<div class="language-css highlight"><pre><span></span><code><span id="__span-7-1"><a id="__codelineno-7-1" name="__codelineno-7-1" href="#__codelineno-7-1"></a><span class="nt">padding</span><span class="o">:</span><span class="w"> </span><span class="nt">8px</span><span class="w"> </span><span class="nt">20px</span><span class="w"> </span><span class="nt">16px</span><span class="o">;</span>
+</span><span id="__span-7-2"><a id="__codelineno-7-2" name="__codelineno-7-2" href="#__codelineno-7-2"></a><span class="nt">font-family</span><span class="o">:</span><span class="w"> </span><span class="nt">Roboto</span><span class="o">;</span>
+</span><span id="__span-7-3"><a id="__codelineno-7-3" name="__codelineno-7-3" href="#__codelineno-7-3"></a><span class="nt">font-weight</span><span class="o">:</span><span class="w"> </span><span class="nt">medium</span><span class="o">;</span>
+</span><span id="__span-7-4"><a id="__codelineno-7-4" name="__codelineno-7-4" href="#__codelineno-7-4"></a><span class="nt">font-size</span><span class="o">:</span><span class="w"> </span><span class="nt">19px</span><span class="o">;</span><span class="w"> </span><span class="c">/* format bureau */</span>
+</span><span id="__span-7-5"><a id="__codelineno-7-5" name="__codelineno-7-5" href="#__codelineno-7-5"></a><span class="nt">line-height</span><span class="o">:</span><span class="w"> </span><span class="nt">24px</span><span class="o">;</span><span class="w"> </span><span class="c">/* format bureau */</span>
+</span><span id="__span-7-6"><a id="__codelineno-7-6" name="__codelineno-7-6" href="#__codelineno-7-6"></a><span class="nt">font-size</span><span class="o">:</span><span class="w"> </span><span class="nt">16px</span><span class="o">;</span><span class="w"> </span><span class="c">/* format mobile */</span>
+</span><span id="__span-7-7"><a id="__codelineno-7-7" name="__codelineno-7-7" href="#__codelineno-7-7"></a><span class="nt">line-height</span><span class="o">:</span><span class="w"> </span><span class="nt">20px</span><span class="o">;</span><span class="w"> </span><span class="c">/* format mobile */</span>
+</span></code></pre></div>
+<h2 id="mises-a-jour">Mises à jour<a class="headerlink" href="#mises-a-jour" title="Permanent link">&para;</a></h2>
+<p>Dernière mise à jour : 19 novembre 2026</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      © Gouvernement du Québec, 2026
+    </div>
+  
+  
+    Made with
+    <a href="https://zensical.org/" target="_blank" rel="noopener">
+      Zensical
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog" role="status" aria-atomic="true">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      
+      
+        
+        
+      <script id="__config" type="application/json">{"annotate":null,"base":"../../../..","features":["search.highlight"],"redirect":null,"search":"../../../../assets/javascripts/workers/search.719e0d91.min.js","tags":null,"translations":{"clipboard.copied":"Copié dans le presse-papier","clipboard.copy":"Copier dans le presse-papier","clipboard.error":"Could not copy to clipboard","search.result.more.one":"1 de plus sur cette page","search.result.more.other":"# de plus sur cette page","search.result.none":"Aucun document trouvé","search.result.one":"1 document trouvé","search.result.other":"# documents trouvés","search.result.placeholder":"Taper pour démarrer la recherche","search.result.term.missing":"Non trouvé","select.version":"Sélectionner la version"},"version":null}</script>
+    
+    
+      <script src="../../../../assets/javascripts/bundle.3cb411a8.min.js"></script>
+      
+        <script src="../../../../javascripts/header.js"></script>
+      
+        <script src="../../../../javascripts/footer.js"></script>
+      
+        <script src="../../../../javascripts/sidebar.js"></script>
+      
+        <script src="../../../../javascripts/language.js"></script>
+      
+    
+  </body>
+</html>

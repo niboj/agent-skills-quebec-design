@@ -1,4 +1,0 @@
-interface:
-  display_name: "Shell Quebec.ca"
-  short_description: "Distinguer shell de page, composants SDG et footer a deux couches"
-  default_prompt: "Cadrer ou verifier une page inspiree de quebec.ca en distinguant composants SDG, compositions locales et shell de page."

@@ -1,0 +1,755 @@
+
+<!doctype html>
+<html lang="fr" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Site de démonstration — bases, composants, modèles et composants de l&#x27;interface selon le Système de design gouvernemental du Québec.">
+      
+      
+      
+        <link rel="canonical" href="https://demo-site.example.com/design/bases/styles-texte/">
+      
+      
+      
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../../assets/images/favicon.png">
+      <meta name="generator" content="zensical-0.1.1">
+    
+    
+      
+        <title>Styles de texte - Système de design gouvernemental</title>
+      
+    
+    
+      
+        
+      
+      <link rel="stylesheet" href="../../../assets/stylesheets/modern/main.ebb7f775.min.css">
+      
+        
+          
+        
+        <link rel="stylesheet" href="../../../assets/stylesheets/modern/palette.b60ce83d.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Open+Sans:300,300i,400,400i,500,500i,700,700i%7CRoboto+Mono:400,400i,700,700i&amp;display=fallback">
+        <style>:root{--md-text-font:"Open Sans";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../../../stylesheets/design-system.css">
+    
+    <script>__md_scope=new URL("../../..",location),__md_scope.pathname.endsWith("/")||(__md_scope=new URL(__md_scope.pathname+"/",location)),__md_hash=e=>[...e].reduce(((e,t)=>(e<<5)-e+t.charCodeAt(0)),0),__md_get=(e,t=localStorage,_=__md_scope)=>JSON.parse(t.getItem(_.pathname+"."+e)),__md_set=(e,t,_=localStorage,a=__md_scope)=>{try{_.setItem(a.pathname+"."+e,JSON.stringify(t))}catch(e){}},document.documentElement.setAttribute("data-platform",navigator.platform)</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer" aria-hidden="true"></label>
+    <div data-md-component="skip">
+      <a href="#__skip" class="md-skip">
+        Aller au contenu
+      </a>
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="En-tête">
+    <a href="../../.." title="Système de design gouvernemental" class="md-header__button md-logo" aria-label="Système de design gouvernemental" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-book-open" viewBox="0 0 24 24"><path d="M12 5v16M20.001 19A2 2 0 0 0 22 17V5a2 2 0 0 0-1.999-2L16 3.002A5 5 0 0 0 12 5a5 5 0 0 0-4-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 1.999 2H8a5 5 0 0 1 4 2 5 5 0 0 1 4-2z"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-menu" viewBox="0 0 24 24"><path d="M4 5h16M4 12h16M4 19h16"/></svg>
+      <span class="md-visually-hidden">Navigation</span>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Système de design gouvernemental
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Styles de texte
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Mode clair"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Mode clair" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Mode sombre"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Mode sombre" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-moon" viewBox="0 0 24 24"><path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-search" viewBox="0 0 24 24"><path d="m21 21-4.34-4.34"/><circle cx="11" cy="11" r="8"/></svg>
+          <span class="md-visually-hidden">Recherche</span>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog" aria-label="Recherche">
+  <button type="button" class="md-search__button">
+    Recherche
+  </button>
+</div>
+      
+    
+    <div class="md-header__source">
+      
+    </div>
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../../.." title="Système de design gouvernemental" class="md-nav__button md-logo" aria-label="Système de design gouvernemental" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-book-open" viewBox="0 0 24 24"><path d="M12 5v16M20.001 19A2 2 0 0 0 22 17V5a2 2 0 0 0-1.999-2L16 3.002A5 5 0 0 0 12 5a5 5 0 0 0-4-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 1.999 2H8a5 5 0 0 1 4 2 5 5 0 0 1 4-2z"/></svg>
+
+    </a>
+    Système de design gouvernemental
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Accueil
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../a-propos/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  À propos
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../contenu/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Contenu
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Design
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../ressources/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Ressources
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../demo/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Démonstration
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../nous-joindre/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Nous joindre
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  
+                    
+                    
+                    
+                      
+                    
+                    
+                      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+                      <div class="md-sidebar-button__wrapper">
+                        <label class="md-sidebar-button" for="__toc"></label>
+                      </div>
+                    
+                  
+                  <div class="md-sidebar__inner">
+                    
+
+
+<nav class="md-nav md-nav--secondary" aria-label="Table des matières">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table des matières
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#caractere-obligatoire-ou-facultatif" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Caractère obligatoire ou facultatif
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#valeurs-disponibles" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Valeurs disponibles
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Valeurs disponibles">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#polices-de-caracteres" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Polices de caractères
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#niveaux-de-titres" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Niveaux de titres
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#specifications" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Spécifications
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Spécifications">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#valeurs-echelle-typographique-des-niveaux-de-titres" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Valeurs — échelle typographique des niveaux de titres
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#styles" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Styles
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#texte-de-corps" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Texte de corps
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#styles-sans-adaptation-responsive" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Styles sans adaptation responsive
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#mises-a-jour" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Mises à jour
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                <a id="__skip" tabindex="-1"></a>
+                
+                  
+
+
+<h1 id="styles-de-texte">Styles de texte<a class="headerlink" href="#styles-de-texte" title="Permanent link">&para;</a></h1>
+<p>Les styles de texte permettent de standardiser la présentation des contenus et d'assurer une expérience cohérente à l'ensemble des interfaces. Ils regroupent les principales propriétés typographiques, comme la police de caractères, la taille, le poids, l'interlignage et la couleur.</p>
+<h2 id="caractere-obligatoire-ou-facultatif">Caractère obligatoire ou facultatif<a class="headerlink" href="#caractere-obligatoire-ou-facultatif" title="Permanent link">&para;</a></h2>
+<p>Ces éléments de base sont obligatoires.</p>
+<h2 id="valeurs-disponibles">Valeurs disponibles<a class="headerlink" href="#valeurs-disponibles" title="Permanent link">&para;</a></h2>
+<h3 id="polices-de-caracteres">Polices de caractères<a class="headerlink" href="#polices-de-caracteres" title="Permanent link">&para;</a></h3>
+<p>L'utilisation des polices de caractères du Système de design gouvernemental est obligatoire.</p>
+<ul>
+<li><strong>Roboto</strong> : police utilisée pour tous les niveaux de titres ainsi que dans le bandeau PIV.</li>
+<li><strong>Open Sans</strong> : police utilisée pour les contenus principaux et complémentaires.</li>
+</ul>
+<blockquote>
+<p>Chaloult ne sert pas aux sites Web. Elle sert uniquement pour la signature des ministères, la papeterie, l'identification des véhicules et la signalisation des édifices.</p>
+</blockquote>
+<h2 id="niveaux-de-titres">Niveaux de titres<a class="headerlink" href="#niveaux-de-titres" title="Permanent link">&para;</a></h2>
+<p>Un système de niveaux de titres permet de structurer le contenu et d'en faciliter le repérage. Il comprend six niveaux, de H1 à H6. Dans une page, les niveaux de titres doivent respecter l'ordre hiérarchique (H2 suivi d'H3, etc.). Les titres doivent être rédigés de façon claire et concise.</p>
+<ul>
+<li><strong>Titre</strong> : niveau H1, s'affiche toujours dans le haut, apparaît une seule fois par page.</li>
+<li><strong>Sous-titres</strong> : niveaux H2 à H6, organisent le contenu.</li>
+<li><strong>Surtitre</strong> : facultatif, rarement nécessaire, placé au-dessus du titre (H1), très court (idéalement moins de 40 caractères).</li>
+<li><strong>Texte d'accroche</strong> : court paragraphe d'introduction placé sous le titre, résume le contenu de la page. Utilisé une seule fois par page, seulement si nécessaire.</li>
+<li><strong>Texte de corps</strong> : contenu de la page, comme les paragraphes.</li>
+</ul>
+<h2 id="specifications">Spécifications<a class="headerlink" href="#specifications" title="Permanent link">&para;</a></h2>
+<h3 id="valeurs-echelle-typographique-des-niveaux-de-titres">Valeurs — échelle typographique des niveaux de titres<a class="headerlink" href="#valeurs-echelle-typographique-des-niveaux-de-titres" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>Niveau</th>
+<th>Usage recommandé</th>
+<th>Police</th>
+<th>Taille</th>
+<th>Interlignage</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>H1</td>
+<td>Titre</td>
+<td>Roboto</td>
+<td>48 px</td>
+<td>56 px</td>
+</tr>
+<tr>
+<td>H2</td>
+<td>Titre de niveau 2</td>
+<td>Roboto</td>
+<td>36 px</td>
+<td>40 px</td>
+</tr>
+<tr>
+<td>H3</td>
+<td>Titre de niveau 3</td>
+<td>Roboto</td>
+<td>28 px</td>
+<td>32 px</td>
+</tr>
+<tr>
+<td>H4</td>
+<td>Titre de niveau 4</td>
+<td>Roboto</td>
+<td>20 px</td>
+<td>24 px</td>
+</tr>
+<tr>
+<td>H5</td>
+<td>Titre de niveau 5</td>
+<td>Roboto</td>
+<td>18 px</td>
+<td>24 px</td>
+</tr>
+<tr>
+<td>H6</td>
+<td>Titre de niveau 6</td>
+<td>Roboto</td>
+<td>16 px</td>
+<td>20 px</td>
+</tr>
+<tr>
+<td>Surtitre</td>
+<td>Surtitre</td>
+<td>Open Sans</td>
+<td>14 px</td>
+<td>20 px</td>
+</tr>
+</tbody>
+</table>
+<p>Échelle typographique du texte d'accroche : Open Sans 18 px / 28 px.</p>
+<p>Échelle typographique du texte de corps :</p>
+<ul>
+<li>Texte courant (paragraphe) : Open Sans 16 px / 24 px.</li>
+<li>Légende, avis, alerte : Open Sans 14 px / 20 px.</li>
+</ul>
+<blockquote>
+<p>Grands écrans (&gt; 576 px) : échelle complète. Petits écrans (≤ 576 px) : H1 ramené à 36 px, H3 à 24 px ; H4, H5, H6 inchangés.</p>
+</blockquote>
+<h3 id="styles">Styles<a class="headerlink" href="#styles" title="Permanent link">&para;</a></h3>
+<p>Usage des graisses dans le texte de corps :</p>
+<ul>
+<li><strong>Regular (400)</strong> : graisse utilisée par défaut.</li>
+<li><strong>Semi-bold (600)</strong> : utilisée pour mettre en évidence un ou plusieurs mots ou pour structurer le contenu (bloc coordonnées, par exemple).</li>
+<li><strong>Bold (700)</strong> : utilisée pour mettre en évidence un ou plusieurs mots.</li>
+</ul>
+<h3 id="texte-de-corps">Texte de corps<a class="headerlink" href="#texte-de-corps" title="Permanent link">&para;</a></h3>
+<p>Le texte de corps est présenté de manière à ne pas dépasser une largeur d'environ 110 caractères par ligne (espaces compris, ce qui correspond à une largeur de 825 px) au format bureau. Le texte de corps doit être aligné à gauche, sur une seule colonne de texte.</p>
+<h3 id="styles-sans-adaptation-responsive">Styles sans adaptation responsive<a class="headerlink" href="#styles-sans-adaptation-responsive" title="Permanent link">&para;</a></h3>
+<p>Les tailles du surtitre, du texte d'accroche et du texte de corps sont identiques sur grands et petits écrans. Aucune adaptation responsive n'est requise pour ces styles.</p>
+<h2 id="mises-a-jour">Mises à jour<a class="headerlink" href="#mises-a-jour" title="Permanent link">&para;</a></h2>
+<p>30 novembre 2026 — Remplacement de la fiche « Niveaux de titres » par « Styles de texte » et bonification de son contenu.</p>
+<p>Dernière mise à jour : 2 décembre 2026</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      © Gouvernement du Québec, 2026
+    </div>
+  
+  
+    Made with
+    <a href="https://zensical.org/" target="_blank" rel="noopener">
+      Zensical
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog" role="status" aria-atomic="true">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      
+      
+        
+        
+      <script id="__config" type="application/json">{"annotate":null,"base":"../../..","features":["search.highlight"],"redirect":null,"search":"../../../assets/javascripts/workers/search.719e0d91.min.js","tags":null,"translations":{"clipboard.copied":"Copié dans le presse-papier","clipboard.copy":"Copier dans le presse-papier","clipboard.error":"Could not copy to clipboard","search.result.more.one":"1 de plus sur cette page","search.result.more.other":"# de plus sur cette page","search.result.none":"Aucun document trouvé","search.result.one":"1 document trouvé","search.result.other":"# documents trouvés","search.result.placeholder":"Taper pour démarrer la recherche","search.result.term.missing":"Non trouvé","select.version":"Sélectionner la version"},"version":null}</script>
+    
+    
+      <script src="../../../assets/javascripts/bundle.3cb411a8.min.js"></script>
+      
+        <script src="../../../javascripts/header.js"></script>
+      
+        <script src="../../../javascripts/footer.js"></script>
+      
+        <script src="../../../javascripts/sidebar.js"></script>
+      
+        <script src="../../../javascripts/language.js"></script>
+      
+    
+  </body>
+</html>

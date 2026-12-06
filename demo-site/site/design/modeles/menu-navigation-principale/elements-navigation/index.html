@@ -1,0 +1,813 @@
+
+<!doctype html>
+<html lang="fr" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Site de démonstration — bases, composants, modèles et composants de l&#x27;interface selon le Système de design gouvernemental du Québec.">
+      
+      
+      
+        <link rel="canonical" href="https://demo-site.example.com/design/modeles/menu-navigation-principale/elements-navigation/">
+      
+      
+      
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../../../assets/images/favicon.png">
+      <meta name="generator" content="zensical-0.1.1">
+    
+    
+      
+        <title>Éléments de navigation dans le menu de navigation principale - Système de design gouvernemental</title>
+      
+    
+    
+      
+        
+      
+      <link rel="stylesheet" href="../../../../assets/stylesheets/modern/main.ebb7f775.min.css">
+      
+        
+          
+        
+        <link rel="stylesheet" href="../../../../assets/stylesheets/modern/palette.b60ce83d.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Open+Sans:300,300i,400,400i,500,500i,700,700i%7CRoboto+Mono:400,400i,700,700i&amp;display=fallback">
+        <style>:root{--md-text-font:"Open Sans";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../../../../stylesheets/design-system.css">
+    
+    <script>__md_scope=new URL("../../../..",location),__md_scope.pathname.endsWith("/")||(__md_scope=new URL(__md_scope.pathname+"/",location)),__md_hash=e=>[...e].reduce(((e,t)=>(e<<5)-e+t.charCodeAt(0)),0),__md_get=(e,t=localStorage,_=__md_scope)=>JSON.parse(t.getItem(_.pathname+"."+e)),__md_set=(e,t,_=localStorage,a=__md_scope)=>{try{_.setItem(a.pathname+"."+e,JSON.stringify(t))}catch(e){}},document.documentElement.setAttribute("data-platform",navigator.platform)</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer" aria-hidden="true"></label>
+    <div data-md-component="skip">
+      <a href="#__skip" class="md-skip">
+        Aller au contenu
+      </a>
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="En-tête">
+    <a href="../../../.." title="Système de design gouvernemental" class="md-header__button md-logo" aria-label="Système de design gouvernemental" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-book-open" viewBox="0 0 24 24"><path d="M12 5v16M20.001 19A2 2 0 0 0 22 17V5a2 2 0 0 0-1.999-2L16 3.002A5 5 0 0 0 12 5a5 5 0 0 0-4-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 1.999 2H8a5 5 0 0 1 4 2 5 5 0 0 1 4-2z"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-menu" viewBox="0 0 24 24"><path d="M4 5h16M4 12h16M4 19h16"/></svg>
+      <span class="md-visually-hidden">Navigation</span>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Système de design gouvernemental
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Éléments de navigation dans le menu de navigation principale
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Mode clair"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Mode clair" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Mode sombre"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Mode sombre" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-moon" viewBox="0 0 24 24"><path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-search" viewBox="0 0 24 24"><path d="m21 21-4.34-4.34"/><circle cx="11" cy="11" r="8"/></svg>
+          <span class="md-visually-hidden">Recherche</span>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog" aria-label="Recherche">
+  <button type="button" class="md-search__button">
+    Recherche
+  </button>
+</div>
+      
+    
+    <div class="md-header__source">
+      
+    </div>
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../../../.." title="Système de design gouvernemental" class="md-nav__button md-logo" aria-label="Système de design gouvernemental" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-book-open" viewBox="0 0 24 24"><path d="M12 5v16M20.001 19A2 2 0 0 0 22 17V5a2 2 0 0 0-1.999-2L16 3.002A5 5 0 0 0 12 5a5 5 0 0 0-4-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 1.999 2H8a5 5 0 0 1 4 2 5 5 0 0 1 4-2z"/></svg>
+
+    </a>
+    Système de design gouvernemental
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Accueil
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../a-propos/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  À propos
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../contenu/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Contenu
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Design
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../ressources/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Ressources
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../demo/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Démonstration
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../nous-joindre/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Nous joindre
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  
+                    
+                    
+                    
+                      
+                    
+                    
+                      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+                      <div class="md-sidebar-button__wrapper">
+                        <label class="md-sidebar-button" for="__toc"></label>
+                      </div>
+                    
+                  
+                  <div class="md-sidebar__inner">
+                    
+
+
+<nav class="md-nav md-nav--secondary" aria-label="Table des matières">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table des matières
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#redaction-des-libelles-et-presence-dicones" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Rédaction des libellés et présence d'icônes
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#comment-lutiliser" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Comment l'utiliser
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#informations-techniques" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Informations techniques
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Informations techniques">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#structure-et-construction" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Structure et construction
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#positionnement" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Positionnement
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#soulignement-survole-et-actif" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Soulignement (survolé et actif)
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#element-plus" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Élément « Plus »
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#dimensions" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Dimensions
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#espacements" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Espacements
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#etats" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        États
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="États">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#par-defaut" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Par défaut
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#au-survol" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Au survol
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#au-focus" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Au focus
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#ouvert-et-actif" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Ouvert et Actif
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#mises-a-jour" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Mises à jour
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                <a id="__skip" tabindex="-1"></a>
+                
+                  
+
+
+<h1 id="elements-de-navigation-dans-le-menu-de-navigation-principale">Éléments de navigation dans le menu de navigation principale<a class="headerlink" href="#elements-de-navigation-dans-le-menu-de-navigation-principale" title="Permanent link">&para;</a></h1>
+<p>Les éléments de navigation comprennent des hyperliens qui permettent un accès direct aux pages du site ou l'ouverture de sous-menus pour accéder aux pages du site. Ils sont utilisés lorsque le site contient plusieurs pages principales ou sections. Ils servent de guide et d'indices qui permettent à un utilisateur de prédire ce qu'il trouvera s'il suit un certain chemin afin de naviguer efficacement sur le site.</p>
+<p>Les éléments de navigation se classifient en trois types :</p>
+<ul>
+<li><strong>Lien de page</strong> : dirige directement vers une page spécifique.</li>
+<li><strong>Ouvrant un sous-menu</strong> : ouvre un sous-menu avec des options liées.</li>
+<li><strong>« Plus »</strong> : ouvre un sous-menu « Plus » pour les liens excédentaires. Voir la documentation sur le principe de « Priorité Plus ».</li>
+</ul>
+<h2 id="redaction-des-libelles-et-presence-dicones">Rédaction des libellés et présence d'icônes<a class="headerlink" href="#redaction-des-libelles-et-presence-dicones" title="Permanent link">&para;</a></h2>
+<p>Les libellés textuels choisis doivent être clairs et concis (environ 10 à 20 caractères) pour éviter toute confusion et minimiser le temps de réflexion. Ajouter une icône n'aidera pas à clarifier un libellé confus.</p>
+<p>Les éléments de navigation ne comportent pas d'icônes.</p>
+<p>Seul l'élément « Accueil » peut être remplacé par une icône de maison. Si l'ajout d'une icône de retour à l'accueil est souhaité, elle doit être positionnée comme premier élément dans la zone des éléments de navigation.</p>
+<p>En d'autres temps, les icônes augmentent la largeur du menu et ajoutent de la complexité, nuisant à la navigation, particulièrement sur mobile.</p>
+<h2 id="comment-lutiliser">Comment l'utiliser<a class="headerlink" href="#comment-lutiliser" title="Permanent link">&para;</a></h2>
+<p>Le nombre d'éléments de navigation doit être compris entre 3 et 6, avec un libellé d'une longueur maximale d'environ 10 caractères par élément.</p>
+<p>Les éléments ouvrant un sous-menu doivent être accompagnés d'une icône de chevron pointant vers le bas lorsqu'ils sont fermés et vers le haut lorsque le sous-menu est ouvert.</p>
+<p>L'élément « Plus » remplace les éléments de navigation qui dépassent l'espace alloué dans le menu, autant en format bureau que mobile. Il vient regrouper les éléments en surplus en leur donnant accès via un sous-menu « Plus ».</p>
+<h2 id="informations-techniques">Informations techniques<a class="headerlink" href="#informations-techniques" title="Permanent link">&para;</a></h2>
+<h3 id="structure-et-construction">Structure et construction<a class="headerlink" href="#structure-et-construction" title="Permanent link">&para;</a></h3>
+<p>Un élément de navigation est une zone cliquable contenant du texte et parfois une icône de chevron pour indiquer un sous-menu.</p>
+<p>L'élément « Plus » se démarque des autres éléments de navigation en ayant un aspect de bouton bleu pâle qui encadre le libellé « Plus » à l'intérieur de la zone cliquable.</p>
+<h3 id="positionnement">Positionnement<a class="headerlink" href="#positionnement" title="Permanent link">&para;</a></h3>
+<p>Les éléments de navigation sont disposés côte à côte.</p>
+<ul>
+<li>En format bureau, les éléments de navigation sont positionnés à gauche dans le menu.</li>
+<li>En format mobile, les éléments de navigation sont positionnés à gauche dans le menu et sont placés en dessous des icônes utilitaires et du bouton de session.</li>
+</ul>
+<h3 id="soulignement-survole-et-actif">Soulignement (survolé et actif)<a class="headerlink" href="#soulignement-survole-et-actif" title="Permanent link">&para;</a></h3>
+<p>Le soulignement, qui apparaît lorsqu'un élément de navigation est survolé ou actif, est positionné au bas de l'élément de navigation, collé au rebord inférieur du menu.</p>
+<h3 id="element-plus">Élément « Plus »<a class="headerlink" href="#element-plus" title="Permanent link">&para;</a></h3>
+<p>Lorsque l'espace n'est pas suffisant pour afficher tous les éléments de navigation, l'élément « Plus » est positionné à droite des éléments de navigation.</p>
+<h3 id="dimensions">Dimensions<a class="headerlink" href="#dimensions" title="Permanent link">&para;</a></h3>
+<p>Chaque élément de navigation possède la même hauteur totale que le menu (72 px en format bureau et 40 px en format mobile).</p>
+<p>Sa largeur est influencée par le libellé textuel (et l'icône de chevron, le cas échéant) le composant, auquel on additionne les dégagements intérieurs (voir la section Espacements ci-dessous).</p>
+<h3 id="espacements">Espacements<a class="headerlink" href="#espacements" title="Permanent link">&para;</a></h3>
+<p>Chaque élément de navigation est positionné directement à côté du suivant, sans aucun espace (0 px) entre eux. Le dégagement intérieur de chacun suffit à assurer une bonne séparation visuelle de chaque côté du libellé textuel.</p>
+<h3 id="etats">États<a class="headerlink" href="#etats" title="Permanent link">&para;</a></h3>
+<h4 id="par-defaut">Par défaut<a class="headerlink" href="#par-defaut" title="Permanent link">&para;</a></h4>
+<p>La couleur du libellé textuel est #FFFFFF. La graisse du texte est semibold.</p>
+<ul>
+<li>En format bureau, la taille de caractères est de 18 px et l'interligne est de 28 px.</li>
+<li>En format mobile, la taille de caractères est de 13 px, et l'interligne est de 16 px.</li>
+</ul>
+<p>Pour un élément ouvrant un sous-menu, la couleur du chevron est la même que son libellé textuel.</p>
+<p>L'élément « Plus » possède la couleur #DAE6F0 comme arrière-plan. La couleur du libellé textuel et du chevron est #095797.</p>
+<p>CSS des éléments de navigation - format bureau :</p>
+<div class="language-css highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nt">font-weight</span><span class="o">:</span><span class="w"> </span><span class="nt">semibold</span><span class="o">;</span>
+</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a><span class="nt">color</span><span class="o">:</span><span class="w"> </span><span class="p">#</span><span class="nn">ffffff</span><span class="o">;</span>
+</span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a><span class="nt">background-color</span><span class="o">:</span><span class="w"> </span><span class="p">#</span><span class="nn">19406c</span><span class="o">;</span>
+</span><span id="__span-0-4"><a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a><span class="nt">padding</span><span class="o">:</span><span class="w"> </span><span class="nt">0</span><span class="w"> </span><span class="nt">22px</span><span class="o">;</span>
+</span><span id="__span-0-5"><a id="__codelineno-0-5" name="__codelineno-0-5" href="#__codelineno-0-5"></a><span class="nt">height</span><span class="o">:</span><span class="w"> </span><span class="nt">72px</span><span class="o">;</span>
+</span><span id="__span-0-6"><a id="__codelineno-0-6" name="__codelineno-0-6" href="#__codelineno-0-6"></a><span class="nt">font-size</span><span class="o">:</span><span class="w"> </span><span class="nt">18px</span><span class="o">;</span>
+</span><span id="__span-0-7"><a id="__codelineno-0-7" name="__codelineno-0-7" href="#__codelineno-0-7"></a><span class="nt">line-height</span><span class="o">:</span><span class="w"> </span><span class="nt">28px</span><span class="o">;</span>
+</span></code></pre></div>
+<p>CSS des éléments de navigation - format mobile :</p>
+<div class="language-css highlight"><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a><span class="nt">font-weight</span><span class="o">:</span><span class="w"> </span><span class="nt">semibold</span><span class="o">;</span>
+</span><span id="__span-1-2"><a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a><span class="nt">color</span><span class="o">:</span><span class="w"> </span><span class="p">#</span><span class="nn">ffffff</span><span class="o">;</span>
+</span><span id="__span-1-3"><a id="__codelineno-1-3" name="__codelineno-1-3" href="#__codelineno-1-3"></a><span class="nt">background-color</span><span class="o">:</span><span class="w"> </span><span class="p">#</span><span class="nn">19406c</span><span class="o">;</span>
+</span><span id="__span-1-4"><a id="__codelineno-1-4" name="__codelineno-1-4" href="#__codelineno-1-4"></a><span class="nt">padding</span><span class="o">:</span><span class="w"> </span><span class="nt">0</span><span class="w"> </span><span class="nt">12px</span><span class="o">;</span>
+</span><span id="__span-1-5"><a id="__codelineno-1-5" name="__codelineno-1-5" href="#__codelineno-1-5"></a><span class="nt">height</span><span class="o">:</span><span class="w"> </span><span class="nt">40px</span><span class="o">;</span>
+</span><span id="__span-1-6"><a id="__codelineno-1-6" name="__codelineno-1-6" href="#__codelineno-1-6"></a><span class="nt">font-size</span><span class="o">:</span><span class="w"> </span><span class="nt">13px</span><span class="o">;</span>
+</span><span id="__span-1-7"><a id="__codelineno-1-7" name="__codelineno-1-7" href="#__codelineno-1-7"></a><span class="nt">line-height</span><span class="o">:</span><span class="w"> </span><span class="nt">16px</span><span class="o">;</span>
+</span></code></pre></div>
+<p>CSS des éléments « Plus » (zone cliquable) - format bureau :</p>
+<div class="language-css highlight"><pre><span></span><code><span id="__span-2-1"><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a><span class="nt">background-color</span><span class="o">:</span><span class="w"> </span><span class="p">#</span><span class="nn">19406c</span><span class="o">;</span>
+</span><span id="__span-2-2"><a id="__codelineno-2-2" name="__codelineno-2-2" href="#__codelineno-2-2"></a><span class="nt">padding</span><span class="o">:</span><span class="w"> </span><span class="nt">0</span><span class="w"> </span><span class="nt">16px</span><span class="o">;</span>
+</span></code></pre></div>
+<p>CSS des éléments « Plus » (zone cliquable) - format mobile :</p>
+<div class="language-css highlight"><pre><span></span><code><span id="__span-3-1"><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a><span class="nt">background-color</span><span class="o">:</span><span class="w"> </span><span class="p">#</span><span class="nn">19406c</span><span class="o">;</span>
+</span><span id="__span-3-2"><a id="__codelineno-3-2" name="__codelineno-3-2" href="#__codelineno-3-2"></a><span class="nt">padding</span><span class="o">:</span><span class="w"> </span><span class="nt">0</span><span class="w"> </span><span class="nt">8px</span><span class="o">;</span>
+</span></code></pre></div>
+<p>CSS des éléments « Plus » (pseudo-bouton bleu pâle) - format bureau :</p>
+<div class="language-css highlight"><pre><span></span><code><span id="__span-4-1"><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a><span class="nt">font-weight</span><span class="o">:</span><span class="w"> </span><span class="nt">semibold</span><span class="o">;</span>
+</span><span id="__span-4-2"><a id="__codelineno-4-2" name="__codelineno-4-2" href="#__codelineno-4-2"></a><span class="nt">color</span><span class="o">:</span><span class="w"> </span><span class="p">#</span><span class="nn">095797</span><span class="o">;</span>
+</span><span id="__span-4-3"><a id="__codelineno-4-3" name="__codelineno-4-3" href="#__codelineno-4-3"></a><span class="nt">background-color</span><span class="o">:</span><span class="w"> </span><span class="p">#</span><span class="nn">dae6f0</span><span class="o">;</span>
+</span><span id="__span-4-4"><a id="__codelineno-4-4" name="__codelineno-4-4" href="#__codelineno-4-4"></a><span class="nt">padding</span><span class="o">:</span><span class="w"> </span><span class="nt">0</span><span class="w"> </span><span class="nt">6px</span><span class="o">;</span>
+</span></code></pre></div>
+<p>CSS des éléments « Plus » (pseudo-bouton bleu pâle) - format mobile :</p>
+<div class="language-css highlight"><pre><span></span><code><span id="__span-5-1"><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a><span class="nt">font-weight</span><span class="o">:</span><span class="w"> </span><span class="nt">semibold</span><span class="o">;</span>
+</span><span id="__span-5-2"><a id="__codelineno-5-2" name="__codelineno-5-2" href="#__codelineno-5-2"></a><span class="nt">color</span><span class="o">:</span><span class="w"> </span><span class="p">#</span><span class="nn">095797</span><span class="o">;</span>
+</span><span id="__span-5-3"><a id="__codelineno-5-3" name="__codelineno-5-3" href="#__codelineno-5-3"></a><span class="nt">background-color</span><span class="o">:</span><span class="w"> </span><span class="p">#</span><span class="nn">dae6f0</span><span class="o">;</span>
+</span><span id="__span-5-4"><a id="__codelineno-5-4" name="__codelineno-5-4" href="#__codelineno-5-4"></a><span class="nt">padding</span><span class="o">:</span><span class="w"> </span><span class="nt">0</span><span class="w"> </span><span class="nt">4px</span><span class="o">;</span>
+</span></code></pre></div>
+<h4 id="au-survol">Au survol<a class="headerlink" href="#au-survol" title="Permanent link">&para;</a></h4>
+<p>Au survol, le soulignement de couleur #DAE6F0 apparaît au bas de l'élément de navigation.</p>
+<p>CSS des éléments de navigation - au survol :</p>
+<div class="language-css highlight"><pre><span></span><code><span id="__span-6-1"><a id="__codelineno-6-1" name="__codelineno-6-1" href="#__codelineno-6-1"></a><span class="nt">content</span><span class="o">:</span><span class="w"> </span><span class="s2">""</span><span class="o">;</span>
+</span><span id="__span-6-2"><a id="__codelineno-6-2" name="__codelineno-6-2" href="#__codelineno-6-2"></a><span class="nt">position</span><span class="o">:</span><span class="w"> </span><span class="nt">absolute</span><span class="o">;</span>
+</span><span id="__span-6-3"><a id="__codelineno-6-3" name="__codelineno-6-3" href="#__codelineno-6-3"></a><span class="nt">background-color</span><span class="o">:</span><span class="w"> </span><span class="p">#</span><span class="nn">dae6f0</span><span class="o">;</span>
+</span><span id="__span-6-4"><a id="__codelineno-6-4" name="__codelineno-6-4" href="#__codelineno-6-4"></a><span class="nt">width</span><span class="o">:</span><span class="w"> </span><span class="nt">calc</span><span class="o">(</span><span class="nt">100</span><span class="o">%</span><span class="w"> </span><span class="nt">-</span><span class="w"> </span><span class="nt">16px</span><span class="o">);</span>
+</span><span id="__span-6-5"><a id="__codelineno-6-5" name="__codelineno-6-5" href="#__codelineno-6-5"></a><span class="nt">height</span><span class="o">:</span><span class="w"> </span><span class="nt">4px</span><span class="o">;</span>
+</span><span id="__span-6-6"><a id="__codelineno-6-6" name="__codelineno-6-6" href="#__codelineno-6-6"></a><span class="nt">bottom</span><span class="o">:</span><span class="w"> </span><span class="nt">0</span><span class="o">;</span>
+</span><span id="__span-6-7"><a id="__codelineno-6-7" name="__codelineno-6-7" href="#__codelineno-6-7"></a><span class="nt">left</span><span class="o">:</span><span class="w"> </span><span class="nt">8px</span><span class="o">;</span>
+</span></code></pre></div>
+<h4 id="au-focus">Au focus<a class="headerlink" href="#au-focus" title="Permanent link">&para;</a></h4>
+<p>Au focus, l'élément de navigation a un contour extérieur de 2 px de couleur #4A98D9.</p>
+<p>CSS des éléments de navigation - au focus :</p>
+<div class="language-css highlight"><pre><span></span><code><span id="__span-7-1"><a id="__codelineno-7-1" name="__codelineno-7-1" href="#__codelineno-7-1"></a><span class="nt">outline</span><span class="o">:</span><span class="w"> </span><span class="nt">2px</span><span class="w"> </span><span class="nt">solid</span><span class="w"> </span><span class="p">#</span><span class="nn">4A98d9</span><span class="o">;</span>
+</span></code></pre></div>
+<h4 id="ouvert-et-actif">Ouvert et Actif<a class="headerlink" href="#ouvert-et-actif" title="Permanent link">&para;</a></h4>
+<p>Lorsque activé, la graisse du texte passe en bold. De plus, le soulignement de couleur #DAE6F0 est présent au bas de l'élément de navigation.</p>
+<p>CSS des éléments de navigation - ouverts et actifs :</p>
+<div class="language-css highlight"><pre><span></span><code><span id="__span-8-1"><a id="__codelineno-8-1" name="__codelineno-8-1" href="#__codelineno-8-1"></a><span class="nt">font-weight</span><span class="o">:</span><span class="w"> </span><span class="nt">bold</span><span class="o">;</span>
+</span><span id="__span-8-2"><a id="__codelineno-8-2" name="__codelineno-8-2" href="#__codelineno-8-2"></a><span class="nt">content</span><span class="o">:</span><span class="w"> </span><span class="s2">""</span><span class="o">;</span>
+</span><span id="__span-8-3"><a id="__codelineno-8-3" name="__codelineno-8-3" href="#__codelineno-8-3"></a><span class="nt">position</span><span class="o">:</span><span class="w"> </span><span class="nt">absolute</span><span class="o">;</span>
+</span><span id="__span-8-4"><a id="__codelineno-8-4" name="__codelineno-8-4" href="#__codelineno-8-4"></a><span class="nt">background-color</span><span class="o">:</span><span class="w"> </span><span class="p">#</span><span class="nn">dae6f0</span><span class="o">;</span>
+</span><span id="__span-8-5"><a id="__codelineno-8-5" name="__codelineno-8-5" href="#__codelineno-8-5"></a><span class="nt">width</span><span class="o">:</span><span class="w"> </span><span class="nt">calc</span><span class="o">(</span><span class="nt">100</span><span class="o">%</span><span class="w"> </span><span class="nt">-</span><span class="w"> </span><span class="nt">16px</span><span class="o">);</span>
+</span><span id="__span-8-6"><a id="__codelineno-8-6" name="__codelineno-8-6" href="#__codelineno-8-6"></a><span class="nt">height</span><span class="o">:</span><span class="w"> </span><span class="nt">4px</span><span class="o">;</span>
+</span><span id="__span-8-7"><a id="__codelineno-8-7" name="__codelineno-8-7" href="#__codelineno-8-7"></a><span class="nt">bottom</span><span class="o">:</span><span class="w"> </span><span class="nt">0</span><span class="o">;</span>
+</span><span id="__span-8-8"><a id="__codelineno-8-8" name="__codelineno-8-8" href="#__codelineno-8-8"></a><span class="nt">left</span><span class="o">:</span><span class="w"> </span><span class="nt">8px</span><span class="o">;</span>
+</span></code></pre></div>
+<h2 id="mises-a-jour">Mises à jour<a class="headerlink" href="#mises-a-jour" title="Permanent link">&para;</a></h2>
+<p>Dernière mise à jour : 19 novembre 2026</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      © Gouvernement du Québec, 2026
+    </div>
+  
+  
+    Made with
+    <a href="https://zensical.org/" target="_blank" rel="noopener">
+      Zensical
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog" role="status" aria-atomic="true">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      
+      
+        
+        
+      <script id="__config" type="application/json">{"annotate":null,"base":"../../../..","features":["search.highlight"],"redirect":null,"search":"../../../../assets/javascripts/workers/search.719e0d91.min.js","tags":null,"translations":{"clipboard.copied":"Copié dans le presse-papier","clipboard.copy":"Copier dans le presse-papier","clipboard.error":"Could not copy to clipboard","search.result.more.one":"1 de plus sur cette page","search.result.more.other":"# de plus sur cette page","search.result.none":"Aucun document trouvé","search.result.one":"1 document trouvé","search.result.other":"# documents trouvés","search.result.placeholder":"Taper pour démarrer la recherche","search.result.term.missing":"Non trouvé","select.version":"Sélectionner la version"},"version":null}</script>
+    
+    
+      <script src="../../../../assets/javascripts/bundle.3cb411a8.min.js"></script>
+      
+        <script src="../../../../javascripts/header.js"></script>
+      
+        <script src="../../../../javascripts/footer.js"></script>
+      
+        <script src="../../../../javascripts/sidebar.js"></script>
+      
+        <script src="../../../../javascripts/language.js"></script>
+      
+    
+  </body>
+</html>

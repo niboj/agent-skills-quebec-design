@@ -1,0 +1,17 @@
+<!--
+  Modèle — composant « Checkbox » (qc-checkbox) de la trousse de développement (SDG).
+  Source : https://github.com/Quebecca/qc_trousse_sdg/blob/main/src/sdg/components/Checkbox/_checkbox.html
+-->
+<form>
+  <qc-checkbox required>
+    <label>
+      <input type="checkbox" name="consentement" value="oui" id="consentement" />
+      <span>J’accepte les conditions d’utilisation</span>
+    </label>
+  </qc-checkbox>
+
+  <button class="qc-button qc-primary qc-compact" type="submit">S’inscrire</button>
+</form>
+
+<!-- Attributs : compact (na), required (na), invalid (na, auto-false à cochage),
+     invalid-text (texte, défaut « Le champ {nom} est obligatoire »). -->

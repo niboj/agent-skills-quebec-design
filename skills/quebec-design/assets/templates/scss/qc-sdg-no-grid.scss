@@ -1,0 +1,7 @@
+// Modèle — qc-sgd-no-grid.scss (racine sans grille)
+// Source : https://github.com/Quebecca/qc_trousse_sdg/tree/main/src/sdg/scss
+// Fichier racine sans le système de grille — la CSS est moins lourde.
+// Ne pas copier en production : utiliser la trousse officielle (dist/css).
+
+@use "qc-sdg-lib" as *;
+// imports des bases et composants sans grid

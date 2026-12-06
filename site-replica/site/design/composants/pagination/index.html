@@ -1,0 +1,695 @@
+
+<!doctype html>
+<html lang="fr" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Réplique du site design.quebec.ca&#x2f;design — bases, composants et modèles.">
+      
+      
+      
+        <link rel="canonical" href="https://design-replica.example.com/design/composants/pagination/">
+      
+      
+      
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../../assets/images/favicon.png">
+      <meta name="generator" content="zensical-0.1.1">
+    
+    
+      
+        <title>Pagination - Système de design gouvernemental</title>
+      
+    
+    
+      
+        
+      
+      <link rel="stylesheet" href="../../../assets/stylesheets/modern/main.ebb7f775.min.css">
+      
+        
+          
+        
+        <link rel="stylesheet" href="../../../assets/stylesheets/modern/palette.b60ce83d.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Open+Sans:300,300i,400,400i,500,500i,700,700i%7CRoboto+Mono:400,400i,700,700i&amp;display=fallback">
+        <style>:root{--md-text-font:"Open Sans";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../../../stylesheets/design-system.css">
+    
+    <script>__md_scope=new URL("../../..",location),__md_scope.pathname.endsWith("/")||(__md_scope=new URL(__md_scope.pathname+"/",location)),__md_hash=e=>[...e].reduce(((e,t)=>(e<<5)-e+t.charCodeAt(0)),0),__md_get=(e,t=localStorage,_=__md_scope)=>JSON.parse(t.getItem(_.pathname+"."+e)),__md_set=(e,t,_=localStorage,a=__md_scope)=>{try{_.setItem(a.pathname+"."+e,JSON.stringify(t))}catch(e){}},document.documentElement.setAttribute("data-platform",navigator.platform)</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer" aria-hidden="true"></label>
+    <div data-md-component="skip">
+      <a href="#__skip" class="md-skip">
+        Aller au contenu
+      </a>
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="En-tête">
+    <a href="../../.." title="Système de design gouvernemental" class="md-header__button md-logo" aria-label="Système de design gouvernemental" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-book-open" viewBox="0 0 24 24"><path d="M12 5v16M20.001 19A2 2 0 0 0 22 17V5a2 2 0 0 0-1.999-2L16 3.002A5 5 0 0 0 12 5a5 5 0 0 0-4-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 1.999 2H8a5 5 0 0 1 4 2 5 5 0 0 1 4-2z"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-menu" viewBox="0 0 24 24"><path d="M4 5h16M4 12h16M4 19h16"/></svg>
+      <span class="md-visually-hidden">Navigation</span>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Système de design gouvernemental
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Pagination
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Mode clair"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Mode clair" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Mode sombre"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Mode sombre" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-moon" viewBox="0 0 24 24"><path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-search" viewBox="0 0 24 24"><path d="m21 21-4.34-4.34"/><circle cx="11" cy="11" r="8"/></svg>
+          <span class="md-visually-hidden">Recherche</span>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog" aria-label="Recherche">
+  <button type="button" class="md-search__button">
+    Recherche
+  </button>
+</div>
+      
+    
+    <div class="md-header__source">
+      
+    </div>
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../../.." title="Système de design gouvernemental" class="md-nav__button md-logo" aria-label="Système de design gouvernemental" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-book-open" viewBox="0 0 24 24"><path d="M12 5v16M20.001 19A2 2 0 0 0 22 17V5a2 2 0 0 0-1.999-2L16 3.002A5 5 0 0 0 12 5a5 5 0 0 0-4-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 1.999 2H8a5 5 0 0 1 4 2 5 5 0 0 1 4-2z"/></svg>
+
+    </a>
+    Système de design gouvernemental
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Design
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  
+                    
+                    
+                    
+                      
+                    
+                    
+                      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+                      <div class="md-sidebar-button__wrapper">
+                        <label class="md-sidebar-button" for="__toc"></label>
+                      </div>
+                    
+                  
+                  <div class="md-sidebar__inner">
+                    
+
+
+<nav class="md-nav md-nav--secondary" aria-label="Table des matières">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table des matières
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#variantes-disponibles" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Variantes disponibles
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#quand-lutiliser" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Quand l'utiliser
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#anatomie" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Anatomie
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#contenus" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Contenus
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Contenus">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#version-numerique-avec-chevrons-complete" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Version numérique avec chevrons (complète)
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#troncature" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Troncature
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#mention-aller-a" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Mention « Aller à »
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#bouton-alphabetique" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Bouton alphabétique
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#nombre-de-pages-au-total" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Nombre de pages au total
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#composition" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Composition
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Composition">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#pagination-complete" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Pagination (complète)
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#bouton-numerote-ou-alphabetique" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Bouton numéroté ou alphabétique
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#champ-texte-de-page-en-cours" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Champ texte de page en cours
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#comportements" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Comportements
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Comportements">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#fonctionnel" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Fonctionnel
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#interaction" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Interaction
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Interaction">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#souris" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Souris
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#clavier" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Clavier
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#mises-a-jour" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Mises à jour
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                <a id="__skip" tabindex="-1"></a>
+                
+                  
+
+
+<h1 id="pagination">Pagination<a class="headerlink" href="#pagination" title="Permanent link">&para;</a></h1>
+<p>La pagination est utilisée pour diviser le contenu ou les données en plusieurs pages. Elle permet à l'utilisateur de naviguer vers la page suivante ou précédente, ou de choisir une page environnante à la page en cours. Elle évite à l'utilisateur de se sentir dépassé par la quantité de contenu. Chaque clic doit rapprocher l'utilisateur de son objectif.</p>
+<h2 id="variantes-disponibles">Variantes disponibles<a class="headerlink" href="#variantes-disponibles" title="Permanent link">&para;</a></h2>
+<p>Ce composant se décline en trois variantes :</p>
+<ul>
+<li>Version numérique avec chevrons</li>
+<li>Version alphabétique</li>
+<li>Version condensée/mobile</li>
+</ul>
+<h2 id="quand-lutiliser">Quand l'utiliser<a class="headerlink" href="#quand-lutiliser" title="Permanent link">&para;</a></h2>
+<p>Voici quelques situations qui requièrent l'utilisation d'une pagination :</p>
+<ul>
+<li>Lorsqu'une grande quantité de données est disponible et occasionne une surcharge cognitive chez les utilisateurs. Généralement, la pagination est utilisée s'il y a plus de dix éléments affichés dans une liste de données.</li>
+<li>Lorsque l'utilisateur doit pouvoir repérer les éléments paginés dans un ordre défini.</li>
+<li>Lorsque l'utilisateur recherche des informations plutôt que de balayer l'information du regard.</li>
+<li>Lorsque le temps de chargement du site est trop long, dû à une trop grande quantité d'éléments à charger.</li>
+<li>Lorsque le contenu occupe un trop grand espace dans l'écran.</li>
+</ul>
+<p>La pagination est particulièrement utile dans certains contextes, tels que des listes de tableaux de données, des résultats de recherche et des répertoires.</p>
+<p>Voici des indications sur les contextes d'utilisation selon les variantes :</p>
+<ul>
+<li><strong>Version numérique avec chevrons</strong> : la pagination numérique avec chevrons est la version par défaut. Elle peut être utilisée autant en version bureau qu'en version mobile.</li>
+<li><strong>Version alphabétique</strong> : la pagination alphabétique permet de trouver facilement un nom (de personne, d'entreprises, etc.) par son initiale. Elle est idéale pour les répertoires dont la quantité d'informations par page est limitée de douze à vingt éléments. Au-delà de cette quantité, la recherche et la pagination par défaut (numérique avec chevrons) sont plus efficaces.</li>
+<li><strong>Version condensée/mobile</strong> : dans le format mobile, il est possible d'utiliser la pagination condensée. Au lieu des boutons numérotés, un champ texte permet de saisir la page. Étant donné qu'il s'agit principalement de la version mobile de la pagination numérique avec chevrons, la pagination condensée est principalement utilisée lorsque l'espace en largeur est restreint.</li>
+</ul>
+<h2 id="anatomie">Anatomie<a class="headerlink" href="#anatomie" title="Permanent link">&para;</a></h2>
+<ul>
+<li>Chevron(s)</li>
+<li>Bouton numéroté</li>
+<li>Page en cours</li>
+<li>Troncature</li>
+<li>Mention « Aller à »</li>
+<li>Bouton alphabétique</li>
+<li>Champ texte de page en cours</li>
+<li>Nombre de pages au total</li>
+</ul>
+<h2 id="contenus">Contenus<a class="headerlink" href="#contenus" title="Permanent link">&para;</a></h2>
+<h3 id="version-numerique-avec-chevrons-complete">Version numérique avec chevrons (complète)<a class="headerlink" href="#version-numerique-avec-chevrons-complete" title="Permanent link">&para;</a></h3>
+<p>En incluant les boutons numérotés, les boutons de chevrons et les troncatures, il devrait y avoir entre trois et onze éléments. En format mobile, il faut limiter le nombre d'éléments afin qu'ils soient disposés sur une seule ligne (cela veut dire sept éléments pour les écrans de 320 px ou huit éléments pour les écrans de 375 px et moins).</p>
+<p>Il faut toujours afficher le premier et le dernier bouton de numéro de page.</p>
+<p>Peu importe le nombre de pages, il est primordial que le premier et le dernier numéro de page soient montrés.</p>
+<p>S'il n'y a qu'un petit nombre de pages (cinq pages et moins), tous les boutons de page doivent être affichés, sans troncature.</p>
+<h3 id="troncature">Troncature<a class="headerlink" href="#troncature" title="Permanent link">&para;</a></h3>
+<p>La troncature utilise les points de suspension (…) et montre que plusieurs pages existent, mais que leur numéro de page n'est pas affiché. La double troncature est utilisée lorsque la page actuelle est séparée par plusieurs pages de la première et de la dernière page.</p>
+<h3 id="mention-aller-a">Mention « Aller à »<a class="headerlink" href="#mention-aller-a" title="Permanent link">&para;</a></h3>
+<p>En format bureau, les boutons alphabétiques sont précédés du libellé « Aller à » sur la même ligne. En anglais, le libellé est « Jump to ». En format mobile, si l'espace ne le permet pas, le libellé « Aller à » peut être placé par-dessus les boutons alphabétiques.</p>
+<h3 id="bouton-alphabetique">Bouton alphabétique<a class="headerlink" href="#bouton-alphabetique" title="Permanent link">&para;</a></h3>
+<p>Les boutons pour accéder aux pages sont divisés de façon équivalente, par exemple : « A-E », « F-J », « K-O », « P-T » et « U-Z ».</p>
+<h3 id="nombre-de-pages-au-total">Nombre de pages au total<a class="headerlink" href="#nombre-de-pages-au-total" title="Permanent link">&para;</a></h3>
+<p>La mention « sur X » indique le nombre total de pages.</p>
+<h2 id="composition">Composition<a class="headerlink" href="#composition" title="Permanent link">&para;</a></h2>
+<h3 id="pagination-complete">Pagination (complète)<a class="headerlink" href="#pagination-complete" title="Permanent link">&para;</a></h3>
+<ul>
+<li><strong>Positionnement et alignement</strong> : il est recommandé de centrer horizontalement la pagination dans la zone de contenu.</li>
+</ul>
+<h3 id="bouton-numerote-ou-alphabetique">Bouton numéroté ou alphabétique<a class="headerlink" href="#bouton-numerote-ou-alphabetique" title="Permanent link">&para;</a></h3>
+<ul>
+<li><strong>Dimensions</strong> : la largeur des boutons numérotés pourrait être plus large que 40 px si son numéro comporte plusieurs caractères (exemple : 1000).</li>
+</ul>
+<h3 id="champ-texte-de-page-en-cours">Champ texte de page en cours<a class="headerlink" href="#champ-texte-de-page-en-cours" title="Permanent link">&para;</a></h3>
+<ul>
+<li><strong>Dimensions</strong> : le champ texte est juste assez large pour contenir le nombre de caractères nécessaire pour écrire le numéro de la dernière page (s'il y a 999 pages, le champ a la largeur pour 3 caractères).</li>
+</ul>
+<h2 id="comportements">Comportements<a class="headerlink" href="#comportements" title="Permanent link">&para;</a></h2>
+<h3 id="fonctionnel">Fonctionnel<a class="headerlink" href="#fonctionnel" title="Permanent link">&para;</a></h3>
+<p><strong>Chevron(s)</strong> : un clic sur le chevron de droite fait avancer d'une page, un clic sur le chevron de gauche fait reculer d'une page. Le chevron de gauche n'est pas présent lorsque l'utilisateur est sur la première page. Celui de droite n'est pas présent lorsqu'il est sur la dernière page.</p>
+<p><strong>Bouton numéroté ou alphabétique</strong> : charge directement la plage de résultats associée.</p>
+<p><strong>Page en cours</strong> : ne déclenche aucune action si cliquée (déjà active).</p>
+<p><strong>Troncature</strong> : les troncatures (points de suspension) ne sont pas cliquables.</p>
+<p><strong>Mention « Aller à »</strong> : en mobile, la mention « Aller à » peut se placer au-dessus par manque d'espace.</p>
+<p><strong>Champ texte de page en cours</strong> : le champ texte permet de saisir directement le numéro de la page.</p>
+<h2 id="interaction">Interaction<a class="headerlink" href="#interaction" title="Permanent link">&para;</a></h2>
+<h3 id="souris">Souris<a class="headerlink" href="#souris" title="Permanent link">&para;</a></h3>
+<ul>
+<li>Cliquer sur un chevron pour passer à la page précédente ou suivante.</li>
+<li>Cliquer sur un bouton numéroté pour accéder directement à la page correspondante.</li>
+<li>Cliquer sur un bouton alphabétique pour charger la plage de lettres correspondante.</li>
+<li>Dans la version condensée, cliquer dans le champ texte pour saisir un numéro, puis valider (ex. bouton d'action ou déclencheur contextuel).</li>
+</ul>
+<h3 id="clavier">Clavier<a class="headerlink" href="#clavier" title="Permanent link">&para;</a></h3>
+<ul>
+<li>Tab/Shift+Tab : parcourir les éléments interactifs dans un ordre logique (chevron gauche → boutons de page → chevron droit → champ texte, le cas échéant).</li>
+<li>Entrée ou Espace : activer l'élément focalisé (chevron, bouton numéroté, bouton alphabétique).</li>
+<li>Flèche gauche/Flèche droite : déplacer le focus vers le bouton de page précédent/suivant au sein du groupe actif (numérique ou alphabétique).</li>
+<li>Home/End : déplacer le focus directement vers le premier/dernier bouton de page.</li>
+<li>Saisie numérique (version condensée) : entrer le numéro de page dans le champ ; Entrée valide et navigue si le numéro est compris entre 1 et X.</li>
+<li>Après navigation, le focus revient sur la page en cours correspondante pour préserver la continuité d'interaction.</li>
+</ul>
+<h2 id="mises-a-jour">Mises à jour<a class="headerlink" href="#mises-a-jour" title="Permanent link">&para;</a></h2>
+<ul>
+<li>16 septembre 2026 — Remplacement des icônes Linearicons par les icônes Material Symbols</li>
+<li>15 août 2025 — Simplification et standardisation de la structure de la fiche</li>
+<li>16 décembre 2022 — Mise en ligne de la fiche</li>
+</ul>
+<p>Dernière mise à jour : 19 novembre 2026</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      © Gouvernement du Québec, 2026
+    </div>
+  
+  
+    Made with
+    <a href="https://zensical.org/" target="_blank" rel="noopener">
+      Zensical
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog" role="status" aria-atomic="true">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      
+      
+        
+        
+      <script id="__config" type="application/json">{"annotate":null,"base":"../../..","features":["search.highlight"],"redirect":null,"search":"../../../assets/javascripts/workers/search.719e0d91.min.js","tags":null,"translations":{"clipboard.copied":"Copié dans le presse-papier","clipboard.copy":"Copier dans le presse-papier","clipboard.error":"Could not copy to clipboard","search.result.more.one":"1 de plus sur cette page","search.result.more.other":"# de plus sur cette page","search.result.none":"Aucun document trouvé","search.result.one":"1 document trouvé","search.result.other":"# documents trouvés","search.result.placeholder":"Taper pour démarrer la recherche","search.result.term.missing":"Non trouvé","select.version":"Sélectionner la version"},"version":null}</script>
+    
+    
+      <script src="../../../assets/javascripts/bundle.3cb411a8.min.js"></script>
+      
+        <script src="../../../javascripts/header.js"></script>
+      
+        <script src="../../../javascripts/footer.js"></script>
+      
+        <script src="../../../javascripts/sidebar.js"></script>
+      
+        <script src="../../../javascripts/language.js"></script>
+      
+    
+  </body>
+</html>

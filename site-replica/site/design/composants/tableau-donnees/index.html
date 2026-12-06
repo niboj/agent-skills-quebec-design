@@ -1,0 +1,816 @@
+
+<!doctype html>
+<html lang="fr" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Réplique du site design.quebec.ca&#x2f;design — bases, composants et modèles.">
+      
+      
+      
+        <link rel="canonical" href="https://design-replica.example.com/design/composants/tableau-donnees/">
+      
+      
+      
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../../assets/images/favicon.png">
+      <meta name="generator" content="zensical-0.1.1">
+    
+    
+      
+        <title>Tableau de données - Système de design gouvernemental</title>
+      
+    
+    
+      
+        
+      
+      <link rel="stylesheet" href="../../../assets/stylesheets/modern/main.ebb7f775.min.css">
+      
+        
+          
+        
+        <link rel="stylesheet" href="../../../assets/stylesheets/modern/palette.b60ce83d.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Open+Sans:300,300i,400,400i,500,500i,700,700i%7CRoboto+Mono:400,400i,700,700i&amp;display=fallback">
+        <style>:root{--md-text-font:"Open Sans";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../../../stylesheets/design-system.css">
+    
+    <script>__md_scope=new URL("../../..",location),__md_scope.pathname.endsWith("/")||(__md_scope=new URL(__md_scope.pathname+"/",location)),__md_hash=e=>[...e].reduce(((e,t)=>(e<<5)-e+t.charCodeAt(0)),0),__md_get=(e,t=localStorage,_=__md_scope)=>JSON.parse(t.getItem(_.pathname+"."+e)),__md_set=(e,t,_=localStorage,a=__md_scope)=>{try{_.setItem(a.pathname+"."+e,JSON.stringify(t))}catch(e){}},document.documentElement.setAttribute("data-platform",navigator.platform)</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer" aria-hidden="true"></label>
+    <div data-md-component="skip">
+      <a href="#__skip" class="md-skip">
+        Aller au contenu
+      </a>
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="En-tête">
+    <a href="../../.." title="Système de design gouvernemental" class="md-header__button md-logo" aria-label="Système de design gouvernemental" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-book-open" viewBox="0 0 24 24"><path d="M12 5v16M20.001 19A2 2 0 0 0 22 17V5a2 2 0 0 0-1.999-2L16 3.002A5 5 0 0 0 12 5a5 5 0 0 0-4-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 1.999 2H8a5 5 0 0 1 4 2 5 5 0 0 1 4-2z"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-menu" viewBox="0 0 24 24"><path d="M4 5h16M4 12h16M4 19h16"/></svg>
+      <span class="md-visually-hidden">Navigation</span>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Système de design gouvernemental
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Tableau de données
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Mode clair"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Mode clair" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Mode sombre"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Mode sombre" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-moon" viewBox="0 0 24 24"><path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-search" viewBox="0 0 24 24"><path d="m21 21-4.34-4.34"/><circle cx="11" cy="11" r="8"/></svg>
+          <span class="md-visually-hidden">Recherche</span>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog" aria-label="Recherche">
+  <button type="button" class="md-search__button">
+    Recherche
+  </button>
+</div>
+      
+    
+    <div class="md-header__source">
+      
+    </div>
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../../.." title="Système de design gouvernemental" class="md-nav__button md-logo" aria-label="Système de design gouvernemental" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-book-open" viewBox="0 0 24 24"><path d="M12 5v16M20.001 19A2 2 0 0 0 22 17V5a2 2 0 0 0-1.999-2L16 3.002A5 5 0 0 0 12 5a5 5 0 0 0-4-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 1.999 2H8a5 5 0 0 1 4 2 5 5 0 0 1 4-2z"/></svg>
+
+    </a>
+    Système de design gouvernemental
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Design
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  
+                    
+                    
+                    
+                      
+                    
+                    
+                      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+                      <div class="md-sidebar-button__wrapper">
+                        <label class="md-sidebar-button" for="__toc"></label>
+                      </div>
+                    
+                  
+                  <div class="md-sidebar__inner">
+                    
+
+
+<nav class="md-nav md-nav--secondary" aria-label="Table des matières">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table des matières
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#variantes-disponibles" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Variantes disponibles
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#quand-lutiliser" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Quand l’utiliser
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#quand-ne-pas-lutiliser" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Quand ne pas l’utiliser
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#anatomie" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Anatomie
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#contenus" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Contenus
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Contenus">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#tableau-de-donnees-complet" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Tableau de données (complet)
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#titre-du-tableau" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Titre du tableau
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#libelle" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Libellé
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#cellule-colonne-et-rangee" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Cellule, colonne et rangée
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#contenu-de-la-cellule" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Contenu de la cellule
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#composition" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Composition
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Composition">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#titre-du-tableau_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Titre du tableau
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#tableau" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Tableau
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#libelle_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Libellé
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#contenu-de-la-cellule_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Contenu de la cellule
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#colonne" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Colonne
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#styles" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Styles
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Styles">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#en-tetes-bleus-moyens-ou-gris-pales-standard" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        En-têtes bleus moyens ou gris pâles (standard)
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#en-tetes-blancs-simplifie" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        En-têtes blancs (simplifié)
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#rangees-en-couleurs-alternees-standard" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Rangées en couleurs alternées (standard)
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#comportements" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Comportements
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Comportements">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#adaptation-mobile" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Adaptation mobile
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#changements-visuels-pour-mobile" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Changements visuels pour mobile
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#interaction" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Interaction
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Interaction">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#souris" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Souris
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#clavier" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Clavier
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#mises-a-jour" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Mises à jour
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                <a id="__skip" tabindex="-1"></a>
+                
+                  
+
+
+<h1 id="tableau-de-donnees">Tableau de données<a class="headerlink" href="#tableau-de-donnees" title="Permanent link">&para;</a></h1>
+<p>Le tableau de données est utilisé pour afficher des données majoritairement/principalement numériques organisées en lignes et en colonnes.</p>
+<h2 id="variantes-disponibles">Variantes disponibles<a class="headerlink" href="#variantes-disponibles" title="Permanent link">&para;</a></h2>
+<p>Les variantes permettent de s’adapter à la complexité visuelle de la page :</p>
+<ul>
+<li><strong>Tableau standard</strong> : avec un en-tête coloré bleu ou gris.</li>
+<li><strong>Tableau simplifié</strong> : sans en-tête coloré. Il est visuellement plus léger.</li>
+</ul>
+<h2 id="quand-lutiliser">Quand l’utiliser<a class="headerlink" href="#quand-lutiliser" title="Permanent link">&para;</a></h2>
+<p>Les tableaux servent à présenter des ensembles de données structurées, qu’ils soient petits, volumineux ou complexes, facilitant ainsi la comparaison et la visualisation claire des informations. Ils sont principalement utilisés pour la présentation de données chiffrées, comme des statistiques, en vue d’une analyse quantitative.</p>
+<p>Le tableau standard est généralement le choix par défaut, car sa présence visuelle attire naturellement l’attention de l’utilisateur.</p>
+<p>Le tableau simplifié est préférable lorsque plusieurs tableaux sont présents sur une même page ou lorsque d’autres éléments doivent être mis en avant plutôt que le tableau lui-même.</p>
+<h2 id="quand-ne-pas-lutiliser">Quand ne pas l’utiliser<a class="headerlink" href="#quand-ne-pas-lutiliser" title="Permanent link">&para;</a></h2>
+<p>Ne pas utiliser un tableau de données pour les cas suivants :</p>
+<ul>
+<li><strong>Des listes de définitions ou des listes hiérarchiques</strong> : les listes à puces sont plus appropriées.</li>
+<li><strong>De la mise en page</strong> : le tableau est destiné à afficher des données sous forme tabulaire, et non à contrôler la mise en page d’une page web ou d’un document.</li>
+<li><strong>Du contenu trop long</strong> : si le contenu dépasse la capacité d’un tableau, cela peut compliquer la lecture. Divisez-le en sections ou utilisez d’autres moyens de présentation plus adaptés.</li>
+</ul>
+<h2 id="anatomie">Anatomie<a class="headerlink" href="#anatomie" title="Permanent link">&para;</a></h2>
+<ul>
+<li>Titre du tableau</li>
+<li>Tableau</li>
+<li>En-tête</li>
+<li>Libellé</li>
+<li>Cellule</li>
+<li>Contenu de la cellule</li>
+<li>Colonne</li>
+<li>Rangée</li>
+</ul>
+<h2 id="contenus">Contenus<a class="headerlink" href="#contenus" title="Permanent link">&para;</a></h2>
+<h3 id="tableau-de-donnees-complet">Tableau de données (complet)<a class="headerlink" href="#tableau-de-donnees-complet" title="Permanent link">&para;</a></h3>
+<p>Un tableau, malgré sa capacité à contenir de nombreuses données, doit rester simple pour une meilleure compréhension.</p>
+<h3 id="titre-du-tableau">Titre du tableau<a class="headerlink" href="#titre-du-tableau" title="Permanent link">&para;</a></h3>
+<ul>
+<li>Utiliser un titre clair et directif pour orienter la lecture du tableau.</li>
+</ul>
+<h3 id="libelle">Libellé<a class="headerlink" href="#libelle" title="Permanent link">&para;</a></h3>
+<ul>
+<li>Chaque tableau de données doit inclure une rangée d’en-têtes avec des libellés pour identifier les titres des colonnes.</li>
+<li>Les libellés d’en-tête doivent être concis et commencer par une majuscule.</li>
+<li>Si le tableau nécessite des en-têtes pour chaque rangée, ils doivent être situés dans la première colonne.</li>
+</ul>
+<h3 id="cellule-colonne-et-rangee">Cellule, colonne et rangée<a class="headerlink" href="#cellule-colonne-et-rangee" title="Permanent link">&para;</a></h3>
+<ul>
+<li>Éviter la fusion des cellules.</li>
+<li>Limiter le nombre de colonnes et de rangées pour une présentation efficace, conformément aux directives d’accessibilité pour les tableaux HTML.</li>
+</ul>
+<h3 id="contenu-de-la-cellule">Contenu de la cellule<a class="headerlink" href="#contenu-de-la-cellule" title="Permanent link">&para;</a></h3>
+<ul>
+<li>Privilégier des informations concises dans les cellules pour une lecture rapide et efficace.</li>
+</ul>
+<h2 id="composition">Composition<a class="headerlink" href="#composition" title="Permanent link">&para;</a></h2>
+<h3 id="titre-du-tableau_1">Titre du tableau<a class="headerlink" href="#titre-du-tableau_1" title="Permanent link">&para;</a></h3>
+<ul>
+<li><strong>Positionnement et alignement</strong> : aligné à gauche.</li>
+<li><strong>Dimensions</strong> : style spécifique, indépendant de la hiérarchie des autres titres du contenu. Il occupe toute la largeur du tableau.</li>
+<li><strong>Espacements</strong> : 72 px au-dessus du titre et 24 px en dessous.</li>
+</ul>
+<h3 id="tableau">Tableau<a class="headerlink" href="#tableau" title="Permanent link">&para;</a></h3>
+<ul>
+<li><strong>Positionnement et alignement</strong> : s’aligne à gauche avec le contenu de la page.</li>
+<li><strong>Dimensions</strong> : limiter la largeur des tableaux pour une meilleure intégration. Un tableau occupant toute la largeur de la page peut sembler disproportionné.</li>
+<li><strong>Espacements</strong> : 72 px en dessous du tableau.</li>
+</ul>
+<h3 id="libelle_1">Libellé<a class="headerlink" href="#libelle_1" title="Permanent link">&para;</a></h3>
+<ul>
+<li><strong>Positionnement et alignement</strong> : les libellés d’en-tête sont alignés verticalement par le haut et horizontalement avec le contenu des cellules de la colonne correspondante.</li>
+</ul>
+<h3 id="contenu-de-la-cellule_1">Contenu de la cellule<a class="headerlink" href="#contenu-de-la-cellule_1" title="Permanent link">&para;</a></h3>
+<ul>
+<li><strong>Positionnement et alignement</strong> : alignés verticalement par le haut. Horizontalement, l’alignement varie selon le type de données :</li>
+<li>Le texte est aligné à gauche.</li>
+<li>Les nombres sont alignés à droite, avec la décimale.</li>
+</ul>
+<h3 id="colonne">Colonne<a class="headerlink" href="#colonne" title="Permanent link">&para;</a></h3>
+<ul>
+<li><strong>Dimensions</strong> : les colonnes doivent avoir une largeur suffisante pour afficher le contenu le plus long de manière lisible.</li>
+</ul>
+<h2 id="styles">Styles<a class="headerlink" href="#styles" title="Permanent link">&para;</a></h2>
+<h3 id="en-tetes-bleus-moyens-ou-gris-pales-standard">En-têtes bleus moyens ou gris pâles (standard)<a class="headerlink" href="#en-tetes-bleus-moyens-ou-gris-pales-standard" title="Permanent link">&para;</a></h3>
+<p>L’en-tête du tableau standard peut avoir un fond de couleur unie, au choix entre <strong>#19406C</strong> ou <strong>#F1F1F2</strong>. Le choix dépend de l’esthétisme désiré : la première couleur crée un contraste fort, tandis que la seconde offre une apparence plus sobre.</p>
+<h3 id="en-tetes-blancs-simplifie">En-têtes blancs (simplifié)<a class="headerlink" href="#en-tetes-blancs-simplifie" title="Permanent link">&para;</a></h3>
+<p>L’en-tête du tableau simplifié a une couleur blanche. Le filet sous l’en-tête a la couleur <strong>#223654</strong>.</p>
+<h3 id="rangees-en-couleurs-alternees-standard">Rangées en couleurs alternées (standard)<a class="headerlink" href="#rangees-en-couleurs-alternees-standard" title="Permanent link">&para;</a></h3>
+<p>Pour améliorer la lisibilité des tableaux standards très longs, l’utilisation de couleurs alternées (<strong>#FFFFFF</strong> et <strong>#F6F6F7</strong>) sur les rangées est recommandée. La première rangée sous l’en-tête reste en blanc ; ensuite, les couleurs sont alternées pour les rangées suivantes.</p>
+<h2 id="comportements">Comportements<a class="headerlink" href="#comportements" title="Permanent link">&para;</a></h2>
+<h3 id="adaptation-mobile">Adaptation mobile<a class="headerlink" href="#adaptation-mobile" title="Permanent link">&para;</a></h3>
+<ul>
+<li>Pour les tableaux avec peu de colonnes, le défilement horizontal est souvent plus adapté. Faire glisser le doigt vers la droite ou la gauche sur l’écran pour visualiser l’intégralité des données.</li>
+<li>Pour éviter les allers-retours, il est possible de fixer la première colonne pour maintenir les données essentielles visibles pendant le défilement horizontal. Cette pratique doit être utilisée avec précaution pour ne pas occuper plus de la moitié de la largeur de l’écran.</li>
+</ul>
+<h3 id="changements-visuels-pour-mobile">Changements visuels pour mobile<a class="headerlink" href="#changements-visuels-pour-mobile" title="Permanent link">&para;</a></h3>
+<ul>
+<li>Le texte est réduit en taille 14 px.</li>
+<li>Lorsque la première colonne est fixe au défilement, des ombrages de niveau 3 sur les côtés, ainsi qu’une absence de marge à droite, indiquent à l’utilisateur la possibilité de faire défiler le tableau horizontalement.</li>
+</ul>
+<h2 id="interaction">Interaction<a class="headerlink" href="#interaction" title="Permanent link">&para;</a></h2>
+<h3 id="souris">Souris<a class="headerlink" href="#souris" title="Permanent link">&para;</a></h3>
+<p>Aucune interaction par la souris n’est requise.</p>
+<h3 id="clavier">Clavier<a class="headerlink" href="#clavier" title="Permanent link">&para;</a></h3>
+<ul>
+<li>Utiliser les touches de navigation (flèches haut, bas, gauche, droite) pour parcourir les données.</li>
+<li>Utiliser la touche <strong>Tab</strong> pour passer d’une cellule ou d’un élément à l’autre, si applicable.</li>
+</ul>
+<h2 id="mises-a-jour">Mises à jour<a class="headerlink" href="#mises-a-jour" title="Permanent link">&para;</a></h2>
+<p><strong>Suivi des changements passés</strong></p>
+<table>
+<thead>
+<tr>
+<th>Date</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>19 août 2025</td>
+<td>Mise en ligne de la fiche</td>
+</tr>
+</tbody>
+</table>
+<p>Dernière mise à jour : 19 novembre 2026</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      © Gouvernement du Québec, 2026
+    </div>
+  
+  
+    Made with
+    <a href="https://zensical.org/" target="_blank" rel="noopener">
+      Zensical
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog" role="status" aria-atomic="true">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      
+      
+        
+        
+      <script id="__config" type="application/json">{"annotate":null,"base":"../../..","features":["search.highlight"],"redirect":null,"search":"../../../assets/javascripts/workers/search.719e0d91.min.js","tags":null,"translations":{"clipboard.copied":"Copié dans le presse-papier","clipboard.copy":"Copier dans le presse-papier","clipboard.error":"Could not copy to clipboard","search.result.more.one":"1 de plus sur cette page","search.result.more.other":"# de plus sur cette page","search.result.none":"Aucun document trouvé","search.result.one":"1 document trouvé","search.result.other":"# documents trouvés","search.result.placeholder":"Taper pour démarrer la recherche","search.result.term.missing":"Non trouvé","select.version":"Sélectionner la version"},"version":null}</script>
+    
+    
+      <script src="../../../assets/javascripts/bundle.3cb411a8.min.js"></script>
+      
+        <script src="../../../javascripts/header.js"></script>
+      
+        <script src="../../../javascripts/footer.js"></script>
+      
+        <script src="../../../javascripts/sidebar.js"></script>
+      
+        <script src="../../../javascripts/language.js"></script>
+      
+    
+  </body>
+</html>

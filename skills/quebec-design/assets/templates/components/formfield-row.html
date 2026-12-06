@@ -1,0 +1,17 @@
+<!--
+  Modèle — « FormfieldRow » (classe qc-formfield-row) de la trousse de développement (SDG).
+  Source : https://github.com/Quebecca/qc_trousse_sdg/blob/main/src/sdg/components/FormfieldRow/_formfieldRow.html
+  Champs sur une seule ligne : regrouper dans un div.qc-formfield-row (les messages
+  d'erreur n'entraînent pas de décalage).
+-->
+<form>
+  <div class="qc-formfield-row">
+    <qc-textfield label="Téléphone" size="sm" required>
+      <input type="text" name="telephone" placeholder="(123) 456-7890" />
+    </qc-textfield>
+    <qc-textfield label="Poste" size="xs" required>
+      <input type="text" name="poste" />
+    </qc-textfield>
+  </div>
+  <button type="submit" class="qc-button qc-primary qc-compact">Envoyer</button>
+</form>

@@ -1,0 +1,1059 @@
+
+<!doctype html>
+<html lang="fr" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Site de démonstration — bases, composants, modèles et composants de l&#x27;interface selon le Système de design gouvernemental du Québec.">
+      
+      
+      
+        <link rel="canonical" href="https://demo-site.example.com/design/modeles/visualisation-donnees/realisation/">
+      
+      
+      
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../../../assets/images/favicon.png">
+      <meta name="generator" content="zensical-0.1.1">
+    
+    
+      
+        <title>Réalisation de la visualisation de données - Système de design gouvernemental</title>
+      
+    
+    
+      
+        
+      
+      <link rel="stylesheet" href="../../../../assets/stylesheets/modern/main.ebb7f775.min.css">
+      
+        
+          
+        
+        <link rel="stylesheet" href="../../../../assets/stylesheets/modern/palette.b60ce83d.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Open+Sans:300,300i,400,400i,500,500i,700,700i%7CRoboto+Mono:400,400i,700,700i&amp;display=fallback">
+        <style>:root{--md-text-font:"Open Sans";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../../../../stylesheets/design-system.css">
+    
+    <script>__md_scope=new URL("../../../..",location),__md_scope.pathname.endsWith("/")||(__md_scope=new URL(__md_scope.pathname+"/",location)),__md_hash=e=>[...e].reduce(((e,t)=>(e<<5)-e+t.charCodeAt(0)),0),__md_get=(e,t=localStorage,_=__md_scope)=>JSON.parse(t.getItem(_.pathname+"."+e)),__md_set=(e,t,_=localStorage,a=__md_scope)=>{try{_.setItem(a.pathname+"."+e,JSON.stringify(t))}catch(e){}},document.documentElement.setAttribute("data-platform",navigator.platform)</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer" aria-hidden="true"></label>
+    <div data-md-component="skip">
+      <a href="#__skip" class="md-skip">
+        Aller au contenu
+      </a>
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="En-tête">
+    <a href="../../../.." title="Système de design gouvernemental" class="md-header__button md-logo" aria-label="Système de design gouvernemental" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-book-open" viewBox="0 0 24 24"><path d="M12 5v16M20.001 19A2 2 0 0 0 22 17V5a2 2 0 0 0-1.999-2L16 3.002A5 5 0 0 0 12 5a5 5 0 0 0-4-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 1.999 2H8a5 5 0 0 1 4 2 5 5 0 0 1 4-2z"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-menu" viewBox="0 0 24 24"><path d="M4 5h16M4 12h16M4 19h16"/></svg>
+      <span class="md-visually-hidden">Navigation</span>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Système de design gouvernemental
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Réalisation de la visualisation de données
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Mode clair"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Mode clair" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Mode sombre"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Mode sombre" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-moon" viewBox="0 0 24 24"><path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-search" viewBox="0 0 24 24"><path d="m21 21-4.34-4.34"/><circle cx="11" cy="11" r="8"/></svg>
+          <span class="md-visually-hidden">Recherche</span>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog" aria-label="Recherche">
+  <button type="button" class="md-search__button">
+    Recherche
+  </button>
+</div>
+      
+    
+    <div class="md-header__source">
+      
+    </div>
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../../../.." title="Système de design gouvernemental" class="md-nav__button md-logo" aria-label="Système de design gouvernemental" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-book-open" viewBox="0 0 24 24"><path d="M12 5v16M20.001 19A2 2 0 0 0 22 17V5a2 2 0 0 0-1.999-2L16 3.002A5 5 0 0 0 12 5a5 5 0 0 0-4-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 1.999 2H8a5 5 0 0 1 4 2 5 5 0 0 1 4-2z"/></svg>
+
+    </a>
+    Système de design gouvernemental
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Accueil
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../a-propos/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  À propos
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../contenu/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Contenu
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Design
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../ressources/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Ressources
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../demo/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Démonstration
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../nous-joindre/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Nous joindre
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  
+                    
+                    
+                    
+                      
+                    
+                    
+                      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+                      <div class="md-sidebar-button__wrapper">
+                        <label class="md-sidebar-button" for="__toc"></label>
+                      </div>
+                    
+                  
+                  <div class="md-sidebar__inner">
+                    
+
+
+<nav class="md-nav md-nav--secondary" aria-label="Table des matières">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table des matières
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#anatomie" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Anatomie
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#mise-en-forme" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Mise en forme
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Mise en forme">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#privilegier-le-texte-horizontal" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Privilégier le texte horizontal
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#diviser-en-plusieurs-petits-graphiques" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Diviser en plusieurs petits graphiques
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#a-faire" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        À faire
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#contenu" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Contenu
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Contenu">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#donner-un-titre-directif" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Donner un titre directif
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#differencier-les-projections-des-donnees-reelles" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Différencier les projections des données réelles
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#mettre-laccent-sur-les-donnees-importantes" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Mettre l’accent sur les données importantes
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#utiliser-un-ordre-qui-amene-du-sens" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Utiliser un ordre qui amène du sens
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#rendre-visibles-les-donnees-manquantes" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Rendre visibles les données manquantes
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#utiliser-une-periode-pertinente" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Utiliser une période pertinente
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#axes-et-grilles-de-fond" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Axes et grilles de fond
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Axes et grilles de fond">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#inclure-les-unites-au-dessus-de-laxe" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Inclure les unités au-dessus de l’axe
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#ne-pas-faire-des-axes-brises" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Ne pas faire des axes brisés
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#le-temps-va-de-gauche-a-droite" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Le temps va de gauche à droite
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#utiliser-des-intervalles-logiques" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Utiliser des intervalles logiques
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#utiliser-des-axes-similaires" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Utiliser des axes similaires
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#eviter-les-redondances" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Éviter les redondances
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#attenuer-les-grilles-de-fond" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Atténuer les grilles de fond
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#legendes-et-libelles" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Légendes et libellés
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Légendes et libellés">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#integrer-le-texte-dans-le-graphique" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Intégrer le texte dans le graphique
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#eviter-les-acronymes" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Éviter les acronymes
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#formater-des-libelles-de-facon-coherente" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Formater des libellés de façon cohérente
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#inclure-les-sources-et-les-notes" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Inclure les sources et les notes
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#informations-techniques" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Informations techniques
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Informations techniques">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#format-bureau" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Format bureau
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#format-mobile" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Format mobile
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#abscisse-axe-horizontal" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Abscisse (axe horizontal)
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#ordonnee-axe-vertical" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Ordonnée (axe vertical)
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#legende" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Légende
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#mises-a-jour" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Mises à jour
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                <a id="__skip" tabindex="-1"></a>
+                
+                  
+
+
+<h1 id="realisation-de-la-visualisation-de-donnees">Réalisation de la visualisation de données<a class="headerlink" href="#realisation-de-la-visualisation-de-donnees" title="Permanent link">&para;</a></h1>
+<p>Une fois que le message, la fonction et le public cible sont cernés au moment de la conceptualisation, il est maintenant le temps de réaliser le graphique.</p>
+<p>Avant d’aborder les différentes recommandations qui entourent la création d’un graphique, il faut d’abord comprendre les différents éléments qui le composent.</p>
+<h2 id="anatomie">Anatomie<a class="headerlink" href="#anatomie" title="Permanent link">&para;</a></h2>
+<ul>
+<li>Titre du graphique</li>
+<li>Notes, références et sources (facultatif)</li>
+<li>Encadré</li>
+<li>Ordonnée (axe vertical)</li>
+<li>Abscisse (axe horizontal)</li>
+<li>Grille de fond</li>
+<li>Séries de données</li>
+<li>Légende</li>
+</ul>
+<p>Les éléments D à H varient d’un type de graphique à un autre. Ils ne sont pas toujours présents et ne prennent pas toujours la même forme.</p>
+<h2 id="mise-en-forme">Mise en forme<a class="headerlink" href="#mise-en-forme" title="Permanent link">&para;</a></h2>
+<h3 id="privilegier-le-texte-horizontal">Privilégier le texte horizontal<a class="headerlink" href="#privilegier-le-texte-horizontal" title="Permanent link">&para;</a></h3>
+<p>Puisque le texte vertical est difficile à lire, on place les libellés des axes à l’horizontale.</p>
+<h3 id="diviser-en-plusieurs-petits-graphiques">Diviser en plusieurs petits graphiques<a class="headerlink" href="#diviser-en-plusieurs-petits-graphiques" title="Permanent link">&para;</a></h3>
+<p>Un graphique qui comporte plus de 4 catégories crée de la confusion. Cependant, il existe bien des cas où le nombre d’éléments à comparer dépasse la limite conseillée. Il est possible de répéter le même graphique, à taille réduite, en n’incluant qu’une catégorie par graphique. De cette façon, la tendance au sein de chaque catégorie est clairement lisible. L’important est d’utiliser la même échelle pour tous les graphiques.</p>
+<h3 id="a-faire">À faire<a class="headerlink" href="#a-faire" title="Permanent link">&para;</a></h3>
+<ul>
+<li><strong>Éviter les graphiques 3D</strong> : la troisième dimension déforme les graphiques en gonflant la valeur visuelle d’une donnée par rapport à sa valeur numérique.</li>
+<li><strong>Éviter la double ordonnée</strong> : quand un graphique présente deux variables avec des unités différentes, il est tentant de vouloir utiliser deux axes Y. Cette méthode amène une interprétation trompeuse des données en raison de l'effet visuel créé par la double échelle des Y.</li>
+</ul>
+<h2 id="contenu">Contenu<a class="headerlink" href="#contenu" title="Permanent link">&para;</a></h2>
+<h3 id="donner-un-titre-directif">Donner un titre directif<a class="headerlink" href="#donner-un-titre-directif" title="Permanent link">&para;</a></h3>
+<p>On choisit un titre qui guide la lecture du graphique pour le public, de manière à ce qu’il n’ait plus qu’à « confirmer » sa compréhension de l’analyse en lisant votre visuel.</p>
+<h3 id="differencier-les-projections-des-donnees-reelles">Différencier les projections des données réelles<a class="headerlink" href="#differencier-les-projections-des-donnees-reelles" title="Permanent link">&para;</a></h3>
+<p>Les projections sont des données hypothétiques. L’utilisation d’un pointillé pour illustrer les projections évite de les confondre avec les données réelles qui, elles, sont basées sur des observations concrètes.</p>
+<h3 id="mettre-laccent-sur-les-donnees-importantes">Mettre l’accent sur les données importantes<a class="headerlink" href="#mettre-laccent-sur-les-donnees-importantes" title="Permanent link">&para;</a></h3>
+<p>Dans un graphique, il peut exister plusieurs niveaux de hiérarchie. Certaines données servent à apporter du contexte, alors que d’autres sont au cœur même du message. Pour différencier visuellement les niveaux de hiérarchie, on doit faire ressortir les données les plus importantes.</p>
+<p>Voici quelques stratégies pour y arriver :</p>
+<ul>
+<li>réduire le poids visuel des données de contexte en les grisant ou en diminuant leur visibilité</li>
+<li>augmenter le poids visuel des données importantes en utilisant une zone de couleurs ou en épaississant le trait</li>
+<li>ajouter, si nécessaire, des annotations qui guident l’œil</li>
+</ul>
+<h3 id="utiliser-un-ordre-qui-amene-du-sens">Utiliser un ordre qui amène du sens<a class="headerlink" href="#utiliser-un-ordre-qui-amene-du-sens" title="Permanent link">&para;</a></h3>
+<p>Pour augmenter la compréhension du message du graphique, il faut choisir le bon ordre des données, soit ordinal ou nominal.</p>
+<p>Les données ordinales sont des données qui possèdent un ordre inhérent. Par exemple, des groupes d’âges, des dates ou une échelle d’évaluation de « très mauvais » à « très bon ». Pour ce type de données, il est recommandé de suivre l’ordre inhérent de manière à ne pas compliquer la lecture pour le public.</p>
+<p>Les données nominales ne possèdent pas d’ordre inhérent. Par exemple, les destinations touristiques au Québec ou des types de sports d’hiver pratiqués par la population. Pour ce type de données, il est recommandé d’utiliser un ordre qui facilite la lecture du graphique, c’est-à-dire la comparaison des données entre elles. Par exemple, l’ordre de performance du pire au meilleur score.</p>
+<h3 id="rendre-visibles-les-donnees-manquantes">Rendre visibles les données manquantes<a class="headerlink" href="#rendre-visibles-les-donnees-manquantes" title="Permanent link">&para;</a></h3>
+<p>Les données manquantes révèlent souvent quelque chose d'important : problèmes de collecte de données, changement de méthodologie, etc. Les montrer évite de tromper le public, même par inadvertance.</p>
+<p>Il existe quelques manières de présenter l’information manquante :</p>
+<ul>
+<li><strong>Montrer les écarts</strong> : rendre l’information manquante explicite, soit par le biais de vide dans la page, soit avec un texte.</li>
+<li><strong>Ajouter une catégorie</strong> : ajouter, par exemple, une catégorie « non-répondants ». Cette nouvelle catégorie doit être atténuée visuellement comparé aux autres.</li>
+<li><strong>Interpoler</strong> : combler les lacunes par une moyenne pondérée, un modèle de régression ou un lisseur pour les séries chronologiques.</li>
+<li><strong>Se concentrer sur ce qui est disponible</strong> : changer l’orientation du visuel et se concentrer uniquement sur les sous-sections pour lesquelles des données sont disponibles.</li>
+<li><strong>Continuer de chercher des données</strong> : si les données ont déjà été collectées, les agréger et/ou les consolider.</li>
+</ul>
+<h3 id="utiliser-une-periode-pertinente">Utiliser une période pertinente<a class="headerlink" href="#utiliser-une-periode-pertinente" title="Permanent link">&para;</a></h3>
+<p>Il faut choisir la période adéquate selon les données et les analyses effectuées. Par exemple, un graphique qui parle des changements climatiques peut présenter ses données sur plusieurs milliers d’années. À l’inverse, un graphique qui parle d’un accident routier peut se concentrer sur quelques minutes.</p>
+<h2 id="axes-et-grilles-de-fond">Axes et grilles de fond<a class="headerlink" href="#axes-et-grilles-de-fond" title="Permanent link">&para;</a></h2>
+<h3 id="inclure-les-unites-au-dessus-de-laxe">Inclure les unités au-dessus de l’axe<a class="headerlink" href="#inclure-les-unites-au-dessus-de-laxe" title="Permanent link">&para;</a></h3>
+<p>Pour les axes verticaux, on place le titre précisant les unités au-dessus de l’axe. Cela évite de devoir répéter l’unité sur chaque libellé en plus de ne pas avoir à l'inclure dans le titre. Cependant, pour les pourcentages et les heures, on peut les inclure directement dans les libellés.</p>
+<h3 id="ne-pas-faire-des-axes-brises">Ne pas faire des axes brisés<a class="headerlink" href="#ne-pas-faire-des-axes-brises" title="Permanent link">&para;</a></h3>
+<p>Les axes verticaux « brisés » sont des axes qui ne sont pas représentés dans leur entièreté, ignorant une section plus ou moins grande, de manière à inclure une donnée « aberrante », qui sinon aurait pour conséquence d’aplatir le reste de la distribution. Cette pratique est déconseillée, car elle donne une représentation erronée des données.</p>
+<h3 id="le-temps-va-de-gauche-a-droite">Le temps va de gauche à droite<a class="headerlink" href="#le-temps-va-de-gauche-a-droite" title="Permanent link">&para;</a></h3>
+<p>La société occidentale a une conception du temps linéaire allant de gauche à droite. On suit cette convention lorsque des données temporelles sont présentées.</p>
+<h3 id="utiliser-des-intervalles-logiques">Utiliser des intervalles logiques<a class="headerlink" href="#utiliser-des-intervalles-logiques" title="Permanent link">&para;</a></h3>
+<p>Certaines données peuvent avoir été récoltées à des intervalles irréguliers. Il est important de présenter cette irrégularité de manière visuelle en respectant les écarts qui séparent ces données dans la réalité.</p>
+<h3 id="utiliser-des-axes-similaires">Utiliser des axes similaires<a class="headerlink" href="#utiliser-des-axes-similaires" title="Permanent link">&para;</a></h3>
+<p>On utilise une même échelle pour les axes de plusieurs graphiques côte à côte qui utilisent les mêmes unités. De cette façon, la comparaison visuelle se fait plus aisément.</p>
+<h3 id="eviter-les-redondances">Éviter les redondances<a class="headerlink" href="#eviter-les-redondances" title="Permanent link">&para;</a></h3>
+<p>Afin d’éviter les redondances entre les axes, les libellés ou la grille de fond, trois approches sont possibles :</p>
+<ul>
+<li><strong>Libellé sur chaque point de données</strong> : à utiliser lorsque la précision est la priorité et que le graphique ne contient pas plus d’une dizaine de points de données.</li>
+<li><strong>Inclure un axe libellé</strong> : méthode qui permet d’alléger les graphiques en soustrayant un élément visuel dans l’espace réservé aux données. Elle offre cependant moins de précisions et ne sert qu’à donner un ordre de grandeur de l’échelle utilisée.</li>
+<li><strong>Inclure une grille de fond</strong> : méthode qui est un compromis entre les libellés et l’axe apparent. Il faut ajouter un libellé à côté de chaque ligne de la grille.</li>
+</ul>
+<h3 id="attenuer-les-grilles-de-fond">Atténuer les grilles de fond<a class="headerlink" href="#attenuer-les-grilles-de-fond" title="Permanent link">&para;</a></h3>
+<p>La grille a moins d’importance que les autres éléments et ne doit pas attirer l’attention. Elle doit cependant respecter les contrastes d’accessibilité et demeurer visible.</p>
+<h2 id="legendes-et-libelles">Légendes et libellés<a class="headerlink" href="#legendes-et-libelles" title="Permanent link">&para;</a></h2>
+<h3 id="integrer-le-texte-dans-le-graphique">Intégrer le texte dans le graphique<a class="headerlink" href="#integrer-le-texte-dans-le-graphique" title="Permanent link">&para;</a></h3>
+<p>Pour qu’un graphique soit plus facile à lire et à comprendre, le texte peut y être directement intégré. Cela évite les allers-retours constants entre le graphique et le texte en périphérie comme cela peut être le cas avec la légende.</p>
+<h3 id="eviter-les-acronymes">Éviter les acronymes<a class="headerlink" href="#eviter-les-acronymes" title="Permanent link">&para;</a></h3>
+<p>Même s’ils prennent moins de place, les acronymes sont déconseillés.</p>
+<h3 id="formater-des-libelles-de-facon-coherente">Formater des libellés de façon cohérente<a class="headerlink" href="#formater-des-libelles-de-facon-coherente" title="Permanent link">&para;</a></h3>
+<p>Le formatage des libellés doit suivre la hiérarchie visuelle du graphique. Par exemple, si certains éléments doivent être mis en évidence ou atténués, leurs libellés respectifs devront suivre la même logique.</p>
+<h3 id="inclure-les-sources-et-les-notes">Inclure les sources et les notes<a class="headerlink" href="#inclure-les-sources-et-les-notes" title="Permanent link">&para;</a></h3>
+<p>Les sources et les notes doivent être affichées en dessous du graphique, dans un style atténué.</p>
+<h2 id="informations-techniques">Informations techniques<a class="headerlink" href="#informations-techniques" title="Permanent link">&para;</a></h2>
+<p>Chaque graphique est accompagné d’un titre placé au-dessus. Des informations complémentaires peuvent être ajoutées en dessous si nécessaire. Le tout est placé dans un cadre.</p>
+<h3 id="format-bureau">Format bureau<a class="headerlink" href="#format-bureau" title="Permanent link">&para;</a></h3>
+<ul>
+<li>La largeur du cadre s’adapte en fonction de celle du graphique.</li>
+<li>Un dégagement de 40 px avec le cadre est à prévoir de chaque côté du graphique.</li>
+<li>Les dégagements horizontaux à prévoir sont : 48 px au-dessus et en dessous du titre ainsi que 80 px au-dessus et 48 px en dessous des informations complémentaires.</li>
+<li>Si le graphique n’a pas d’informations complémentaires, un dégagement de 48 px entre le graphique et la bordure inférieure du cadre est nécessaire.</li>
+<li>Un espacement de 72 px précède et suit le cadre.</li>
+</ul>
+<p><strong>CSS du cadre</strong></p>
+<div class="language-css highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nt">border</span><span class="o">:</span><span class="w"> </span><span class="nt">1px</span><span class="w"> </span><span class="nt">solid</span><span class="w"> </span><span class="p">#</span><span class="nn">c5cad2</span><span class="o">;</span>
+</span></code></pre></div>
+<p><strong>CSS du titre</strong></p>
+<div class="language-css highlight"><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a><span class="nt">font-family</span><span class="o">:</span><span class="w"> </span><span class="nt">Open</span><span class="w"> </span><span class="nt">Sans</span><span class="o">;</span>
+</span><span id="__span-1-2"><a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a><span class="nt">font-weight</span><span class="o">:</span><span class="w"> </span><span class="nt">bold</span><span class="o">;</span>
+</span><span id="__span-1-3"><a id="__codelineno-1-3" name="__codelineno-1-3" href="#__codelineno-1-3"></a><span class="nt">font-size</span><span class="o">:</span><span class="w"> </span><span class="nt">18px</span><span class="o">;</span>
+</span><span id="__span-1-4"><a id="__codelineno-1-4" name="__codelineno-1-4" href="#__codelineno-1-4"></a><span class="nt">color</span><span class="o">:</span><span class="w"> </span><span class="p">#</span><span class="nn">223654</span><span class="o">;</span>
+</span></code></pre></div>
+<p><strong>CSS des informations complémentaires</strong></p>
+<div class="language-css highlight"><pre><span></span><code><span id="__span-2-1"><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a><span class="nt">font-family</span><span class="o">:</span><span class="w"> </span><span class="nt">Open</span><span class="w"> </span><span class="nt">Sans</span><span class="o">;</span>
+</span><span id="__span-2-2"><a id="__codelineno-2-2" name="__codelineno-2-2" href="#__codelineno-2-2"></a><span class="nt">font-style</span><span class="o">:</span><span class="w"> </span><span class="nt">italic</span><span class="o">;</span>
+</span><span id="__span-2-3"><a id="__codelineno-2-3" name="__codelineno-2-3" href="#__codelineno-2-3"></a><span class="nt">font-size</span><span class="o">:</span><span class="w"> </span><span class="nt">14px</span><span class="o">;</span>
+</span><span id="__span-2-4"><a id="__codelineno-2-4" name="__codelineno-2-4" href="#__codelineno-2-4"></a><span class="nt">color</span><span class="o">:</span><span class="w"> </span><span class="p">#</span><span class="nn">6b778a</span><span class="o">;</span>
+</span></code></pre></div>
+<h3 id="format-mobile">Format mobile<a class="headerlink" href="#format-mobile" title="Permanent link">&para;</a></h3>
+<ul>
+<li>Le cadre occupe toute la largeur du contenu.</li>
+<li>Un dégagement de 16 px avec le cadre est à prévoir de chaque côté du graphique.</li>
+<li>Les dégagements horizontaux à prévoir sont : 40 px au-dessus et en dessous du titre ainsi que 64 px au-dessus et 40 px en dessous des informations complémentaires.</li>
+<li>Si le graphique n’a pas d’informations complémentaires, un dégagement de 40 px entre le graphique et la bordure inférieure du cadre est nécessaire.</li>
+<li>Un dégagement de 56 px précède et suit le cadre.</li>
+</ul>
+<h3 id="abscisse-axe-horizontal">Abscisse (axe horizontal)<a class="headerlink" href="#abscisse-axe-horizontal" title="Permanent link">&para;</a></h3>
+<p>Deux types de données peuvent être représentés sur l'abscisse : des données séquentielles et des données catégorielles.</p>
+<p>Lorsque des données séquentielles sont représentées, l'axe est divisé en intervalles réguliers par des lignes verticales sous lesquelles se trouvent les libellés.</p>
+<p>Lorsque des données catégorielles sont représentées, les libellés sont alignés avec l'élément correspondant (généralement une colonne).</p>
+<p>Les libellés sont centrés avec l'élément correspondant. Toutefois, si l'espace est restreint et ne permet pas d'afficher les libellés à l'horizontale, ceux-ci peuvent être pivotés à -45°. Dans ce cas, c'est l'extrémité droite du libellé qui est centrée avec l'élément.</p>
+<p>Si des intervalles précis ne sont pas nécessaires ou que l'espace est restreint, il est possible d'abstraire les libellés en représentant seulement la plus petite donnée suivie de la plus grande, et de les relier par une flèche pointant vers la droite.</p>
+<p>Le titre de l'abscisse est placé sous les libellés. L'unité de mesure peut y être spécifiée afin d'éviter la redondance dans les libellés. Si l'abscisse représente des données catégorielles ou une échelle de temps, il n'est pas nécessaire d'ajouter un titre.</p>
+<p><strong>CSS des libellés et du titre de l'axe</strong></p>
+<div class="language-css highlight"><pre><span></span><code><span id="__span-3-1"><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a><span class="nt">font-family</span><span class="o">:</span><span class="w"> </span><span class="nt">Open</span><span class="w"> </span><span class="nt">Sans</span><span class="o">;</span>
+</span><span id="__span-3-2"><a id="__codelineno-3-2" name="__codelineno-3-2" href="#__codelineno-3-2"></a><span class="nt">font-size</span><span class="o">:</span><span class="w"> </span><span class="nt">14px</span><span class="o">;</span>
+</span><span id="__span-3-3"><a id="__codelineno-3-3" name="__codelineno-3-3" href="#__codelineno-3-3"></a><span class="nt">color</span><span class="o">:</span><span class="w"> </span><span class="p">#</span><span class="nn">6b778a</span><span class="o">;</span>
+</span></code></pre></div>
+<p><strong>CSS de l'abscisse</strong></p>
+<div class="language-css highlight"><pre><span></span><code><span id="__span-4-1"><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a><span class="nt">border</span><span class="o">:</span><span class="w"> </span><span class="nt">1px</span><span class="w"> </span><span class="nt">solid</span><span class="w"> </span><span class="p">#</span><span class="nn">223654</span><span class="o">;</span>
+</span></code></pre></div>
+<p><strong>CSS de la flèche</strong></p>
+<div class="language-css highlight"><pre><span></span><code><span id="__span-5-1"><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a><span class="nt">border</span><span class="o">:</span><span class="w"> </span><span class="nt">1px</span><span class="w"> </span><span class="nt">solid</span><span class="w"> </span><span class="p">#</span><span class="nn">6b778a</span><span class="o">;</span>
+</span></code></pre></div>
+<h3 id="ordonnee-axe-vertical">Ordonnée (axe vertical)<a class="headerlink" href="#ordonnee-axe-vertical" title="Permanent link">&para;</a></h3>
+<p>Les libellés de l'ordonnée sont placés 4 px au-dessus de chaque ligne horizontale de la grille. L'unité de mesure doit seulement être indiquée pour le premier libellé afin d'éviter de surcharger le graphique.</p>
+<p>La grille est placée derrière les données.</p>
+<p>Le titre de l'ordonnée peut être placé à la suite du premier libellé, par exemple, « 100 % d’utilisation par navigateur », ou 4 px au-dessus de celle-ci. Cependant, le premier libellé doit toujours rester le premier élément au-dessus de la première ligne. Un titre trop long qui s'affiche sur 2 lignes doit donc être placé au-dessus du libellé.</p>
+<p><strong>CSS des libellés et du titre de l'axe</strong></p>
+<div class="language-css highlight"><pre><span></span><code><span id="__span-6-1"><a id="__codelineno-6-1" name="__codelineno-6-1" href="#__codelineno-6-1"></a><span class="nt">font-family</span><span class="o">:</span><span class="w"> </span><span class="nt">Open</span><span class="w"> </span><span class="nt">Sans</span><span class="o">;</span>
+</span><span id="__span-6-2"><a id="__codelineno-6-2" name="__codelineno-6-2" href="#__codelineno-6-2"></a><span class="nt">font-size</span><span class="o">:</span><span class="w"> </span><span class="nt">14px</span><span class="o">;</span>
+</span><span id="__span-6-3"><a id="__codelineno-6-3" name="__codelineno-6-3" href="#__codelineno-6-3"></a><span class="nt">color</span><span class="o">:</span><span class="w"> </span><span class="p">#</span><span class="nn">6b778a</span><span class="o">;</span>
+</span></code></pre></div>
+<p><strong>CSS de la grille de fond</strong></p>
+<div class="language-css highlight"><pre><span></span><code><span id="__span-7-1"><a id="__codelineno-7-1" name="__codelineno-7-1" href="#__codelineno-7-1"></a><span class="nt">border</span><span class="o">:</span><span class="w"> </span><span class="nt">0</span><span class="p">.</span><span class="nc">5px</span><span class="w"> </span><span class="nt">solid</span><span class="w"> </span><span class="p">#</span><span class="nn">c5cad2</span><span class="o">;</span>
+</span></code></pre></div>
+<h3 id="legende">Légende<a class="headerlink" href="#legende" title="Permanent link">&para;</a></h3>
+<p>Dans les graphiques plus complexes, une légende s'affiche pour communiquer clairement quelles sont les données représentées. Les graphiques linéaires et les graphiques à aires empilées ou à colonnes empilées sont considérés comme étant complexes.</p>
+<p>On affiche la légende lorsqu'il y a deux éléments ou plus.</p>
+<p>La légende est placée 32 px sous le graphique en format bureau et 24 px sous le graphique en format mobile. Si l'abscisse a un titre, la légende est placée sous celui-ci.</p>
+<p>Les éléments dans la légende peuvent être placés horizontalement ou verticalement en fonction de l'espace disponible.</p>
+<p>Chaque élément de la légende contient un libellé accompagné d'un symbole ayant la même apparence que la série de données concernée (le trait ou le carré). Le symbole est aligné avec la première ligne du libellé.</p>
+<h2 id="mises-a-jour">Mises à jour<a class="headerlink" href="#mises-a-jour" title="Permanent link">&para;</a></h2>
+<p>Dernière mise à jour : 19 novembre 2026</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      © Gouvernement du Québec, 2026
+    </div>
+  
+  
+    Made with
+    <a href="https://zensical.org/" target="_blank" rel="noopener">
+      Zensical
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog" role="status" aria-atomic="true">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      
+      
+        
+        
+      <script id="__config" type="application/json">{"annotate":null,"base":"../../../..","features":["search.highlight"],"redirect":null,"search":"../../../../assets/javascripts/workers/search.719e0d91.min.js","tags":null,"translations":{"clipboard.copied":"Copié dans le presse-papier","clipboard.copy":"Copier dans le presse-papier","clipboard.error":"Could not copy to clipboard","search.result.more.one":"1 de plus sur cette page","search.result.more.other":"# de plus sur cette page","search.result.none":"Aucun document trouvé","search.result.one":"1 document trouvé","search.result.other":"# documents trouvés","search.result.placeholder":"Taper pour démarrer la recherche","search.result.term.missing":"Non trouvé","select.version":"Sélectionner la version"},"version":null}</script>
+    
+    
+      <script src="../../../../assets/javascripts/bundle.3cb411a8.min.js"></script>
+      
+        <script src="../../../../javascripts/header.js"></script>
+      
+        <script src="../../../../javascripts/footer.js"></script>
+      
+        <script src="../../../../javascripts/sidebar.js"></script>
+      
+        <script src="../../../../javascripts/language.js"></script>
+      
+    
+  </body>
+</html>

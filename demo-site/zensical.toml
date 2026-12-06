@@ -1,0 +1,39 @@
+[project]
+site_url = "https://demo-site.example.com/"
+site_name = "Système de design gouvernemental"
+site_description = "Site de démonstration — bases, composants, modèles et composants de l'interface selon le Système de design gouvernemental du Québec."
+
+nav = [
+  { "Accueil" = "index.md" },
+  { "À propos" = "a-propos.md" },
+  { "Contenu" = "contenu.md" },
+  { "Design" = "design.md" },
+  { "Ressources" = "ressources.md" },
+  { "Démonstration" = "demo.md" },
+  { "Nous joindre" = "nous-joindre.md" },
+]
+
+copyright = "© Gouvernement du Québec, 2026"
+
+extra_css = ["stylesheets/design-system.css"]
+extra_javascript = ["javascripts/header.js", "javascripts/footer.js", "javascripts/sidebar.js", "javascripts/language.js"]
+
+[project.theme]
+language = "fr"
+features = ["search.highlight"]
+
+[project.theme.font]
+text = "Open Sans"
+code = "Roboto Mono"
+
+[[project.theme.palette]]
+media = "(prefers-color-scheme: light)"
+scheme = "default"
+toggle.icon = "lucide/sun"
+toggle.name = "Mode clair"
+
+[[project.theme.palette]]
+media = "(prefers-color-scheme: dark)"
+scheme = "slate"
+toggle.icon = "lucide/moon"
+toggle.name = "Mode sombre"

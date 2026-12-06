@@ -1,0 +1,27 @@
+<!--
+  Modèle — composant « DropdownList » (qc-select) de la trousse de développement (SDG).
+  Source : https://github.com/Quebecca/qc_trousse_sdg/blob/main/src/sdg/components/DropdownList/_select.html
+-->
+<qc-select id="qc-select-single">
+  <label for="select-single">Choix unique</label>
+  <select id="select-single">
+    <option value="" selected>Faire une sélection</option>
+    <option value="1">Option 1</option>
+    <option value="2">Option 2</option>
+  </select>
+</qc-select>
+
+<!-- Choix multiples -->
+<qc-select id="qc-select-multiple">
+  <label for="select-multiple">Choix multiples</label>
+  <select multiple id="select-multiple">
+    <option value="1">Option 1</option>
+    <option value="2" selected>Option 2</option>
+  </select>
+</qc-select>
+
+<!-- Attributs : id, label (texte), width ("xs"|"sm"|"md"|"lg"|"xl", défaut "md"),
+     enable-search (na), required (na), disabled (na), invalid (na, auto-false
+     à modification), invalid-text (texte), placeholder (texte), search-placeholder
+     (texte), no-options-message (contenu HTML), multiple (na).
+     Événements JS : change, qc.select.show, qc.select.hide. -->

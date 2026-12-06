@@ -1,0 +1,838 @@
+
+<!doctype html>
+<html lang="fr" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Réplique du site design.quebec.ca&#x2f;design — bases, composants et modèles.">
+      
+      
+      
+        <link rel="canonical" href="https://design-replica.example.com/design/composants/liste-deroulante/">
+      
+      
+      
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../../assets/images/favicon.png">
+      <meta name="generator" content="zensical-0.1.1">
+    
+    
+      
+        <title>Liste déroulante - Système de design gouvernemental</title>
+      
+    
+    
+      
+        
+      
+      <link rel="stylesheet" href="../../../assets/stylesheets/modern/main.ebb7f775.min.css">
+      
+        
+          
+        
+        <link rel="stylesheet" href="../../../assets/stylesheets/modern/palette.b60ce83d.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Open+Sans:300,300i,400,400i,500,500i,700,700i%7CRoboto+Mono:400,400i,700,700i&amp;display=fallback">
+        <style>:root{--md-text-font:"Open Sans";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../../../stylesheets/design-system.css">
+    
+    <script>__md_scope=new URL("../../..",location),__md_scope.pathname.endsWith("/")||(__md_scope=new URL(__md_scope.pathname+"/",location)),__md_hash=e=>[...e].reduce(((e,t)=>(e<<5)-e+t.charCodeAt(0)),0),__md_get=(e,t=localStorage,_=__md_scope)=>JSON.parse(t.getItem(_.pathname+"."+e)),__md_set=(e,t,_=localStorage,a=__md_scope)=>{try{_.setItem(a.pathname+"."+e,JSON.stringify(t))}catch(e){}},document.documentElement.setAttribute("data-platform",navigator.platform)</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer" aria-hidden="true"></label>
+    <div data-md-component="skip">
+      <a href="#__skip" class="md-skip">
+        Aller au contenu
+      </a>
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="En-tête">
+    <a href="../../.." title="Système de design gouvernemental" class="md-header__button md-logo" aria-label="Système de design gouvernemental" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-book-open" viewBox="0 0 24 24"><path d="M12 5v16M20.001 19A2 2 0 0 0 22 17V5a2 2 0 0 0-1.999-2L16 3.002A5 5 0 0 0 12 5a5 5 0 0 0-4-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 1.999 2H8a5 5 0 0 1 4 2 5 5 0 0 1 4-2z"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-menu" viewBox="0 0 24 24"><path d="M4 5h16M4 12h16M4 19h16"/></svg>
+      <span class="md-visually-hidden">Navigation</span>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Système de design gouvernemental
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Liste déroulante
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Mode clair"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Mode clair" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Mode sombre"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Mode sombre" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-moon" viewBox="0 0 24 24"><path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-search" viewBox="0 0 24 24"><path d="m21 21-4.34-4.34"/><circle cx="11" cy="11" r="8"/></svg>
+          <span class="md-visually-hidden">Recherche</span>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog" aria-label="Recherche">
+  <button type="button" class="md-search__button">
+    Recherche
+  </button>
+</div>
+      
+    
+    <div class="md-header__source">
+      
+    </div>
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../../.." title="Système de design gouvernemental" class="md-nav__button md-logo" aria-label="Système de design gouvernemental" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-book-open" viewBox="0 0 24 24"><path d="M12 5v16M20.001 19A2 2 0 0 0 22 17V5a2 2 0 0 0-1.999-2L16 3.002A5 5 0 0 0 12 5a5 5 0 0 0-4-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 1.999 2H8a5 5 0 0 1 4 2 5 5 0 0 1 4-2z"/></svg>
+
+    </a>
+    Système de design gouvernemental
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Design
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  
+                    
+                    
+                    
+                      
+                    
+                    
+                      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+                      <div class="md-sidebar-button__wrapper">
+                        <label class="md-sidebar-button" for="__toc"></label>
+                      </div>
+                    
+                  
+                  <div class="md-sidebar__inner">
+                    
+
+
+<nav class="md-nav md-nav--secondary" aria-label="Table des matières">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table des matières
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#variantes-disponibles" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Variantes disponibles
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#quand-lutiliser" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Quand l’utiliser
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#quand-ne-pas-lutiliser" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Quand ne pas l’utiliser
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#anatomie" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Anatomie
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#contenus" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Contenus
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Contenus">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#liste-deroulante-a-selection-multiple" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Liste déroulante à sélection multiple
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#libelle-de-la-liste" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Libellé de la liste
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#espace-reserve" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Espace réservé
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#options-disponibles" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Options disponibles
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#composition" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Composition
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Composition">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#liste-deroulante-complete" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Liste déroulante (complète)
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#message-derreur" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Message d’erreur
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#comportements" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Comportements
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Comportements">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#fonctionnel" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Fonctionnel
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#liste-deroulante-standard" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Liste déroulante standard
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#liste-deroulante-a-selection-multiple_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Liste déroulante à sélection multiple
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#champ-de-recherche-pour-boite-combinee" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Champ de recherche pour boîte combinée
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#options-disponibles_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Options disponibles
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#barre-de-defilement" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Barre de défilement
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#interaction" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Interaction
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Interaction">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#souris" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Souris
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#clavier" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Clavier
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#mises-a-jour" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Mises à jour
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Mises à jour">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#statut-de-disponibilite" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Statut de disponibilité
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#suivi-des-changements-passes" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Suivi des changements passés
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                <a id="__skip" tabindex="-1"></a>
+                
+                  
+
+
+<h1 id="liste-deroulante">Liste déroulante<a class="headerlink" href="#liste-deroulante" title="Permanent link">&para;</a></h1>
+<p>La liste déroulante permet à l’utilisateur de sélectionner une ou plusieurs des options contenues dans une liste.</p>
+<h2 id="variantes-disponibles">Variantes disponibles<a class="headerlink" href="#variantes-disponibles" title="Permanent link">&para;</a></h2>
+<p>Il existe deux types de liste déroulante selon le nombre de choix qu’il est possible de sélectionner :
+- <strong>Liste déroulante standard</strong> : utilisée lorsqu’un seul choix est requis.
+- <strong>Liste déroulante à sélection multiple</strong> : permet de choisir un ou plusieurs éléments de la liste.</p>
+<p>Elle peut aussi être déclinée pour un besoin de recherche dans une liste d’options plus longue :
+- <strong>Avec boîte combinée</strong> : comprend un champ de filtrage dynamique.</p>
+<p>Toutes ces variantes peuvent être déclinées en format compact dans des zones ciblées de l’interface où l’espace vertical est limité, en veillant à une utilisation uniforme au sein d’un même groupe :
+- <strong>Format compact</strong> : version à hauteur réduite.</p>
+<h2 id="quand-lutiliser">Quand l’utiliser<a class="headerlink" href="#quand-lutiliser" title="Permanent link">&para;</a></h2>
+<p>La liste déroulante est utilisée dans les formulaires ou dans les filtres de recherche.</p>
+<p>La liste déroulante est surtout indiquée lorsqu’il y a beaucoup d’options ou lorsqu’aucun autre composant ne convient. Quand le nombre d’options est limité (moins de 10 à 12), il est préférable d’utiliser des boutons radio ou des cases à cocher pour que l’utilisateur voie toutes les possibilités d’un seul coup d’œil. Une exception s’applique toutefois aux filtres en bandeau horizontal, où l’usage de listes déroulantes assure un alignement visuel uniforme entre les champs.</p>
+<p>La boîte combinée est utilisée pour faciliter la sélection d’éléments lorsque la liste est longue, par exemple une liste de ministères et organismes.</p>
+<p>Le format compact peut être utilisé ponctuellement dans les zones de l’interface où l’espace est restreint ou la densité de contenu élevée. Au sein d’un même groupe de listes déroulantes, il est recommandé d’utiliser un format uniforme. Ailleurs dans la page, lorsque l’espace le permet, le format standard peut être privilégié.</p>
+<h2 id="quand-ne-pas-lutiliser">Quand ne pas l’utiliser<a class="headerlink" href="#quand-ne-pas-lutiliser" title="Permanent link">&para;</a></h2>
+<p>Ce composant ne doit pas être utilisé lorsque d’autres composants de formulaire, comme le bouton radio ou la case à cocher, répondent mieux au besoin, ou lorsque la liste contient très peu d’options.</p>
+<p>Le format compact ne doit pas être utilisé lorsque la lisibilité du contenu risque d’être compromise, notamment pour des libellés longs, des options sur plusieurs lignes ou dans des contextes destinés à des utilisateurs ayant des besoins accrus en accessibilité. Éviter de combiner les formats compact et standard à l’intérieur d’un même groupe de listes, sauf si la différence de densité ou de contexte est clairement justifiée.</p>
+<h2 id="anatomie">Anatomie<a class="headerlink" href="#anatomie" title="Permanent link">&para;</a></h2>
+<ul>
+<li>Libellé de la liste, indicateur de champ obligatoire (facultatif) et précision (facultative)</li>
+<li>Espace réservé (placeholder)</li>
+<li>Champ</li>
+<li>Champ de recherche pour boîte combinée (lorsque approprié)</li>
+<li>Options disponibles</li>
+<li>Élément de la liste</li>
+<li>Barre de défilement</li>
+<li>Format compact</li>
+</ul>
+<h2 id="contenus">Contenus<a class="headerlink" href="#contenus" title="Permanent link">&para;</a></h2>
+<h3 id="liste-deroulante-a-selection-multiple">Liste déroulante à sélection multiple<a class="headerlink" href="#liste-deroulante-a-selection-multiple" title="Permanent link">&para;</a></h3>
+<p>Des indications sur la façon dont les options sélectionnées s’affichent dans le champ refermé sont précisées dans la section Comportements.</p>
+<h3 id="libelle-de-la-liste">Libellé de la liste<a class="headerlink" href="#libelle-de-la-liste" title="Permanent link">&para;</a></h3>
+<p>La liste déroulante est toujours accompagnée d’un libellé clair et concis. Ajouter une astérisque si le champ est obligatoire. Pour plus de détails, consulter la fiche Indicateur de champ obligatoire.</p>
+<h3 id="espace-reserve">Espace réservé<a class="headerlink" href="#espace-reserve" title="Permanent link">&para;</a></h3>
+<p>L’espace réservé dans le champ doit indiquer l’action attendue, par exemple : « Faire une sélection ». Le libellé du champ fournit déjà le contexte (ex. « Région administrative »), il n’est donc pas nécessaire de le répéter dans l’espace réservé. Cette distinction permet de garder le texte court et lisible, tout en évitant que le contenu soit tronqué.</p>
+<h3 id="options-disponibles">Options disponibles<a class="headerlink" href="#options-disponibles" title="Permanent link">&para;</a></h3>
+<p>La liste d’options disponibles doit contenir au minimum 10 à 12 éléments. Évitez, si possible, les très longues listes (plus de 20 à 30 options).</p>
+<p>Les options doivent être présentées en ordre alphabétique ou selon tout ordre logique comme en ordre de popularité.</p>
+<p>Les éléments de la liste doivent être aussi courts que possible afin de faciliter le balayage visuel et la comparaison. Un libellé de une à deux lignes est à privilégier ; trois lignes peuvent être tolérées dans des cas particuliers. Au-delà de quatre lignes, il est recommandé de simplifier ou de repenser la présentation du contenu, car les libellés trop longs nuisent à la lisibilité et à l’accessibilité.</p>
+<p>Les options indisponibles doivent être grisées au lieu d’être retirées de la liste.</p>
+<h2 id="composition">Composition<a class="headerlink" href="#composition" title="Permanent link">&para;</a></h2>
+<h3 id="liste-deroulante-complete">Liste déroulante (complète)<a class="headerlink" href="#liste-deroulante-complete" title="Permanent link">&para;</a></h3>
+<ul>
+<li><strong>Positionnement et alignement</strong> : alignée à gauche. Les listes déroulantes doivent être placées les unes en dessous des autres dans la majorité des cas.</li>
+<li><strong>Dimensions</strong> : ouverte, la liste doit afficher environ 7,5 options de 40 px de hauteur (lorsque le libellé tient sur une seule ligne), la dernière option étant tronquée pour indiquer le défilement. La largeur de la liste peut varier entre cinq grandeurs :</li>
+<li>Liste déroulante extra-large : jusqu’à ~96 caractères.</li>
+<li>Liste déroulante large : jusqu’à ~60 caractères.</li>
+<li>Liste déroulante moyenne : jusqu’à ~26 caractères.</li>
+<li>Liste déroulante petite : jusqu’à ~16 caractères.</li>
+<li>Liste déroulante extra-petite : jusqu’à ~2 caractères.</li>
+<li><strong>Espacements</strong> : un espacement de 32 px doit être respecté au-dessus et en dessous de la liste déroulante.</li>
+</ul>
+<h3 id="message-derreur">Message d’erreur<a class="headerlink" href="#message-derreur" title="Permanent link">&para;</a></h3>
+<p>Positionnement et alignement : sous la liste déroulante. Voir la page « Message d’erreur » pour plus de détails.</p>
+<h2 id="comportements">Comportements<a class="headerlink" href="#comportements" title="Permanent link">&para;</a></h2>
+<h3 id="fonctionnel">Fonctionnel<a class="headerlink" href="#fonctionnel" title="Permanent link">&para;</a></h3>
+<ul>
+<li>Par défaut, les listes déroulantes sont fermées. Elles peuvent être ouvertes en cliquant sur le champ ou sur l’icône de chevron.</li>
+<li>Une icône de chevron pointant vers le bas indique que la liste peut être ouverte. À l’inverse, un chevron pointant vers le haut signifie que la liste peut être fermée.</li>
+</ul>
+<h3 id="liste-deroulante-standard">Liste déroulante standard<a class="headerlink" href="#liste-deroulante-standard" title="Permanent link">&para;</a></h3>
+<p>Quand une option est sélectionnée, la liste se referme automatiquement et le texte de l’option choisie remplace le texte initial.</p>
+<h3 id="liste-deroulante-a-selection-multiple_1">Liste déroulante à sélection multiple<a class="headerlink" href="#liste-deroulante-a-selection-multiple_1" title="Permanent link">&para;</a></h3>
+<p>Quand une option est sélectionnée, la liste demeure ouverte afin de permettre à l’utilisateur d’effectuer d’autres sélections. Elle se ferme uniquement lorsque l’on clique sur le champ ou à l’extérieur de la composante.</p>
+<p>Les choix peuvent s’afficher de 3 façons dans le champ :
+- Lorsqu’une seule option est sélectionnée, son libellé s’affiche en texte normal dans le champ, comme pour une liste déroulante standard.
+- Lorsqu’il y a deux options sélectionnées, leurs libellés s’affichent en texte normal, séparés par une virgule (ex. : « Option 1, Option 2 »).
+- Lorsqu’il y a plus de trois options sélectionnées, le champ affiche en texte normal « X options sélectionnées », où X représente le nombre d’options choisies.</p>
+<p>Dans tous les cas, l’utilisateur doit pouvoir retirer ses sélections en rouvrant la liste et en décochant les cases correspondantes.</p>
+<h3 id="champ-de-recherche-pour-boite-combinee">Champ de recherche pour boîte combinée<a class="headerlink" href="#champ-de-recherche-pour-boite-combinee" title="Permanent link">&para;</a></h3>
+<p>Le champ a une double fonction ; il sert également de champ de recherche. En inscrivant au moins les trois premières lettres du mot, la liste d’éléments affiche automatiquement le mot correspondant dans la liste. Il faut cliquer sur le libellé pour confirmer la sélection. Elle se ferme de la même façon que la liste standard ou la liste à sélection multiple, selon le cas.</p>
+<h3 id="options-disponibles_1">Options disponibles<a class="headerlink" href="#options-disponibles_1" title="Permanent link">&para;</a></h3>
+<p>Une option « Aucun » peut être pertinente lorsque la sélection est facultative, par exemple pour retirer un filtre, laisser un champ vide ou revenir à l’état initial. Elle n’est pas appropriée lorsque la sélection est obligatoire ou quand l’absence de choix ne donne aucun résultat utile à l’utilisateur.</p>
+<h3 id="barre-de-defilement">Barre de défilement<a class="headerlink" href="#barre-de-defilement" title="Permanent link">&para;</a></h3>
+<p>La liste déroulante permet le défilement vertical lorsque le contenu prend plus d’espace que la hauteur maximale prévue. Une barre de défilement s’ajoute afin de montrer que la liste déroule à la verticale.</p>
+<h2 id="interaction">Interaction<a class="headerlink" href="#interaction" title="Permanent link">&para;</a></h2>
+<h3 id="souris">Souris<a class="headerlink" href="#souris" title="Permanent link">&para;</a></h3>
+<ul>
+<li>Cliquer sur le champ ou sur l’icône de chevron pour ouvrir ou fermer la liste.</li>
+<li>Cliquer sur un libellé d’option pour le sélectionner.</li>
+<li>Dans la liste multiple, cocher ou décocher une case pour ajouter ou retirer une option.</li>
+<li>Cliquer à l’extérieur du composant pour fermer la liste.</li>
+</ul>
+<h3 id="clavier">Clavier<a class="headerlink" href="#clavier" title="Permanent link">&para;</a></h3>
+<ul>
+<li>Tabulation : naviguer vers le champ de la liste déroulante.</li>
+<li>Entrée ou Barre d’espace : ouvrir ou fermer la liste.</li>
+<li>Flèche bas/flèche haut : se déplacer entre les options de la liste.</li>
+<li>Entrée : sélectionner une option (dans la liste standard, la liste se referme automatiquement).</li>
+<li>Espace : cocher/décocher une case dans une liste multiple.</li>
+<li>Échap : fermer la liste sans sélectionner d’option.</li>
+<li>Dans le champ de recherche pour boîte combinée, la saisie de texte filtre les options en direct.</li>
+</ul>
+<h2 id="mises-a-jour">Mises à jour<a class="headerlink" href="#mises-a-jour" title="Permanent link">&para;</a></h2>
+<h3 id="statut-de-disponibilite">Statut de disponibilité<a class="headerlink" href="#statut-de-disponibilite" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>Emplacement</th>
+<th>Statut</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Trousse de design Adobe XD</td>
+<td>Disponible</td>
+</tr>
+<tr>
+<td>Trousse de design Figma</td>
+<td>Disponible</td>
+</tr>
+<tr>
+<td>Trousse de développement</td>
+<td>Disponible</td>
+</tr>
+<tr>
+<td>Québec.ca (TYPO3)</td>
+<td>Disponible sur demande</td>
+</tr>
+</tbody>
+</table>
+<h3 id="suivi-des-changements-passes">Suivi des changements passés<a class="headerlink" href="#suivi-des-changements-passes" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>Date</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>13 octobre 2026</td>
+<td>Modification des dimensions de la liste</td>
+</tr>
+<tr>
+<td>16 septembre 2026</td>
+<td>Remplacement des icônes Linearicons par les icônes Material Symbols</td>
+</tr>
+<tr>
+<td>28 janvier 2026</td>
+<td>Ajout de la documentation sur la variante « Format compact »</td>
+</tr>
+<tr>
+<td>8 octobre 2025</td>
+<td>- Précisions sur le contenu de l’espace réservé et des options disponibles<br>- Précision sur les dimensions de la liste ouverte<br>- Ajout d’un comportement possible dans les options disponibles</td>
+</tr>
+<tr>
+<td>8 septembre 2025</td>
+<td>- Précisions sur le comportement et le contenu de la liste déroulante à sélection multiple<br>- Retrait des étiquettes dans la liste déroulante à sélection multiple<br>- Ajout du visuel de la barre de défilement<br>- Modification des couleurs d’états des options disponibles pour être conformes au nouveau standard d’accessibilité<br>- Modification du champ de recherche de la boîte combinée</td>
+</tr>
+<tr>
+<td>4 septembre 2025</td>
+<td>Modification des dimensions de champs</td>
+</tr>
+<tr>
+<td>28 août 2025</td>
+<td>Simplification et standardisation de la structure de la fiche</td>
+</tr>
+<tr>
+<td>9 août 2021</td>
+<td>Mise en ligne de la fiche</td>
+</tr>
+</tbody>
+</table>
+<p>Dernière mise à jour : 19 novembre 2026</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      © Gouvernement du Québec, 2026
+    </div>
+  
+  
+    Made with
+    <a href="https://zensical.org/" target="_blank" rel="noopener">
+      Zensical
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog" role="status" aria-atomic="true">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      
+      
+        
+        
+      <script id="__config" type="application/json">{"annotate":null,"base":"../../..","features":["search.highlight"],"redirect":null,"search":"../../../assets/javascripts/workers/search.719e0d91.min.js","tags":null,"translations":{"clipboard.copied":"Copié dans le presse-papier","clipboard.copy":"Copier dans le presse-papier","clipboard.error":"Could not copy to clipboard","search.result.more.one":"1 de plus sur cette page","search.result.more.other":"# de plus sur cette page","search.result.none":"Aucun document trouvé","search.result.one":"1 document trouvé","search.result.other":"# documents trouvés","search.result.placeholder":"Taper pour démarrer la recherche","search.result.term.missing":"Non trouvé","select.version":"Sélectionner la version"},"version":null}</script>
+    
+    
+      <script src="../../../assets/javascripts/bundle.3cb411a8.min.js"></script>
+      
+        <script src="../../../javascripts/header.js"></script>
+      
+        <script src="../../../javascripts/footer.js"></script>
+      
+        <script src="../../../javascripts/sidebar.js"></script>
+      
+        <script src="../../../javascripts/language.js"></script>
+      
+    
+  </body>
+</html>

@@ -1,0 +1,18 @@
+<!--
+  Modèle — composant « ChoiceGroup » (qc-choice-group) de la trousse de développement (SDG).
+  Source : https://github.com/Quebecca/qc_trousse_sdg/blob/main/src/sdg/components/ChoiceGroup/_choiceGroup.html
+-->
+<qc-choice-group legend="Sélectionnez vos options" name="options-multiples">
+  <label><input type="checkbox" value="1" checked /><span>Option 1</span></label>
+  <label><input type="checkbox" value="2" /><span>Option 2</span></label>
+  <label><input type="checkbox" value="3" disabled /><span>Option 3 (désactivée)</span></label>
+</qc-choice-group>
+
+<qc-choice-group legend="Sélectionnez une option" name="choix-unique">
+  <label><input type="radio" value="1" checked /><span>Option 1</span></label>
+  <label><input type="radio" value="2" /><span>Option 2</span></label>
+</qc-choice-group>
+
+<!-- Attributs : legend (texte), name (texte), compact (na), required (na),
+     invalid (na, auto-false à cochage), invalid-text (texte),
+     selection-button (na), column-count (nombre, défaut 1), inline (na). -->

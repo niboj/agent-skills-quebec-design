@@ -1,0 +1,523 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+
+  // Modèle par défaut
+  "model": "llama-cpp/inkling2-mini-iq4xs-128k-build",
+  "default_agent": "build",
+
+  // Mises à jour (V1 : "autoupdate": true)
+  "update": "auto",
+
+  "shell": "/bin/bash",
+  "formatter": true,
+
+  "lsp": {
+    "python": {
+      "command": ["basedpyright-langserver", "--stdio"],
+      "extensions": [".py", ".pyi"]
+    },
+    "java": {
+      "command": ["jdtls"],
+      "extensions": [".java"]
+    },
+    "typescript-javascript": {
+      "command": ["typescript-language-server", "--stdio"],
+      "extensions": [".ts", ".tsx", ".js", ".jsx", ".mjs", ".cjs"]
+    },
+    "terraform": {
+      "command": ["terraform-ls", "serve"],
+      "extensions": [".tf", ".tfvars"]
+    },
+    "ansible-yaml": {
+      "command": ["ansible-language-server", "--stdio"],
+      "extensions": [".yml", ".yaml"]
+    },
+    "yaml": {
+      "command": ["yaml-language-server", "--stdio"],
+      "extensions": [".yml", ".yaml"]
+    },
+    "json-jsonc": {
+      "command": ["vscode-json-language-server", "--stdio"],
+      "extensions": [".json", ".jsonc"]
+    },
+    "xml": {
+      "command": ["lemminx"],
+      "extensions": [".xml", ".xsd", ".xsl", ".xslt"]
+    },
+    "dotnet": {
+      "command": ["omnisharp", "-lsp"],
+      "extensions": [".cs", ".csproj", ".sln"]
+    }
+  },
+  "providers": {
+    "EMSI-GPU": {
+      "package": "@opencode/ai/providers/openai-compatible",
+      "name": "EMSI-GPU",
+      "settings": {
+        "baseURL": "https://passerelle.inference.ica.ia.local/v1",
+        "apiKey": "sk-Cgsg9p0v68Mq-5fKiHS2uA"
+      },
+      "models": {
+        "llama": {
+          "modelID": "llama",
+          "name": "Llama 4 Scout",
+          "capabilities": {
+            "tools": true,
+            "temperature": true,
+            "reasoning": {
+              "supported": false
+            },
+            "input": ["text", "image"],
+            "output": ["text"]
+          },
+          "compatibility": {
+            "maxTokensField": "max_tokens"
+          },
+          "limit": {
+            "context": 131072,
+            "output": 16384
+          },
+          "body": {
+            "temperature": 0.3,
+            "top_p": 0.9
+          },
+          "variants": [
+            {
+              "id": "agent",
+              "name": "Agent",
+              "body": {
+                "temperature": 0.1,
+                "top_p": 0.9
+              }
+            },
+            {
+              "id": "code",
+              "name": "Code",
+              "body": {
+                "temperature": 0.2,
+                "top_p": 0.9
+              }
+            },
+            {
+              "id": "debug",
+              "name": "Débogage",
+              "body": {
+                "temperature": 0.2,
+                "top_p": 0.9
+              }
+            },
+            {
+              "id": "documentation",
+              "name": "Documentation",
+              "body": {
+                "temperature": 0.3,
+                "top_p": 0.9
+              }
+            },
+            {
+              "id": "architecture",
+              "name": "Architecture",
+              "body": {
+                "temperature": 0.4,
+                "top_p": 0.9
+              }
+            },
+            {
+              "id": "design",
+              "name": "Conception",
+              "body": {
+                "temperature": 0.7,
+                "top_p": 0.95
+              }
+            },
+            {
+              "id": "exploration",
+              "name": "Exploration",
+              "body": {
+                "temperature": 0.9,
+                "top_p": 0.95
+              }
+            }
+          ]
+        },
+        "inkling2-mini-128": {
+          "modelID": "inkling",
+          "name": "Inkling 2 Mini 128K",
+          "capabilities": {
+            "tools": true,
+            "temperature": true,
+            "reasoning": {
+              "supported": true
+            },
+            "input": ["text", "image"],
+            "output": ["text"]
+          },
+          "compatibility": {
+            "reasoningField": "reasoning_content",
+            "maxTokensField": "max_tokens"
+          },
+          "limit": {
+            "context": 131072,
+            "output": 16384
+          },
+          "body": {
+            "temperature": 1.0,
+            "top_p": 0.95,
+            "chat_template_kwargs": {
+              "reasoning_effort": "low"
+            }
+          },
+          "variants": [
+            {
+              "id": "minimal",
+              "name": "Minimal",
+              "body": {
+                "chat_template_kwargs": {
+                  "reasoning_effort": "minimal"
+                }
+              }
+            },
+            {
+              "id": "low",
+              "name": "Faible",
+              "body": {
+                "chat_template_kwargs": {
+                  "reasoning_effort": "low"
+                }
+              }
+            },
+            {
+              "id": "medium",
+              "name": "Intermédiaire",
+              "body": {
+                "chat_template_kwargs": {
+                  "reasoning_effort": "medium"
+                }
+              }
+            },
+            {
+              "id": "high",
+              "name": "Élevé",
+              "body": {
+                "chat_template_kwargs": {
+                  "reasoning_effort": "high"
+                }
+              }
+            }
+          ]
+        },
+        "inkling2-mini-256": {
+          "modelID": "inkling",
+          "name": "Inkling 2 Mini 256K",
+          "capabilities": {
+            "tools": true,
+            "temperature": true,
+            "reasoning": {
+              "supported": true
+            },
+            "input": ["text", "image"],
+            "output": ["text"]
+          },
+          "compatibility": {
+            "reasoningField": "reasoning_content",
+            "maxTokensField": "max_tokens"
+          },
+          "limit": {
+            "context": 262144,
+            "output": 32768
+          },
+          "body": {
+            "temperature": 1.0,
+            "top_p": 0.95,
+            "chat_template_kwargs": {
+              "reasoning_effort": "low"
+            }
+          },
+          "variants": [
+            {
+              "id": "minimal",
+              "name": "Minimal",
+              "body": {
+                "chat_template_kwargs": {
+                  "reasoning_effort": "minimal"
+                }
+              }
+            },
+            {
+              "id": "low",
+              "name": "Faible",
+              "body": {
+                "chat_template_kwargs": {
+                  "reasoning_effort": "low"
+                }
+              }
+            },
+            {
+              "id": "medium",
+              "name": "Intermédiaire",
+              "body": {
+                "chat_template_kwargs": {
+                  "reasoning_effort": "medium"
+                }
+              }
+            },
+            {
+              "id": "high",
+              "name": "Élevé",
+              "body": {
+                "chat_template_kwargs": {
+                  "reasoning_effort": "high"
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "llama-cpp": {
+      "package": "aisdk:@ai-sdk/openai-compatible",
+      "name": "llama.cpp local",
+      "settings": {
+        "baseURL": "http://localhost:18080/v1",
+        "apiKey": "llama-cpp-local",
+        "timeout": 600000,
+        "chunkTimeout": 120000
+      },
+      "models": {
+        "qwen35-9b-q8-128k": {
+          "modelID": "qwen35-9b-q8-128k",
+          "name": "Qwen 3.5 9B Q8",
+          "capabilities": {
+            "tools": true,
+            "input": ["text"],
+            "output": ["text"]
+          },
+          "limit": {
+            "context": 65536,
+            "output": 4096
+          }
+        },
+        "inkling2-mini-iq4xs-128k": {
+          "modelID": "inkling2-mini-iq4xs-128k",
+          "name": "Inkling 2 Mini IQ4_XS 128k - llama.cpp",
+          "capabilities": {
+            "tools": true,
+            "input": ["text", "image"],
+            "output": ["text"],
+            "temperature": true
+          },
+          "limit": { "context": 131072, "output": 8192 },
+          "body": { "temperature": 0.6, "top_p": 1.0 },
+          "variants": [
+            { "id": "precise", "name": "Précis", "body": { "temperature": 0.3, "top_p": 1.0 } },
+            { "id": "balanced", "name": "Équilibré", "body": { "temperature": 0.6, "top_p": 1.0 } },
+            { "id": "creative", "name": "Créatif", "body": { "temperature": 0.9, "top_p": 1.0 } }
+          ]
+        },
+        "inkling2-mini-iq4xs-32k-fast": {
+          "modelID": "inkling2-mini-iq4xs-32k-fast",
+          "name": "Inkling 2 Mini IQ4_XS Fast",
+          "capabilities": { "tools": true, "input": ["text", "image"], "output": ["text"], "temperature": true },
+          "compatibility": { "reasoningField": "reasoning_content" },
+          "limit": { "context": 32768, "output": 4096 },
+          "body": { "temperature": 1.0, "chat_template_kwargs": { "reasoning_effort": "minimal" } }
+        },
+        "inkling2-mini-iq4xs-128k-build": {
+          "modelID": "inkling2-mini-iq4xs-128k-build",
+          "name": "Inkling 2 Mini IQ4_XS Build",
+          "capabilities": { "tools": true, "input": ["text", "image"], "output": ["text"], "temperature": true },
+          "compatibility": { "reasoningField": "reasoning_content" },
+          "limit": { "context": 131072, "output": 8192 },
+          "body": { "temperature": 1.0, "chat_template_kwargs": { "reasoning_effort": "low" } }
+        },
+        "inkling2-mini-iq4xs-64k-debug": {
+          "modelID": "inkling2-mini-iq4xs-64k-debug",
+          "name": "Inkling 2 Mini IQ4_XS Debug",
+          "capabilities": { "tools": true, "input": ["text", "image"], "output": ["text"], "temperature": true },
+          "compatibility": { "reasoningField": "reasoning_content" },
+          "limit": { "context": 65536, "output": 8192 },
+          "body": { "temperature": 1.0, "chat_template_kwargs": { "reasoning_effort": "low" } }
+        },
+        "inkling2-mini-iq4xs-128k-plan": {
+          "modelID": "inkling2-mini-iq4xs-128k-plan",
+          "name": "Inkling 2 Mini IQ4_XS Plan",
+          "capabilities": { "tools": true, "input": ["text", "image"], "output": ["text"], "temperature": true },
+          "compatibility": { "reasoningField": "reasoning_content" },
+          "limit": { "context": 131072, "output": 16384 },
+          "body": { "temperature": 1.0, "chat_template_kwargs": { "reasoning_effort": "medium" } }
+        },
+        "inkling2-mini-iq4xs-128k-deep": {
+          "modelID": "inkling2-mini-iq4xs-128k-deep",
+          "name": "Inkling 2 Mini IQ4_XS Deep",
+          "capabilities": { "tools": true, "input": ["text", "image"], "output": ["text"], "temperature": true },
+          "compatibility": { "reasoningField": "reasoning_content" },
+          "limit": { "context": 131072, "output": 32768 },
+          "body": { "temperature": 1.0, "chat_template_kwargs": { "reasoning_effort": "high" } }
+        },
+        "inkling2-mini-iq4xs-64k": {
+          "modelID": "inkling2-mini-iq4xs-64k",
+          "name": "Inkling 2 Mini IQ4_XS 64k - llama.cpp",
+          "capabilities": {
+            "tools": true,
+            "input": ["text", "image"],
+            "output": ["text"],
+            "temperature": true
+          },
+          "limit": { "context": 65536, "output": 8192 },
+          "body": { "temperature": 0.6, "top_p": 1.0 },
+          "variants": [
+            { "id": "precise", "name": "Précis", "body": { "temperature": 0.3, "top_p": 1.0 } },
+            { "id": "balanced", "name": "Équilibré", "body": { "temperature": 0.6, "top_p": 1.0 } },
+            { "id": "creative", "name": "Créatif", "body": { "temperature": 0.9, "top_p": 1.0 } }
+          ]
+        }
+      }
+    }
+  },
+
+  "instructions": [
+    "~/.config/opencode/AGENTS.md"
+  ],
+
+  // V2 : liste ordonnée de règles. La dernière règle correspondante l'emporte.
+  // V1 : "permission" (cartographie par outil) -> V2 : "permissions" (règles ordonnées).
+  "permissions": [
+    // Base : autoriser par défaut (V1 : "permission": { "*": "allow" })
+    { "action": "*", "resource": "*", "effect": "allow" },
+
+    // Directories hors du projet : demander confirmation, sauf /mnt interdit
+    { "action": "external_directory", "resource": "*", "effect": "ask" },
+    { "action": "external_directory", "resource": "/mnt/*", "effect": "deny" },
+
+    // Recherche Web : interdite (utiliser le serveur MCP searxng)
+    { "action": "websearch", "resource": "*", "effect": "deny" },
+
+    // --- Shell : commandes demandant confirmation (V1 : "ask") ---
+    { "action": "shell", "resource": "git checkout *", "effect": "ask" },
+    { "action": "shell", "resource": "git switch *", "effect": "ask" },
+    { "action": "shell", "resource": "git restore *", "effect": "ask" },
+    { "action": "shell", "resource": "git reset *", "effect": "ask" },
+    { "action": "shell", "resource": "git revert *", "effect": "ask" },
+    { "action": "shell", "resource": "git merge *", "effect": "ask" },
+    { "action": "shell", "resource": "git rebase *", "effect": "ask" },
+    { "action": "shell", "resource": "git pull *", "effect": "ask" },
+    { "action": "shell", "resource": "git push *", "effect": "ask" },
+    { "action": "shell", "resource": "git stash *", "effect": "ask" },
+    { "action": "shell", "resource": "git rm *", "effect": "ask" },
+    { "action": "shell", "resource": "git mv *", "effect": "ask" },
+    { "action": "shell", "resource": "git worktree *", "effect": "ask" },
+    { "action": "shell", "resource": "git submodule update *", "effect": "ask" },
+    { "action": "shell", "resource": "git submodule deinit *", "effect": "ask" },
+    { "action": "shell", "resource": "git tag -d *", "effect": "ask" },
+    { "action": "shell", "resource": "git branch -d *", "effect": "ask" },
+    { "action": "shell", "resource": "docker *", "effect": "allow" },
+    { "action": "shell", "resource": "apt *", "effect": "ask" },
+    { "action": "shell", "resource": "apt-get *", "effect": "ask" },
+
+    // --- Shell : commandes interdites (V1 : "deny") ---
+    { "action": "shell", "resource": "git branch -D *", "effect": "deny" },
+    { "action": "shell", "resource": "git clean *", "effect": "deny" },
+    { "action": "shell", "resource": "git filter-branch *", "effect": "deny" },
+    { "action": "shell", "resource": "rm -rf /", "effect": "deny" },
+    { "action": "shell", "resource": "rm -rf / *", "effect": "deny" },
+    { "action": "shell", "resource": "rm -rf /*", "effect": "deny" },
+    { "action": "shell", "resource": "rm -rf ~*", "effect": "deny" },
+    { "action": "shell", "resource": "chmod *", "effect": "deny" },
+    { "action": "shell", "resource": "chown *", "effect": "deny" },
+    { "action": "shell", "resource": "sudo *", "effect": "deny" },
+    { "action": "shell", "resource": "systemctl *", "effect": "deny" },
+    { "action": "shell", "resource": "curl * | sh", "effect": "deny" },
+    { "action": "shell", "resource": "wget * | sh", "effect": "deny" },
+    { "action": "shell", "resource": "kill *", "effect": "deny" },
+    { "action": "shell", "resource": "pkill *", "effect": "deny" },
+    { "action": "shell", "resource": "dd *", "effect": "deny" },
+    { "action": "shell", "resource": "powershell.exe *", "effect": "deny" },
+    { "action": "shell", "resource": "cmd.exe *", "effect": "deny" },
+    { "action": "shell", "resource": "wsl *", "effect": "deny" },
+    { "action": "shell", "resource": "wsl.exe *", "effect": "deny" }
+  ],
+
+  // V1 : "small_model" -> V2 : modèle de l'agent intégré "title"
+  "agents": {
+    "title": { "model": "llama-cpp/inkling2-mini-iq4xs-32k-fast", "steps": 10 },
+    "build": { "model": "llama-cpp/inkling2-mini-iq4xs-128k-build", "steps": 1000 },
+    "debug": { "model": "llama-cpp/inkling2-mini-iq4xs-64k-debug", "steps": 500 },
+    "plan": { "model": "llama-cpp/inkling2-mini-iq4xs-128k-plan", "steps": 300 },
+    "deep": { "model": "llama-cpp/inkling2-mini-iq4xs-128k-deep", "steps": 1500 }
+  },
+
+  // V1 : serveurs MCP directement sous "mcp" -> V2 : "mcp.servers"
+  "mcp": {
+    "servers": {
+      "searxng": {
+        "type": "local",
+        "command": ["node", "/home/jobph02/.config/opencode/mcp/searxng-wrapper.js"],
+        "timeout": { "catalog": 120000, "execution": 120000 },
+        "environment": {
+          "MCP_HTTP_ALLOW_PRIVATE_URLS": "true",
+          "SEARXNG_URL": "http://localhost:18082"
+        }
+      },
+      "context7": {
+        "type": "remote",
+        "url": "https://mcp.context7.com/mcp"
+      },
+      "grep": {
+        "type": "remote",
+        "url": "https://mcp.grep.app",
+        "timeout": { "catalog": 30000, "execution": 30000 }
+      },
+      "playwright": {
+        "type": "remote",
+        "url": "http://localhost:18931/mcp",
+        "timeout": { "catalog": 300000, "execution": 300000 }
+      },
+      "puppeteer": {
+        "type": "local",
+        "command": ["npx", "-y", "@modelcontextprotocol/server-puppeteer"],
+        "timeout": { "catalog": 30000, "execution": 30000 }
+      },
+      "browseruse": {
+        "type": "remote",
+        "url": "http://localhost:18933/mcp",
+        "timeout": { "catalog": 60000, "execution": 60000 }
+      },
+      "crawl4ai": {
+        "type": "local",
+        "command": [
+          "npx",
+          "-y",
+          "mcp-remote",
+          "http://localhost:11235/mcp/sse",
+          "--transport",
+          "sse-only",
+          "--header",
+          "Authorization: Bearer ${CRAWL4AI_API_TOKEN}"
+        ],
+        "timeout": { "catalog": 60000, "execution": 60000 },
+        "environment": {
+          "CRAWL4AI_API_TOKEN": "{env:CRAWL4AI_API_TOKEN}"
+        }
+      }
+    }
+  },
+
+  "watcher": {
+    "ignore": [
+      ".git/**",
+      ".opencode/**",
+      "node_modules/**",
+      "dist/**",
+      "build/**",
+      ".data/**",
+      "outputs/**",
+      "*.log"
+    ]
+  },
+
+  // V1 : "plugin" + "plugins" -> V2 : "plugins" uniquement
+  "plugins": [
+    "opencode-models-discovery",
+    "opencode-openwork"
+  ]
+}

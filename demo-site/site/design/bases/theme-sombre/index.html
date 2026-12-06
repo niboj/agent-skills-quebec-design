@@ -1,0 +1,962 @@
+
+<!doctype html>
+<html lang="fr" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Site de démonstration — bases, composants, modèles et composants de l&#x27;interface selon le Système de design gouvernemental du Québec.">
+      
+      
+      
+        <link rel="canonical" href="https://demo-site.example.com/design/bases/theme-sombre/">
+      
+      
+      
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../../assets/images/favicon.png">
+      <meta name="generator" content="zensical-0.1.1">
+    
+    
+      
+        <title>Thème sombre - Système de design gouvernemental</title>
+      
+    
+    
+      
+        
+      
+      <link rel="stylesheet" href="../../../assets/stylesheets/modern/main.ebb7f775.min.css">
+      
+        
+          
+        
+        <link rel="stylesheet" href="../../../assets/stylesheets/modern/palette.b60ce83d.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Open+Sans:300,300i,400,400i,500,500i,700,700i%7CRoboto+Mono:400,400i,700,700i&amp;display=fallback">
+        <style>:root{--md-text-font:"Open Sans";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../../../stylesheets/design-system.css">
+    
+    <script>__md_scope=new URL("../../..",location),__md_scope.pathname.endsWith("/")||(__md_scope=new URL(__md_scope.pathname+"/",location)),__md_hash=e=>[...e].reduce(((e,t)=>(e<<5)-e+t.charCodeAt(0)),0),__md_get=(e,t=localStorage,_=__md_scope)=>JSON.parse(t.getItem(_.pathname+"."+e)),__md_set=(e,t,_=localStorage,a=__md_scope)=>{try{_.setItem(a.pathname+"."+e,JSON.stringify(t))}catch(e){}},document.documentElement.setAttribute("data-platform",navigator.platform)</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer" aria-hidden="true"></label>
+    <div data-md-component="skip">
+      <a href="#__skip" class="md-skip">
+        Aller au contenu
+      </a>
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="En-tête">
+    <a href="../../.." title="Système de design gouvernemental" class="md-header__button md-logo" aria-label="Système de design gouvernemental" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-book-open" viewBox="0 0 24 24"><path d="M12 5v16M20.001 19A2 2 0 0 0 22 17V5a2 2 0 0 0-1.999-2L16 3.002A5 5 0 0 0 12 5a5 5 0 0 0-4-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 1.999 2H8a5 5 0 0 1 4 2 5 5 0 0 1 4-2z"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-menu" viewBox="0 0 24 24"><path d="M4 5h16M4 12h16M4 19h16"/></svg>
+      <span class="md-visually-hidden">Navigation</span>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Système de design gouvernemental
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Thème sombre
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Mode clair"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Mode clair" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Mode sombre"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Mode sombre" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-moon" viewBox="0 0 24 24"><path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-search" viewBox="0 0 24 24"><path d="m21 21-4.34-4.34"/><circle cx="11" cy="11" r="8"/></svg>
+          <span class="md-visually-hidden">Recherche</span>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog" aria-label="Recherche">
+  <button type="button" class="md-search__button">
+    Recherche
+  </button>
+</div>
+      
+    
+    <div class="md-header__source">
+      
+    </div>
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../../.." title="Système de design gouvernemental" class="md-nav__button md-logo" aria-label="Système de design gouvernemental" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-book-open" viewBox="0 0 24 24"><path d="M12 5v16M20.001 19A2 2 0 0 0 22 17V5a2 2 0 0 0-1.999-2L16 3.002A5 5 0 0 0 12 5a5 5 0 0 0-4-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 1.999 2H8a5 5 0 0 1 4 2 5 5 0 0 1 4-2z"/></svg>
+
+    </a>
+    Système de design gouvernemental
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Accueil
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../a-propos/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  À propos
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../contenu/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Contenu
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Design
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../ressources/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Ressources
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../demo/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Démonstration
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../nous-joindre/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Nous joindre
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  
+                    
+                    
+                    
+                      
+                    
+                    
+                      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+                      <div class="md-sidebar-button__wrapper">
+                        <label class="md-sidebar-button" for="__toc"></label>
+                      </div>
+                    
+                  
+                  <div class="md-sidebar__inner">
+                    
+
+
+<nav class="md-nav md-nav--secondary" aria-label="Table des matières">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table des matières
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#concepts-cles" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Concepts clés
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#quand-lutiliser" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Quand l'utiliser
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#comment-lutiliser" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Comment l'utiliser
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Comment l&#x27;utiliser">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#ne-pas-melanger-les-themes" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Ne pas mélanger les thèmes
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#option-dans-les-parametres" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Option dans les paramètres
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#correspondances-des-couleurs" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Correspondances des couleurs
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Correspondances des couleurs">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#arriere-plans" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Arrière-plans
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#couleur-du-texte" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Couleur du texte
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#couleur-principale" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Couleur principale
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#couleur-daccent" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Couleur d'accent
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#niveaux-de-gris" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Niveaux de gris
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#rouges" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Rouges
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#verts" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Verts
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#jaunes" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Jaunes
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#violet" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Violet
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#ombrages" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Ombrages
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                <a id="__skip" tabindex="-1"></a>
+                
+                  
+
+
+<h1 id="theme-sombre">Thème sombre<a class="headerlink" href="#theme-sombre" title="Permanent link">&para;</a></h1>
+<p>L'option d'utiliser un thème sombre offre un certain confort visuel dans des conditions de faible luminosité. L'application de ces normes procure une expérience visuelle équivalente au thème clair et assure une lisibilité adéquate.</p>
+<h2 id="concepts-cles">Concepts clés<a class="headerlink" href="#concepts-cles" title="Permanent link">&para;</a></h2>
+<ul>
+<li><strong>Donner le choix aux utilisateurs</strong> : les interfaces doivent adopter par défaut la préférence du système pour le thème, tout en offrant un contrôle à l'utilisateur pour activer ou désactiver cette fonction selon ses préférences personnelles.</li>
+<li><strong>Adaptation harmonieuse au thème clair</strong> : le thème sombre est soigneusement ajusté pour maintenir un contraste équivalent au thème clair, assurant une cohérence visuelle et une lisibilité optimale des composants.</li>
+<li><strong>Utilisation de nuances de gris bleus et de couleurs sobres</strong> : le thème sombre privilégie des nuances de gris bleutées, limitant le noir et le blanc purs. Les grandes surfaces doivent être sombres pour réduire la fatigue visuelle.</li>
+<li><strong>Populaire, mais non essentiel</strong> : le thème sombre gagne en popularité avec des promesses parfois surfaites ; il est considéré comme non essentiel.</li>
+<li><strong>N'est pas une solution pour l'accessibilité Web</strong> : le thème sombre ne remplace pas un thème à haut contraste conçu pour l'accessibilité Web.</li>
+</ul>
+<h2 id="quand-lutiliser">Quand l'utiliser<a class="headerlink" href="#quand-lutiliser" title="Permanent link">&para;</a></h2>
+<p>Le thème sombre est approprié lorsque l'utilisateur utilise l'interface dans des environnements à faible luminosité, tels que la lecture nocturne. Il est recommandé de restreindre son utilisation à ces contextes spécifiques.</p>
+<h2 id="comment-lutiliser">Comment l'utiliser<a class="headerlink" href="#comment-lutiliser" title="Permanent link">&para;</a></h2>
+<p>Le thème sombre est activé par des jetons de couleur. Un seul jeton peut servir pour plusieurs éléments. Chaque jeton se voit attribuer 2 valeurs distinctes : une pour la palette du thème clair et une pour la palette du thème sombre.</p>
+<h3 id="ne-pas-melanger-les-themes">Ne pas mélanger les thèmes<a class="headerlink" href="#ne-pas-melanger-les-themes" title="Permanent link">&para;</a></h3>
+<p>Le thème sombre s'applique à toute l'interface utilisateur. Mélanger les thèmes sombre et clair simultanément peut altérer la cohérence visuelle et l'expérience utilisateur.</p>
+<h3 id="option-dans-les-parametres">Option dans les paramètres<a class="headerlink" href="#option-dans-les-parametres" title="Permanent link">&para;</a></h3>
+<p>Il est recommandé d'inclure le thème sombre parmi les préférences du site Web ou de l'application. La méthode la plus courante est de le présenter sous forme de commutateur dans les paramètres utilisateur, accessible par une icône utilitaire dans le menu de navigation principal ou à l'intérieur d'une page de paramètres dédiée.</p>
+<h2 id="correspondances-des-couleurs">Correspondances des couleurs<a class="headerlink" href="#correspondances-des-couleurs" title="Permanent link">&para;</a></h2>
+<p>Le thème sombre utilise les mêmes bases et composants que le thème clair du Système de design gouvernemental, la seule différence réside dans les couleurs.</p>
+<h3 id="arriere-plans">Arrière-plans<a class="headerlink" href="#arriere-plans" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>Thème clair</th>
+<th>Thème sombre</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Blanc #FFFFFF</td>
+<td>Gris 900 #121519</td>
+</tr>
+</tbody>
+</table>
+<h3 id="couleur-du-texte">Couleur du texte<a class="headerlink" href="#couleur-du-texte" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>Thème clair</th>
+<th>Thème sombre</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Bleu foncé #223654</td>
+<td>Gris 150 #D7D8DD</td>
+</tr>
+</tbody>
+</table>
+<h3 id="couleur-principale">Couleur principale<a class="headerlink" href="#couleur-principale" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>Thème clair</th>
+<th>Thème sombre</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Bleu pâle #DAE6F0</td>
+<td>Bleu 800 #162B47</td>
+</tr>
+<tr>
+<td>Bleu clair #4A98D9</td>
+<td>Bleu 500 #0078CC</td>
+</tr>
+<tr>
+<td>Bleu #1472BF</td>
+<td>Bleu 400 #3B95E1</td>
+</tr>
+<tr>
+<td>Bleu PIV #095797</td>
+<td>Bleu 300 #72B2EB</td>
+</tr>
+<tr>
+<td>Bleu moyen #19406C</td>
+<td>Bleu 200 #ADCDEB</td>
+</tr>
+<tr>
+<td>Bleu foncé #223654</td>
+<td>Bleu 150 #C6DBEE</td>
+</tr>
+</tbody>
+</table>
+<h3 id="couleur-daccent">Couleur d'accent<a class="headerlink" href="#couleur-daccent" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>Thème clair</th>
+<th>Thème sombre</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Rose #E58271</td>
+<td>Rouge 350 #F17B6C</td>
+</tr>
+</tbody>
+</table>
+<h3 id="niveaux-de-gris">Niveaux de gris<a class="headerlink" href="#niveaux-de-gris" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>Thème clair</th>
+<th>Thème sombre</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Gris pâle #F1F1F2</td>
+<td>Gris 850 #1C2025</td>
+</tr>
+<tr>
+<td>Gris clair #C5CAD2</td>
+<td>Gris 700 #3B424C</td>
+</tr>
+<tr>
+<td>Gris #8893A2</td>
+<td>Gris 500 #6A7688</td>
+</tr>
+<tr>
+<td>Gris moyen #6B778A</td>
+<td>Gris 400 #8590A8</td>
+</tr>
+<tr>
+<td>Gris foncé #4E5662</td>
+<td>Gris 300 #A7ACBC</td>
+</tr>
+</tbody>
+</table>
+<h3 id="rouges">Rouges<a class="headerlink" href="#rouges" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>Thème clair</th>
+<th>Thème sombre</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Rose pâle #FFDBD6</td>
+<td>Rouge 800 #4F180E</td>
+</tr>
+<tr>
+<td>Rose #E58271</td>
+<td>Rouge 550 #BB3A23</td>
+</tr>
+<tr>
+<td>Rouge #CB381F</td>
+<td>Rouge 400 #F26049</td>
+</tr>
+<tr>
+<td>Rouge foncé #692519</td>
+<td>Rouge 200 #F3BCB6</td>
+</tr>
+</tbody>
+</table>
+<h3 id="verts">Verts<a class="headerlink" href="#verts" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>Thème clair</th>
+<th>Thème sombre</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Vert pâle #D7F0BB</td>
+<td>Vert 800 #1E2F17</td>
+</tr>
+<tr>
+<td>Vert #4F813D</td>
+<td>Vert 400 #6E9C57</td>
+</tr>
+<tr>
+<td>Vert foncé #2C4024</td>
+<td>Vert 200 #B0D493</td>
+</tr>
+</tbody>
+</table>
+<h3 id="jaunes">Jaunes<a class="headerlink" href="#jaunes" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>Thème clair</th>
+<th>Thème sombre</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Jaune pâle #F8E69A</td>
+<td>Jaune 800 #3F240C</td>
+</tr>
+<tr>
+<td>Jaune #E0AD03</td>
+<td>Jaune 650 #6D4512</td>
+</tr>
+<tr>
+<td>Jaune foncé #AD781C</td>
+<td>Jaune 450 #AC7900</td>
+</tr>
+</tbody>
+</table>
+<h3 id="violet">Violet<a class="headerlink" href="#violet" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>Thème clair</th>
+<th>Thème sombre</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Violet #6B4FA1</td>
+<td>Violet 300 #B3A5D4</td>
+</tr>
+</tbody>
+</table>
+<h3 id="ombrages">Ombrages<a class="headerlink" href="#ombrages" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>Thème clair</th>
+<th>Thème sombre</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Élévation 0 — background-color: #FFFFFF; border: 1px solid #C5CAD2</td>
+<td>Élévation 0 — background-color: #121519; border: 1px solid #3B424C</td>
+</tr>
+<tr>
+<td>Élévation 1 — background-color: #FFFFFF; box-shadow: 0px 1px 4px 0px rgba(34,54,84,0.24)</td>
+<td>Élévation 1 — linear-gradient (Bleu 150, 2%) sur #121519; box-shadow: 0px 1px 4px 0px rgba(0,0,0,0.48)</td>
+</tr>
+<tr>
+<td>Élévation 2 — background-color: #FFFFFF; box-shadow: 0px 2px 8px 0px rgba(34,54,84,0.24)</td>
+<td>Élévation 2 — linear-gradient (Bleu 150, 4%) sur #121519; box-shadow: 0px 2px 8px 0px rgba(0,0,0,0.48)</td>
+</tr>
+<tr>
+<td>Élévation 3 — background-color: #FFFFFF; box-shadow: 0px 4px 16px 0px rgba(34,54,84,0.24)</td>
+<td>Élévation 3 — linear-gradient (Bleu 150, 6%) sur #121519; box-shadow: 0px 4px 16px 0px rgba(0,0,0,0.48)</td>
+</tr>
+<tr>
+<td>Élévation 4 — background-color: #FFFFFF; box-shadow: 0px 6px 24px 0px rgba(34,54,84,0.24)</td>
+<td>Élévation 4 — linear-gradient (Bleu 150, 8%) sur #121519; box-shadow: 0px 6px 24px 0px rgba(0,0,0,0.48)</td>
+</tr>
+</tbody>
+</table>
+<p>Dernière mise à jour : 24 novembre 2026</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      © Gouvernement du Québec, 2026
+    </div>
+  
+  
+    Made with
+    <a href="https://zensical.org/" target="_blank" rel="noopener">
+      Zensical
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog" role="status" aria-atomic="true">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      
+      
+        
+        
+      <script id="__config" type="application/json">{"annotate":null,"base":"../../..","features":["search.highlight"],"redirect":null,"search":"../../../assets/javascripts/workers/search.719e0d91.min.js","tags":null,"translations":{"clipboard.copied":"Copié dans le presse-papier","clipboard.copy":"Copier dans le presse-papier","clipboard.error":"Could not copy to clipboard","search.result.more.one":"1 de plus sur cette page","search.result.more.other":"# de plus sur cette page","search.result.none":"Aucun document trouvé","search.result.one":"1 document trouvé","search.result.other":"# documents trouvés","search.result.placeholder":"Taper pour démarrer la recherche","search.result.term.missing":"Non trouvé","select.version":"Sélectionner la version"},"version":null}</script>
+    
+    
+      <script src="../../../assets/javascripts/bundle.3cb411a8.min.js"></script>
+      
+        <script src="../../../javascripts/header.js"></script>
+      
+        <script src="../../../javascripts/footer.js"></script>
+      
+        <script src="../../../javascripts/sidebar.js"></script>
+      
+        <script src="../../../javascripts/language.js"></script>
+      
+    
+  </body>
+</html>

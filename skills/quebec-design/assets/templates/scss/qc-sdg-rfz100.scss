@@ -1,0 +1,7 @@
+// Modèle — qc-sdg-rfz100.scss (racine, root-font-size 100 %)
+// Source : https://github.com/Quebecca/qc_trousse_sdg/tree/main/src/sdg/scss
+// Variante root-font-size 100 % — mutuellement exclusive avec la variante 62,5 %.
+// Ne pas copier en production : utiliser la trousse officielle (dist/css).
+
+@use "qc-sdg-no-grid";
+// imports des bases et composants avec root-font-size 100 %

@@ -1,0 +1,1012 @@
+
+<!doctype html>
+<html lang="fr" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Réplique du site design.quebec.ca&#x2f;design — bases, composants et modèles.">
+      
+      
+      
+        <link rel="canonical" href="https://design-replica.example.com/design/composants/">
+      
+      
+      
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../assets/images/favicon.png">
+      <meta name="generator" content="zensical-0.1.1">
+    
+    
+      
+        <title>Composants - Système de design gouvernemental</title>
+      
+    
+    
+      
+        
+      
+      <link rel="stylesheet" href="../../assets/stylesheets/modern/main.ebb7f775.min.css">
+      
+        
+          
+        
+        <link rel="stylesheet" href="../../assets/stylesheets/modern/palette.b60ce83d.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Open+Sans:300,300i,400,400i,500,500i,700,700i%7CRoboto+Mono:400,400i,700,700i&amp;display=fallback">
+        <style>:root{--md-text-font:"Open Sans";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../../stylesheets/design-system.css">
+    
+    <script>__md_scope=new URL("../..",location),__md_scope.pathname.endsWith("/")||(__md_scope=new URL(__md_scope.pathname+"/",location)),__md_hash=e=>[...e].reduce(((e,t)=>(e<<5)-e+t.charCodeAt(0)),0),__md_get=(e,t=localStorage,_=__md_scope)=>JSON.parse(t.getItem(_.pathname+"."+e)),__md_set=(e,t,_=localStorage,a=__md_scope)=>{try{_.setItem(a.pathname+"."+e,JSON.stringify(t))}catch(e){}},document.documentElement.setAttribute("data-platform",navigator.platform)</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer" aria-hidden="true"></label>
+    <div data-md-component="skip">
+      <a href="#__skip" class="md-skip">
+        Aller au contenu
+      </a>
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="En-tête">
+    <a href="../.." title="Système de design gouvernemental" class="md-header__button md-logo" aria-label="Système de design gouvernemental" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-book-open" viewBox="0 0 24 24"><path d="M12 5v16M20.001 19A2 2 0 0 0 22 17V5a2 2 0 0 0-1.999-2L16 3.002A5 5 0 0 0 12 5a5 5 0 0 0-4-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 1.999 2H8a5 5 0 0 1 4 2 5 5 0 0 1 4-2z"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-menu" viewBox="0 0 24 24"><path d="M4 5h16M4 12h16M4 19h16"/></svg>
+      <span class="md-visually-hidden">Navigation</span>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Système de design gouvernemental
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Composants
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Mode clair"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Mode clair" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Mode sombre"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Mode sombre" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-moon" viewBox="0 0 24 24"><path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-search" viewBox="0 0 24 24"><path d="m21 21-4.34-4.34"/><circle cx="11" cy="11" r="8"/></svg>
+          <span class="md-visually-hidden">Recherche</span>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog" aria-label="Recherche">
+  <button type="button" class="md-search__button">
+    Recherche
+  </button>
+</div>
+      
+    
+    <div class="md-header__source">
+      
+    </div>
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../.." title="Système de design gouvernemental" class="md-nav__button md-logo" aria-label="Système de design gouvernemental" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-book-open" viewBox="0 0 24 24"><path d="M12 5v16M20.001 19A2 2 0 0 0 22 17V5a2 2 0 0 0-1.999-2L16 3.002A5 5 0 0 0 12 5a5 5 0 0 0-4-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 1.999 2H8a5 5 0 0 1 4 2 5 5 0 0 1 4-2z"/></svg>
+
+    </a>
+    Système de design gouvernemental
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Design
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  
+                    
+                    
+                    
+                      
+                    
+                    
+                      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+                      <div class="md-sidebar-button__wrapper">
+                        <label class="md-sidebar-button" for="__toc"></label>
+                      </div>
+                    
+                  
+                  <div class="md-sidebar__inner">
+                    
+
+
+<nav class="md-nav md-nav--secondary" aria-label="Table des matières">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table des matières
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#action" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Action
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Action">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#barre-de-recherche" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Barre de recherche
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#boutons" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Boutons
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#changement-de-langue" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Changement de langue
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#haut-de-page" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Haut de page
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#affichage-de-contenu" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Affichage de contenu
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Affichage de contenu">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#accordeon" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Accordéon
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#affichermasquer" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Afficher/Masquer
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#coordonnees" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Coordonnées
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#date-de-mise-a-jour" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Date de mise à jour
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#feuille" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Feuille
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#infobulle" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Infobulle
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#liste-structuree" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Liste structurée
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#notes" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Notes
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#onglets" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Onglets
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#tableau-de-donnees" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Tableau de données
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#avis-alerte-et-notification" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Avis, alerte et notification
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Avis, alerte et notification">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#alerte-generale" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Alerte générale
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#avis" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Avis
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#banniere-de-temoins-de-navigation" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Bannière de témoins de navigation
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#dialogue-modal" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Dialogue modal
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#notification-contextuelle" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Notification contextuelle
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#pastille" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Pastille
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#formulaire" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Formulaire
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Formulaire">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#bouton-de-selection" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Bouton de sélection
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#bouton-radio" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Bouton radio
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#case-a-cocher" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Case à cocher
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#champ-texte" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Champ texte
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#commutateur" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Commutateur
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#curseur" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Curseur
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#indicateur-de-champ-obligatoire" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Indicateur de champ obligatoire
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#liste-deroulante" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Liste déroulante
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#message-derreur" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Message d'erreur
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#navigation" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Navigation
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Navigation">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#a-consulter-aussi" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        À consulter aussi
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#etiquettes" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Étiquettes
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#fil-dariane" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Fil d'Ariane
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#les-plus-consultes" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Les plus consultés
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#liens-de-navigation" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Liens de navigation
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#liens-sequentiels" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Liens séquentiels
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#liste-de-liens-blocs" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Liste de liens-blocs
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#menu-dancres" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Menu d'ancres
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#pagination" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Pagination
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#tuiles-cliquables" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Tuiles cliquables
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                <a id="__skip" tabindex="-1"></a>
+                
+                  
+
+
+<h1 id="composants">Composants<a class="headerlink" href="#composants" title="Permanent link">&para;</a></h1>
+<p>Les composants sont des blocs réutilisables assurant une présentation et une interaction cohérentes sur toutes les plateformes numériques gouvernementales.</p>
+<p><strong>Dans cette page :</strong> Action · Affichage de contenu · Avis, alerte et notification · Formulaire · Navigation</p>
+<h2 id="action">Action<a class="headerlink" href="#action" title="Permanent link">&para;</a></h2>
+<p>Éléments d'action qui facilitent l'interaction avec notre site, tels que la barre de recherche, les boutons, le changement de langue et le bouton haut de page.</p>
+<h3 id="barre-de-recherche">Barre de recherche<a class="headerlink" href="#barre-de-recherche" title="Permanent link">&para;</a></h3>
+<p>La barre de recherche permet à l'utilisateur d'effectuer des recherches sur un site Web ou une application en saisissant des mots-clés.</p>
+<p><a href="/design/composants/barre-recherche">Voir plus →</a></p>
+<h3 id="boutons">Boutons<a class="headerlink" href="#boutons" title="Permanent link">&para;</a></h3>
+<p>Les boutons indiquent les actions qui peuvent être exécutées sur une page.</p>
+<p><a href="/design/composants/boutons">Voir plus →</a></p>
+<h3 id="changement-de-langue">Changement de langue<a class="headerlink" href="#changement-de-langue" title="Permanent link">&para;</a></h3>
+<p>Le menu de changement de langue est utilisé pour traduire des pages de contenus ou de services dans une langue autre que le français ou l'anglais.</p>
+<p><a href="/design/composants/changement-langue">Voir plus →</a></p>
+<h3 id="haut-de-page">Haut de page<a class="headerlink" href="#haut-de-page" title="Permanent link">&para;</a></h3>
+<p>Le bouton haut de page permet de remonter rapidement au haut de la page.</p>
+<p><a href="/design/composants/haut-de-page">Voir plus →</a></p>
+<h2 id="affichage-de-contenu">Affichage de contenu<a class="headerlink" href="#affichage-de-contenu" title="Permanent link">&para;</a></h2>
+<p>Comment afficher du contenu de manière efficace grâce à des éléments tels que l'accordéon, les coordonnées, les feuilles, les infobulles, les notes et les onglets.</p>
+<h3 id="accordeon">Accordéon<a class="headerlink" href="#accordeon" title="Permanent link">&para;</a></h3>
+<p>L'accordéon permet de réduire temporairement la quantité d'information affichée sur une page.</p>
+<p><a href="/design/composants/accordeon">Voir plus →</a></p>
+<h3 id="affichermasquer">Afficher/Masquer<a class="headerlink" href="#affichermasquer" title="Permanent link">&para;</a></h3>
+<p>Le composant Afficher/masquer dévoile ou cache des informations sur demande, simplifiant l'interface tout en offrant un accès direct aux contenus additionnels.</p>
+<p><a href="/design/composants/afficher-masquer">Voir plus →</a></p>
+<h3 id="coordonnees">Coordonnées<a class="headerlink" href="#coordonnees" title="Permanent link">&para;</a></h3>
+<p>Le bloc de coordonnées sert à présenter le numéro de téléphone, l'adresse, le courriel et les heures d'ouverture d'un lieu ou d'un service.</p>
+<p><a href="/design/composants/coordonnees">Voir plus →</a></p>
+<h3 id="date-de-mise-a-jour">Date de mise à jour<a class="headerlink" href="#date-de-mise-a-jour" title="Permanent link">&para;</a></h3>
+<p>La date de mise à jour est utilisée pour indiquer la dernière date à laquelle le contenu ou les données ont été mis à jour.</p>
+<p><a href="/design/composants/date-mise-a-jour">Voir plus →</a></p>
+<h3 id="feuille">Feuille<a class="headerlink" href="#feuille" title="Permanent link">&para;</a></h3>
+<p>La composante feuille est utilisée en complément d'autres composantes, telles que la note et l'infobulle.</p>
+<p><a href="/design/composants/feuille">Voir plus →</a></p>
+<h3 id="infobulle">Infobulle<a class="headerlink" href="#infobulle" title="Permanent link">&para;</a></h3>
+<p>L'infobulle est utilisée pour fournir des informations contextuelles liées à un élément particulier.</p>
+<p><a href="/design/composants/infobulle">Voir plus →</a></p>
+<h3 id="liste-structuree">Liste structurée<a class="headerlink" href="#liste-structuree" title="Permanent link">&para;</a></h3>
+<p>Une liste structurée sert à organiser et à présenter des informations textuelles de façon ordonnée.</p>
+<p><a href="/design/composants/liste-structuree">Voir plus →</a></p>
+<h3 id="notes">Notes<a class="headerlink" href="#notes" title="Permanent link">&para;</a></h3>
+<p>Les notes apportent un complément d'information sans alourdir le texte.</p>
+<p><a href="/design/composants/notes">Voir plus →</a></p>
+<h3 id="onglets">Onglets<a class="headerlink" href="#onglets" title="Permanent link">&para;</a></h3>
+<p>Les onglets sont utilisés pour regrouper et présenter divers aspects d'un sujet.</p>
+<p><a href="/design/composants/onglets">Voir plus →</a></p>
+<h3 id="tableau-de-donnees">Tableau de données<a class="headerlink" href="#tableau-de-donnees" title="Permanent link">&para;</a></h3>
+<p>Le tableau de données permet d'afficher des informations organisées en lignes et en colonnes.</p>
+<p><a href="/design/composants/tableau-donnees">Voir plus →</a></p>
+<h2 id="avis-alerte-et-notification">Avis, alerte et notification<a class="headerlink" href="#avis-alerte-et-notification" title="Permanent link">&para;</a></h2>
+<p>Comment informer efficacement les visiteurs avec des éléments tels que l'alerte générale, les avis, le dialogue modal et la notification contextuelle.</p>
+<h3 id="alerte-generale">Alerte générale<a class="headerlink" href="#alerte-generale" title="Permanent link">&para;</a></h3>
+<p>L'alerte générale sert aux avertissements et messages de haute importance qui touchent l'ensemble de la population ou la grande majorité.</p>
+<p><a href="/design/composants/alerte-generale">Voir plus →</a></p>
+<h3 id="avis">Avis<a class="headerlink" href="#avis" title="Permanent link">&para;</a></h3>
+<p>Les avis sont des messages contextuels qui peuvent s'afficher sur une page ou sur plusieurs pages d'un même sujet.</p>
+<p><a href="/design/composants/avis">Voir plus →</a></p>
+<h3 id="banniere-de-temoins-de-navigation">Bannière de témoins de navigation<a class="headerlink" href="#banniere-de-temoins-de-navigation" title="Permanent link">&para;</a></h3>
+<p>Les témoins de navigation (cookies) sont de petits fichiers texte placés dans un navigateur par un site Web. La gestion des témoins de navigation est primordiale.</p>
+<p><a href="/design/composants/banniere-temoins">Voir plus →</a></p>
+<h3 id="dialogue-modal">Dialogue modal<a class="headerlink" href="#dialogue-modal" title="Permanent link">&para;</a></h3>
+<p>Le dialogue modal est une boîte qui se superpose au contenu de la page à la suite d'une action déclenchée directement par l'utilisateur. Il sert à communiquer de l'information contextuelle.</p>
+<p><a href="/design/composants/dialogue-modal">Voir plus →</a></p>
+<h3 id="notification-contextuelle">Notification contextuelle<a class="headerlink" href="#notification-contextuelle" title="Permanent link">&para;</a></h3>
+<p>La notification contextuelle affiche un message temporaire qui apparaît à la suite d'une interaction humaine.</p>
+<p><a href="/design/composants/notification-contextuelle">Voir plus →</a></p>
+<h3 id="pastille">Pastille<a class="headerlink" href="#pastille" title="Permanent link">&para;</a></h3>
+<p>Les pastilles sont utilisées pour indiquer des états ou des catégories associées à un élément.</p>
+<p><a href="/design/composants/pastille">Voir plus →</a></p>
+<h2 id="formulaire">Formulaire<a class="headerlink" href="#formulaire" title="Permanent link">&para;</a></h2>
+<p>Les formulaires simplifient la saisie de données avec des composants tels que boutons de sélection, cases à cocher, champs de texte, etc.</p>
+<h3 id="bouton-de-selection">Bouton de sélection<a class="headerlink" href="#bouton-de-selection" title="Permanent link">&para;</a></h3>
+<p>Les boutons de sélection fonctionnent comme un bouton radio ou comme une case à cocher. La tuile entière est cliquable.</p>
+<p><a href="/design/composants/bouton-selection">Voir plus →</a></p>
+<h3 id="bouton-radio">Bouton radio<a class="headerlink" href="#bouton-radio" title="Permanent link">&para;</a></h3>
+<p>Le bouton radio, ou case d'option, permet de choisir une seule option dans une liste.</p>
+<p><a href="/design/composants/bouton-radio">Voir plus →</a></p>
+<h3 id="case-a-cocher">Case à cocher<a class="headerlink" href="#case-a-cocher" title="Permanent link">&para;</a></h3>
+<p>La case à cocher permet de sélectionner une ou plusieurs options dans une liste.</p>
+<p><a href="/design/composants/case-a-cocher">Voir plus →</a></p>
+<h3 id="champ-texte">Champ texte<a class="headerlink" href="#champ-texte" title="Permanent link">&para;</a></h3>
+<p>Le champ texte est un espace dans lequel est saisie une information qui tient sur une ou plusieurs lignes de texte.</p>
+<p><a href="/design/composants/champ-texte">Voir plus →</a></p>
+<h3 id="commutateur">Commutateur<a class="headerlink" href="#commutateur" title="Permanent link">&para;</a></h3>
+<p>Le commutateur permet de basculer entre deux états opposés (actif ou inactif).</p>
+<p><a href="/design/composants/commutateur">Voir plus →</a></p>
+<h3 id="curseur">Curseur<a class="headerlink" href="#curseur" title="Permanent link">&para;</a></h3>
+<p>Le curseur permet de définir une valeur numérique située entre deux valeurs prédéterminées.</p>
+<p><a href="/design/composants/curseur">Voir plus →</a></p>
+<h3 id="indicateur-de-champ-obligatoire">Indicateur de champ obligatoire<a class="headerlink" href="#indicateur-de-champ-obligatoire" title="Permanent link">&para;</a></h3>
+<p>L'indicateur de champ obligatoire précise qu'un ou des éléments doivent être remplis obligatoirement pour la réussite de la tâche.</p>
+<p><a href="/design/composants/indicateur-obligatoire">Voir plus →</a></p>
+<h3 id="liste-deroulante">Liste déroulante<a class="headerlink" href="#liste-deroulante" title="Permanent link">&para;</a></h3>
+<p>La liste déroulante permet de sélectionner une ou plusieurs options contenues dans une liste.</p>
+<p><a href="/design/composants/liste-deroulante">Voir plus →</a></p>
+<h3 id="message-derreur">Message d'erreur<a class="headerlink" href="#message-derreur" title="Permanent link">&para;</a></h3>
+<p>Dans un formulaire, un message d'erreur permet d'identifier les éléments de formulaire erronés et d'indiquer le correctif à appliquer.</p>
+<p><a href="/design/composants/message-erreur">Voir plus →</a></p>
+<h2 id="navigation">Navigation<a class="headerlink" href="#navigation" title="Permanent link">&para;</a></h2>
+<p>La navigation offre des outils pour une navigation fluide et l'accès rapide à l'information sur les sites et services en ligne.</p>
+<h3 id="a-consulter-aussi">À consulter aussi<a class="headerlink" href="#a-consulter-aussi" title="Permanent link">&para;</a></h3>
+<p>Le bloc À consulter aussi propose des éléments d'information qui complètent le contenu principal.</p>
+<p><a href="/design/composants/a-consulter-aussi">Voir plus →</a></p>
+<h3 id="etiquettes">Étiquettes<a class="headerlink" href="#etiquettes" title="Permanent link">&para;</a></h3>
+<p>L'étiquette est un élément interactif permettant d'indiquer une sélection ou de mettre en évidence un lien.</p>
+<p><a href="/design/composants/etiquette">Voir plus →</a></p>
+<h3 id="fil-dariane">Fil d'Ariane<a class="headerlink" href="#fil-dariane" title="Permanent link">&para;</a></h3>
+<p>Le fil d'Ariane permet de se situer dans la structure d'un site.</p>
+<p><a href="/design/composants/fil-d-ariane">Voir plus →</a></p>
+<h3 id="les-plus-consultes">Les plus consultés<a class="headerlink" href="#les-plus-consultes" title="Permanent link">&para;</a></h3>
+<p>Le composant permet de rediriger l'utilisateur vers d'autres pages pertinentes en lien avec le contenu de la page actuelle.</p>
+<p><a href="/design/composants/plus-consultes">Voir plus →</a></p>
+<h3 id="liens-de-navigation">Liens de navigation<a class="headerlink" href="#liens-de-navigation" title="Permanent link">&para;</a></h3>
+<p>Les liens de navigation permettent d'accéder à des pages d'un niveau inférieur ou supérieur à la page active. Il existe le lien de retour et le lien « Voir plus ».</p>
+<p><a href="/design/composants/liens-navigation">Voir plus →</a></p>
+<h3 id="liens-sequentiels">Liens séquentiels<a class="headerlink" href="#liens-sequentiels" title="Permanent link">&para;</a></h3>
+<p>Les liens séquentiels sont des liens permettant de naviguer vers une page de contenu suivante ou précédente.</p>
+<p><a href="/design/composants/liens-sequentiels">Voir plus →</a></p>
+<h3 id="liste-de-liens-blocs">Liste de liens-blocs<a class="headerlink" href="#liste-de-liens-blocs" title="Permanent link">&para;</a></h3>
+<p>Les listes de liens-blocs comportent une série d'hyperliens mis en valeur.</p>
+<p><a href="/design/composants/liste-liens-blocs">Voir plus →</a></p>
+<h3 id="menu-dancres">Menu d'ancres<a class="headerlink" href="#menu-dancres" title="Permanent link">&para;</a></h3>
+<p>Le menu d'ancres est un élément de navigation interne qui permet aux utilisateurs de naviguer rapidement vers différentes sections d'une page Web.</p>
+<p><a href="/design/composants/menu-ancres">Voir plus →</a></p>
+<h3 id="pagination">Pagination<a class="headerlink" href="#pagination" title="Permanent link">&para;</a></h3>
+<p>La pagination, en divisant le contenu en pages, simplifie la gestion des données volumineuses tout en facilitant la navigation.</p>
+<p><a href="/design/composants/pagination">Voir plus →</a></p>
+<h3 id="tuiles-cliquables">Tuiles cliquables<a class="headerlink" href="#tuiles-cliquables" title="Permanent link">&para;</a></h3>
+<p>Les tuiles cliquables sont des éléments de navigation mis en évidence.</p>
+<p><a href="/design/composants/tuiles-cliquables">Voir plus →</a></p>
+<p>Dernière mise à jour : 21 septembre 2026</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      © Gouvernement du Québec, 2026
+    </div>
+  
+  
+    Made with
+    <a href="https://zensical.org/" target="_blank" rel="noopener">
+      Zensical
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog" role="status" aria-atomic="true">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      
+      
+        
+        
+      <script id="__config" type="application/json">{"annotate":null,"base":"../..","features":["search.highlight"],"redirect":null,"search":"../../assets/javascripts/workers/search.719e0d91.min.js","tags":null,"translations":{"clipboard.copied":"Copié dans le presse-papier","clipboard.copy":"Copier dans le presse-papier","clipboard.error":"Could not copy to clipboard","search.result.more.one":"1 de plus sur cette page","search.result.more.other":"# de plus sur cette page","search.result.none":"Aucun document trouvé","search.result.one":"1 document trouvé","search.result.other":"# documents trouvés","search.result.placeholder":"Taper pour démarrer la recherche","search.result.term.missing":"Non trouvé","select.version":"Sélectionner la version"},"version":null}</script>
+    
+    
+      <script src="../../assets/javascripts/bundle.3cb411a8.min.js"></script>
+      
+        <script src="../../javascripts/header.js"></script>
+      
+        <script src="../../javascripts/footer.js"></script>
+      
+        <script src="../../javascripts/sidebar.js"></script>
+      
+        <script src="../../javascripts/language.js"></script>
+      
+    
+  </body>
+</html>

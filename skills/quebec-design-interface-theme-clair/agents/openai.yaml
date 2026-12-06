@@ -1,5 +1,0 @@
-interface:
-  display_name: "Interface theme clair"
-  short_description: "Concevoir une interface alignee sur le theme clair"
-  brand_color: "#8B6B10"
-  default_prompt: "Utilise $quebec-design-interface-theme-clair pour cadrer ou corriger une interface dans le theme clair du depot."

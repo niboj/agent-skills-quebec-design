@@ -1,0 +1,903 @@
+
+<!doctype html>
+<html lang="fr" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Réplique du site design.quebec.ca&#x2f;design — bases, composants et modèles.">
+      
+      
+      
+        <link rel="canonical" href="https://design-replica.example.com/design/composants/champ-texte/">
+      
+      
+      
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../../assets/images/favicon.png">
+      <meta name="generator" content="zensical-0.1.1">
+    
+    
+      
+        <title>Champ texte - Système de design gouvernemental</title>
+      
+    
+    
+      
+        
+      
+      <link rel="stylesheet" href="../../../assets/stylesheets/modern/main.ebb7f775.min.css">
+      
+        
+          
+        
+        <link rel="stylesheet" href="../../../assets/stylesheets/modern/palette.b60ce83d.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Open+Sans:300,300i,400,400i,500,500i,700,700i%7CRoboto+Mono:400,400i,700,700i&amp;display=fallback">
+        <style>:root{--md-text-font:"Open Sans";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../../../stylesheets/design-system.css">
+    
+    <script>__md_scope=new URL("../../..",location),__md_scope.pathname.endsWith("/")||(__md_scope=new URL(__md_scope.pathname+"/",location)),__md_hash=e=>[...e].reduce(((e,t)=>(e<<5)-e+t.charCodeAt(0)),0),__md_get=(e,t=localStorage,_=__md_scope)=>JSON.parse(t.getItem(_.pathname+"."+e)),__md_set=(e,t,_=localStorage,a=__md_scope)=>{try{_.setItem(a.pathname+"."+e,JSON.stringify(t))}catch(e){}},document.documentElement.setAttribute("data-platform",navigator.platform)</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer" aria-hidden="true"></label>
+    <div data-md-component="skip">
+      <a href="#__skip" class="md-skip">
+        Aller au contenu
+      </a>
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="En-tête">
+    <a href="../../.." title="Système de design gouvernemental" class="md-header__button md-logo" aria-label="Système de design gouvernemental" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-book-open" viewBox="0 0 24 24"><path d="M12 5v16M20.001 19A2 2 0 0 0 22 17V5a2 2 0 0 0-1.999-2L16 3.002A5 5 0 0 0 12 5a5 5 0 0 0-4-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 1.999 2H8a5 5 0 0 1 4 2 5 5 0 0 1 4-2z"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-menu" viewBox="0 0 24 24"><path d="M4 5h16M4 12h16M4 19h16"/></svg>
+      <span class="md-visually-hidden">Navigation</span>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Système de design gouvernemental
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Champ texte
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Mode clair"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Mode clair" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Mode sombre"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Mode sombre" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-moon" viewBox="0 0 24 24"><path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-search" viewBox="0 0 24 24"><path d="m21 21-4.34-4.34"/><circle cx="11" cy="11" r="8"/></svg>
+          <span class="md-visually-hidden">Recherche</span>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog" aria-label="Recherche">
+  <button type="button" class="md-search__button">
+    Recherche
+  </button>
+</div>
+      
+    
+    <div class="md-header__source">
+      
+    </div>
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../../.." title="Système de design gouvernemental" class="md-nav__button md-logo" aria-label="Système de design gouvernemental" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-book-open" viewBox="0 0 24 24"><path d="M12 5v16M20.001 19A2 2 0 0 0 22 17V5a2 2 0 0 0-1.999-2L16 3.002A5 5 0 0 0 12 5a5 5 0 0 0-4-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 1.999 2H8a5 5 0 0 1 4 2 5 5 0 0 1 4-2z"/></svg>
+
+    </a>
+    Système de design gouvernemental
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Design
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  
+                    
+                    
+                    
+                      
+                    
+                    
+                      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+                      <div class="md-sidebar-button__wrapper">
+                        <label class="md-sidebar-button" for="__toc"></label>
+                      </div>
+                    
+                  
+                  <div class="md-sidebar__inner">
+                    
+
+
+<nav class="md-nav md-nav--secondary" aria-label="Table des matières">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table des matières
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#variantes-disponibles" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Variantes disponibles
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#quand-lutiliser" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Quand l’utiliser
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#quand-ne-pas-lutiliser" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Quand ne pas l’utiliser
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#anatomie" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Anatomie
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#contenus" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Contenus
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Contenus">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#champ-texte-complet" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Champ texte (complet)
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#libelle" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Libellé
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#precision" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Précision
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#espace-reserve-placeholder" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Espace réservé (placeholder)
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#indicateur-du-nombre-de-caracteres-restants-champ-multiligne" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Indicateur du nombre de caractères restants (champ multiligne)
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#gestion-des-erreurs" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Gestion des erreurs
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#conseils-supplementaires" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Conseils supplémentaires
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#composition" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Composition
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Composition">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#champ-texte-complet_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Champ texte (complet)
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#libelle-et-precision" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Libellé et précision
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#zone-de-saisie-de-texte-champ-texte-dune-seule-ligne" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Zone de saisie de texte (champ texte d’une seule ligne)
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#zone-de-saisie-de-texte-champ-texte-multiligne" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Zone de saisie de texte (champ texte multiligne)
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#indicateur-du-nombre-de-caracteres-restants-champ-multiligne_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Indicateur du nombre de caractères restants (champ multiligne)
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#messages-derreur" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Messages d’erreur
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#comportements" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Comportements
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Comportements">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#fonctionnel" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Fonctionnel
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#accessibilite" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Accessibilité
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#interaction" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Interaction
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Interaction">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#souris" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Souris
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#clavier" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Clavier
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#mises-a-jour" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Mises à jour
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Mises à jour">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#statut-de-disponibilite" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Statut de disponibilité
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#suivi-des-changements-passes" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Suivi des changements passés
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                <a id="__skip" tabindex="-1"></a>
+                
+                  
+
+
+<h1 id="champ-texte">Champ texte<a class="headerlink" href="#champ-texte" title="Permanent link">&para;</a></h1>
+<p>Le champ texte est un élément de formulaire permettant la saisie libre d’une valeur textuelle. Il se décline en deux types selon la quantité d’information attendue : une seule ligne pour les réponses courtes et prévisibles, multiligne pour les réponses longues ou non structurées.</p>
+<h2 id="variantes-disponibles">Variantes disponibles<a class="headerlink" href="#variantes-disponibles" title="Permanent link">&para;</a></h2>
+<p>Le champ texte se décline en 2 variantes :
+- Champ texte d’une seule ligne
+- Champ texte multiligne</p>
+<h2 id="quand-lutiliser">Quand l’utiliser<a class="headerlink" href="#quand-lutiliser" title="Permanent link">&para;</a></h2>
+<p>Utiliser un champ texte lorsque la réponse attendue est une valeur textuelle libre, impossible à choisir dans une liste prédéfinie.
+- Privilégier le champ d’une seule ligne pour les réponses courtes et prévisibles (prénom, code postal, adresse courriel).
+- Privilégier le champ texte multiligne lorsque la réponse peut varier en longueur et nécessiter plusieurs lignes (commentaires, descriptions, messages).</p>
+<h2 id="quand-ne-pas-lutiliser">Quand ne pas l’utiliser<a class="headerlink" href="#quand-ne-pas-lutiliser" title="Permanent link">&para;</a></h2>
+<p>Ne pas utiliser le champ texte lorsque les réponses possibles sont connues et en nombre limité. Utiliser plutôt :
+- les boutons radio pour un choix unique parmi moins de cinq options ;
+- les cases à cocher pour des choix multiples ;
+- la liste déroulante pour un choix unique ou multiples parmi cinq options ou plus ;
+- le curseur pour une valeur numérique comprise dans une plage définie.</p>
+<h2 id="anatomie">Anatomie<a class="headerlink" href="#anatomie" title="Permanent link">&para;</a></h2>
+<ul>
+<li>Libellé (avec ou sans indicateur de champ obligatoire)</li>
+<li>Précision (facultatif)</li>
+<li>Zone de saisie de texte</li>
+<li>Espace réservé (placeholder)</li>
+<li>Valeur</li>
+<li>Poignée de redimensionnement</li>
+<li>Indicateur du nombre de caractères restants</li>
+</ul>
+<h2 id="contenus">Contenus<a class="headerlink" href="#contenus" title="Permanent link">&para;</a></h2>
+<h3 id="champ-texte-complet">Champ texte (complet)<a class="headerlink" href="#champ-texte-complet" title="Permanent link">&para;</a></h3>
+<p>La largeur du champ doit être adaptée à la réponse requise, selon les formats disponibles :
+- <strong>Champ extra-large</strong> : jusqu’à ~110 caractères. Contenu textuel long comme l’objet d’une demande, le titre d’un document, le nom d’un programme gouvernemental, etc.
+- <strong>Champ large</strong> : jusqu’à ~70 caractères. Adresses municipales ou postales complètes (ex. : 2525, boulevard Laurier, Québec) ou adresses courriel (ex. : <a href="&#109;&#97;&#105;&#108;&#116;&#111;&#58;&#112;&#114;&#101;&#110;&#111;&#109;&#46;&#110;&#111;&#109;&#64;&#111;&#114;&#103;&#97;&#110;&#105;&#115;&#97;&#116;&#105;&#111;&#110;&#46;&#103;&#111;&#117;&#118;&#46;&#113;&#99;&#46;&#99;&#97;">&#112;&#114;&#101;&#110;&#111;&#109;&#46;&#110;&#111;&#109;&#64;&#111;&#114;&#103;&#97;&#110;&#105;&#115;&#97;&#116;&#105;&#111;&#110;&#46;&#103;&#111;&#117;&#118;&#46;&#113;&#99;&#46;&#99;&#97;</a>).
+- <strong>Champ moyen</strong> : jusqu’à ~35 caractères. Nom ou prénom, numéro de téléphone avec poste (ex. : 514 123-4567, poste 4521).
+- <strong>Champ petit</strong> : jusqu’à ~20 caractères. Code postal ou date (ex. : AAAA-MM-JJ).
+- <strong>Champ extra-petit</strong> : jusqu’à ~8 caractères. Données courtes comme l’âge, un numéro de poste ou de bureau/appartement (ex. : RC-04) ou une heure (ex. : 8 h 30).
+- <strong>Champ multiligne</strong> : grand nombre de caractères. Descriptions, commentaires ou tout contenu textuel long, pouvant s’étendre sur plusieurs phrases ou paragraphes.</p>
+<h3 id="libelle">Libellé<a class="headerlink" href="#libelle" title="Permanent link">&para;</a></h3>
+<p>Le libellé doit être clair, concis, informatif et toujours visible. Les signes de ponctuation en fin de libellé sont à éviter (pas de deux-points ni de point final).
+- Correct : Numéro d’assurance sociale → À éviter : NAS (abréviation)
+- Correct : Date de naissance → À éviter : Date (trop vague)
+- Correct : Numéro de téléphone principal → À éviter : Veuillez entrer votre numéro de téléphone principal (trop long, commence par un verbe)</p>
+<p>Il ne doit jamais être remplacé par un texte d’espace réservé. Le libellé peut être accompagné d’un indicateur de champ obligatoire.</p>
+<p>Pour un champ en lecture seule, le libellé doit être complété par la mention « , en lecture seule », par exemple « Numéro de dossier, en lecture seule ». Cette mention explicite ne repose pas sur un indice visuel seul et satisfait aux exigences d’accessibilité.</p>
+<h3 id="precision">Précision<a class="headerlink" href="#precision" title="Permanent link">&para;</a></h3>
+<p>La précision est une information facultative placée sous le libellé pour clarifier le type de contenu attendu. Elle ne doit pas répéter le libellé ni servir d’instruction générale.</p>
+<p>Lorsque le format attendu contient des caractères difficiles à distinguer à l’oreille (majuscules, chiffres, tirets, espaces), la précision doit comporter deux versions :
+- une précision visuelle, masquée aux technologies d’assistance (aria-hidden="true") ;
+- une précision vocale en langage naturel, masquée visuellement (qc-sr-only).</p>
+<p>Exemples :
+- Libellé : Date de naissance → Précision visuelle : Format : AAAA-MM-JJ → Précision vocale : Format : 4 chiffres pour l’année, 2 pour le mois, 2 pour le jour, séparés par des tirets
+- Libellé : Code postal → Précision visuelle : Format : H2X 3X2 → Précision vocale : 6 caractères : lettre, chiffre, lettre, espace, chiffre, lettre, chiffre
+- Libellé : Numéro de téléphone → Précision visuelle : Format : 418 123-4567 → Précision vocale : 10 chiffres avec indicatif régional
+- Libellé : Numéro d’assurance maladie (RAMQ) → Précision visuelle : Format : TREP 1234 5678 → Précision vocale : 4 lettres suivies de 8 chiffres
+- Libellé : Code permanent → Précision visuelle : Format : TREP12345678 → Précision vocale : 4 lettres suivies de 8 chiffres</p>
+<h3 id="espace-reserve-placeholder">Espace réservé (placeholder)<a class="headerlink" href="#espace-reserve-placeholder" title="Permanent link">&para;</a></h3>
+<p>L’espace réservé peut contenir un exemple de valeur valide (ex. : « Exemple : <a href="&#109;&#97;&#105;&#108;&#116;&#111;&#58;&#106;&#101;&#97;&#110;&#46;&#116;&#114;&#101;&#109;&#98;&#108;&#97;&#121;&#64;&#99;&#111;&#117;&#114;&#114;&#105;&#101;&#108;&#46;&#99;&#111;&#109;">&#106;&#101;&#97;&#110;&#46;&#116;&#114;&#101;&#109;&#98;&#108;&#97;&#121;&#64;&#99;&#111;&#117;&#114;&#114;&#105;&#101;&#108;&#46;&#99;&#111;&#109;</a> »). Il ne doit pas contenir d’instructions essentielles à la complétion du champ, car il disparaît à la saisie et n’est pas toujours lu par les technologies d’assistance. Il ne doit pas répéter le contenu de la précision.</p>
+<p>L’espace réservé doit toujours être précédé de « Exemple : » afin d’éviter qu’il soit confondu avec une valeur pré-remplie, tant visuellement qu’à l’oreille.</p>
+<h3 id="indicateur-du-nombre-de-caracteres-restants-champ-multiligne">Indicateur du nombre de caractères restants (champ multiligne)<a class="headerlink" href="#indicateur-du-nombre-de-caracteres-restants-champ-multiligne" title="Permanent link">&para;</a></h3>
+<p>L’indicateur est affiché dynamiquement sous les champs multiligne. Il précise le nombre de caractères restants ou en trop selon le contexte :
+- État normal : 432 caractères restants
+- État d’erreur : 5 caractères en trop</p>
+<p>Le texte annoncé par les lecteurs d’écran doit être sobre : préférer « 432 restants » à « Il vous reste 432 caractères ». Lorsque la limite est dépassée, annoncer « 5 caractères en trop » satisfait les exigences en accessibilité.</p>
+<h3 id="gestion-des-erreurs">Gestion des erreurs<a class="headerlink" href="#gestion-des-erreurs" title="Permanent link">&para;</a></h3>
+<p>Un message d’erreur s’affiche sous le champ concerné lorsque la validation échoue. Le message doit être explicite. Exemples :
+- Champ obligatoire vide : « Ce champ est obligatoire. »
+- Format invalide : « Le format de l’adresse courriel saisie n’est pas valide. »
+- Nombre de caractères dépassé : « Le texte ne peut pas dépasser 500 caractères. »</p>
+<h3 id="conseils-supplementaires">Conseils supplémentaires<a class="headerlink" href="#conseils-supplementaires" title="Permanent link">&para;</a></h3>
+<p>Il faut éviter d’ajouter des informations superflues entre les champs texte d’un formulaire pour une expérience utilisateur fluide.</p>
+<h2 id="composition">Composition<a class="headerlink" href="#composition" title="Permanent link">&para;</a></h2>
+<h3 id="champ-texte-complet_1">Champ texte (complet)<a class="headerlink" href="#champ-texte-complet_1" title="Permanent link">&para;</a></h3>
+<ul>
+<li><strong>Positionnement et alignement</strong> : les champs texte sont placés les uns au-dessus des autres par défaut. Dans le format bureau, deux champs peuvent être placés côte à côte seulement s’ils sont complémentaires.</li>
+<li><strong>Espacements</strong> : l’espacement vertical entre la zone de saisie d’un champ et le libellé du champ immédiatement suivant est de 32 px. Une gouttière de 32 px doit se trouver entre les champs placés sur une même ligne.</li>
+</ul>
+<h3 id="libelle-et-precision">Libellé et précision<a class="headerlink" href="#libelle-et-precision" title="Permanent link">&para;</a></h3>
+<p>Dimensions : le libellé et la précision peuvent être plus larges que la zone de saisie de texte, sans toutefois dépasser 825 px.</p>
+<h3 id="zone-de-saisie-de-texte-champ-texte-dune-seule-ligne">Zone de saisie de texte (champ texte d’une seule ligne)<a class="headerlink" href="#zone-de-saisie-de-texte-champ-texte-dune-seule-ligne" title="Permanent link">&para;</a></h3>
+<p>Dimensions : la largeur du champ texte peut varier entre cinq grandeurs selon les besoins. Les formats de largeur disponibles sont documentés dans la section Contenus.</p>
+<h3 id="zone-de-saisie-de-texte-champ-texte-multiligne">Zone de saisie de texte (champ texte multiligne)<a class="headerlink" href="#zone-de-saisie-de-texte-champ-texte-multiligne" title="Permanent link">&para;</a></h3>
+<p>Dimensions : hauteur minimale de 56 px (~2 lignes). Hauteur maximale recommandée : 284 px. Sa largeur est extra-large.</p>
+<h3 id="indicateur-du-nombre-de-caracteres-restants-champ-multiligne_1">Indicateur du nombre de caractères restants (champ multiligne)<a class="headerlink" href="#indicateur-du-nombre-de-caracteres-restants-champ-multiligne_1" title="Permanent link">&para;</a></h3>
+<ul>
+<li><strong>Positionnement et alignement</strong> : aligné à droite du champ texte multiligne.</li>
+<li><strong>Dimensions</strong> : il occupe la même largeur que le champ multiligne auquel il est associé.</li>
+</ul>
+<h3 id="messages-derreur">Messages d’erreur<a class="headerlink" href="#messages-derreur" title="Permanent link">&para;</a></h3>
+<ul>
+<li><strong>Message d’erreur sur un champ obligatoire</strong> : voir la page « Message d’erreur ».</li>
+<li><strong>Message d’erreur concernant le nombre de caractères restants</strong> : positionnement sous le champ texte multiligne, en remplacement de l’indicateur du nombre de caractères restants.</li>
+</ul>
+<h2 id="comportements">Comportements<a class="headerlink" href="#comportements" title="Permanent link">&para;</a></h2>
+<h3 id="fonctionnel">Fonctionnel<a class="headerlink" href="#fonctionnel" title="Permanent link">&para;</a></h3>
+<ul>
+<li><strong>Validation</strong> : la validation se déclenche de préférence lorsque le champ perd le focus, jamais pendant la saisie active.</li>
+<li><strong>Débordement</strong> : champ d’une seule ligne — en cas de contenu trop long, le texte peut défiler horizontalement dans la zone de saisie de texte lors du déplacement du curseur. Champ multiligne — si le contenu dépasse la zone verticale, l’utilisateur peut ajuster la taille avec la poignée de redimensionnement ou faire défiler verticalement le contenu.</li>
+<li><strong>Champ désactivé</strong> : ne peut pas recevoir le focus, ne déclenche aucune validation et sa valeur n’est pas soumise avec le formulaire.</li>
+<li><strong>Champ en lecture seule</strong> : peut recevoir le focus et sa valeur est soumise avec le formulaire. La saisie est bloquée : l’utilisateur peut sélectionner et copier le contenu, mais ne peut pas le modifier.</li>
+</ul>
+<h3 id="accessibilite">Accessibilité<a class="headerlink" href="#accessibilite" title="Permanent link">&para;</a></h3>
+<ul>
+<li><strong>Libellé</strong> : doit être explicitement lié au champ (for/id ou aria-labelledby). L’indicateur de champ obligatoire doit être visible et programmatique (aria-required).</li>
+<li><strong>Précision</strong> : peut être associée au champ via aria-describedby.</li>
+<li><strong>Zone de saisie de texte</strong> : type de clavier adapté (type="email" pour un courriel).</li>
+<li><strong>Espace réservé (placeholder)</strong> : disparaît dès que l’utilisateur saisit du texte.</li>
+<li><strong>Valeur</strong> : si une valeur est pré-remplie, elle doit être validée et modifiable si nécessaire.</li>
+<li><strong>Messages d’erreur</strong> : liés par aria-describedby.</li>
+<li><strong>Indicateur du nombre de caractères restants</strong> : doit mettre à jour le compte de manière dynamique. Lorsque le nombre maximal de caractères est dépassé, l’indicateur bascule en état d’erreur et affiche le nombre de caractères excédentaires. Rendu avec aria-live="polite" ; la mise à jour doit être différée d’environ 1 000 ms après la dernière saisie (debounce). Un message d’erreur complémentaire peut s’afficher sous l’indicateur si une validation à l’envoi est configurée.</li>
+</ul>
+<h2 id="interaction">Interaction<a class="headerlink" href="#interaction" title="Permanent link">&para;</a></h2>
+<h3 id="souris">Souris<a class="headerlink" href="#souris" title="Permanent link">&para;</a></h3>
+<ul>
+<li>Cliquer dans la zone de saisie pour y placer le curseur.</li>
+<li>Double-cliquer pour sélectionner un mot ; triple-cliquer pour tout sélectionner.</li>
+<li>Cliquer et glisser pour sélectionner une portion de texte.</li>
+<li>Clic droit pour ouvrir le menu contextuel du navigateur.</li>
+<li>Cliquer en dehors du champ pour retirer le focus et déclencher la validation.</li>
+<li>Champ texte multiligne uniquement : cliquer et glisser la poignée en bas à droite pour ajuster la hauteur du champ.</li>
+<li>Survoler un champ désactivé affiche le curseur not-allowed ; aucune interaction n’est possible.</li>
+<li>Cliquer dans un champ en lecture seule place le curseur dans le texte et permet la sélection, mais pas la saisie.</li>
+</ul>
+<h3 id="clavier">Clavier<a class="headerlink" href="#clavier" title="Permanent link">&para;</a></h3>
+<ul>
+<li>Tab/Shift + Tab : naviguer vers le champ suivant ou précédent.</li>
+<li>Touches directionnelles : déplacer le curseur caractère par caractère (gauche, droite) ou ligne par ligne (haut, bas dans un champ multiligne).</li>
+<li>Ctrl + touches directionnelles : déplacer le curseur mot par mot.</li>
+<li>Début/Fin : aller au début ou à la fin du contenu.</li>
+<li>Shift + touches directionnelles : étendre la sélection.</li>
+<li>Ctrl + A/C/X/V/Z : sélectionner tout, copier, couper, coller, annuler.</li>
+<li>Suppr/Retour arrière : supprimer le caractère suivant ou précédent.</li>
+<li>Champ texte d’une seule ligne uniquement : Entrée soumet le formulaire si configuré en ce sens.</li>
+<li>Champ texte multiligne uniquement : Entrée insère un saut de ligne (ne soumet pas le formulaire).</li>
+<li>Un champ désactivé est ignoré lors de la navigation par Tab.</li>
+<li>Un champ en lecture seule est atteignable par Tab ; le contenu peut être sélectionné avec Shift + touches directionnelles et copié avec Ctrl + C.</li>
+</ul>
+<h2 id="mises-a-jour">Mises à jour<a class="headerlink" href="#mises-a-jour" title="Permanent link">&para;</a></h2>
+<h3 id="statut-de-disponibilite">Statut de disponibilité<a class="headerlink" href="#statut-de-disponibilite" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>Emplacement</th>
+<th>Statut</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Trousse de design Adobe XD</td>
+<td>Disponible</td>
+</tr>
+<tr>
+<td>Trousse de design Figma</td>
+<td>Disponible</td>
+</tr>
+<tr>
+<td>Trousse de développement</td>
+<td>Disponible</td>
+</tr>
+<tr>
+<td>Québec.ca (TYPO3)</td>
+<td>Disponible sur demande</td>
+</tr>
+</tbody>
+</table>
+<h3 id="suivi-des-changements-passes">Suivi des changements passés<a class="headerlink" href="#suivi-des-changements-passes" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>Date</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>16 septembre 2026</td>
+<td>Remplacement des icônes Linearicons par les icônes Material Symbols</td>
+</tr>
+<tr>
+<td>2 juillet 2026</td>
+<td>- Accessibilité pour lecteurs d’écran : ajout de formulations vocales en langage naturel.<br>- Nouveaux états : documentation des champs désactivé et lecture seule.<br>- Règles de rédaction : consignes renforcées pour libellés, espaces réservés et messages d’erreur explicites.<br>- Largeurs orientées contenu : formats définis par capacité en caractères et cas d’usage plutôt que par pixels.<br>- Interactions détaillées : enrichissement des comportements souris/clavier.<br>- Gestion des erreurs enrichie : exemples de messages par type d’erreur et bascule de l’indicateur en état d’erreur.</td>
+</tr>
+<tr>
+<td>8 septembre 2025</td>
+<td>Modification des dimensions de champs</td>
+</tr>
+<tr>
+<td>27 août 2025</td>
+<td>Simplification et standardisation de la structure de la fiche</td>
+</tr>
+<tr>
+<td>31 octobre 2023</td>
+<td>Ajout du champ texte multiligne</td>
+</tr>
+<tr>
+<td>7 juillet 2020</td>
+<td>Mise en ligne de la fiche</td>
+</tr>
+</tbody>
+</table>
+<p>Dernière mise à jour : 19 novembre 2026</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      © Gouvernement du Québec, 2026
+    </div>
+  
+  
+    Made with
+    <a href="https://zensical.org/" target="_blank" rel="noopener">
+      Zensical
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog" role="status" aria-atomic="true">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      
+      
+        
+        
+      <script id="__config" type="application/json">{"annotate":null,"base":"../../..","features":["search.highlight"],"redirect":null,"search":"../../../assets/javascripts/workers/search.719e0d91.min.js","tags":null,"translations":{"clipboard.copied":"Copié dans le presse-papier","clipboard.copy":"Copier dans le presse-papier","clipboard.error":"Could not copy to clipboard","search.result.more.one":"1 de plus sur cette page","search.result.more.other":"# de plus sur cette page","search.result.none":"Aucun document trouvé","search.result.one":"1 document trouvé","search.result.other":"# documents trouvés","search.result.placeholder":"Taper pour démarrer la recherche","search.result.term.missing":"Non trouvé","select.version":"Sélectionner la version"},"version":null}</script>
+    
+    
+      <script src="../../../assets/javascripts/bundle.3cb411a8.min.js"></script>
+      
+        <script src="../../../javascripts/header.js"></script>
+      
+        <script src="../../../javascripts/footer.js"></script>
+      
+        <script src="../../../javascripts/sidebar.js"></script>
+      
+        <script src="../../../javascripts/language.js"></script>
+      
+    
+  </body>
+</html>

@@ -1,0 +1,34 @@
+<!--
+  Modèle — composant « Button » (qc-button) de la trousse de développement (SDG).
+  Source : https://github.com/Quebecca/qc_trousse_sdg/blob/main/src/sdg/components/Button/_button.html
+-->
+<!-- Variantes -->
+<button class="qc-button qc-primary">Principal</button>
+<button class="qc-button qc-secondary">Secondaire</button>
+<button class="qc-button qc-tertiary">Tertiaire</button>
+<button class="qc-button qc-danger">Avertissement</button>
+<button class="qc-button qc-simple">Simple</button>
+
+<!-- Variantes compactes et arrondies -->
+<button class="qc-button qc-primary qc-compact">Compact</button>
+<button class="qc-button qc-primary qc-button-rounded">Arrondi</button>
+<button class="qc-button qc-primary qc-compact qc-button-rounded">Compact arrondi</button>
+
+<!-- État désactivé -->
+<button class="qc-button qc-primary" disabled>Désactivé</button>
+
+<!-- Groupe de boutons -->
+<div class="qc-button-group">
+    <button class="qc-button qc-primary">Action 1</button>
+    <button class="qc-button qc-secondary">Action 2</button>
+</div>
+
+<!-- Avec icône (texte dans un span) -->
+<button class="qc-button qc-primary">
+    <qc-icon type="arrow_left_alt"></qc-icon>
+    <span>Précédent</span>
+</button>
+
+<!-- Lien ou bouton de soumission -->
+<a href="/lien" class="qc-button qc-primary" role="button">Action</a>
+<input type="submit" value="Envoyer" class="qc-button qc-primary" />

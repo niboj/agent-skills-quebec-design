@@ -1,0 +1,35 @@
+// Modèle — qc-design-tokens.scss (jetons de design)
+// Source : https://github.com/Quebecca/qc_trousse_sdg/blob/main/src/sdg/scss/qc-design-tokens.scss
+// Génère les variables CSS (jetons) en variantes clair/sombre.
+// Ne pas copier en production : utiliser la trousse officielle (dist/css).
+
+@use "qc-sdg-lib" as *;
+@use "sass:map";
+@use "sass:string";
+@use "sass:list";
+
+@mixin generate-token-for-breakpoints($breakpoints-settings) {
+   @each $breakpoint, $settings in $breakpoints-settings {
+      @include media-breakpoint-down($breakpoint) {
+         @include map-deep-parse($settings) using($path,$value) {
+            #{token-name($path)} : $value;
+            // Pour chaque couleur hex, générer aussi un token -rgb
+            // (ex. --qc-color-white: #ffffff → --qc-color-white-rgb: 255,255,255)
+            @if (list.index($path, "color")) {
+               @if (string.index("#{$value}", '#') == 1) {
+                  #{token-name($path)}-rgb : rgb-token($value);
+               }
+            }
+         }
+         @include generate-heading-index-tokens($settings);
+      }
+   }
+}
+
+:root {
+   @include generate-token-for-breakpoints(map.get($themes-tokens, light));
+}
+
+@include dark-theme() {
+   @include generate-token-for-breakpoints(map.get($themes-tokens, dark))
+}
